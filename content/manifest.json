@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T08:17:18.991Z",
+ "generatedAt": "2026-11-29T07:52:32.846Z",
  "files": [
   {
    "path": "cheats/a1-letters.json",
@@ -75,7 +75,7 @@
   },
   {
    "path": "explain/g4-2018-gs.json",
-   "sha": "06998d291cb1"
+   "sha": "69e198ed3515"
   },
   {
    "path": "explain/g4-2018-gt.json",
@@ -144,6 +144,10 @@
   {
    "path": "feed/ca-2026-11-28.json",
    "sha": "2d0cb66c6cba"
+  },
+  {
+   "path": "feed/ca-2026-11-29.json",
+   "sha": "7e1e06e1fa3c"
   },
   {
    "path": "kural20.json",
@@ -227,7 +231,7 @@
   },
   {
    "path": "questions/pyq-vao-2016-gt.json",
-   "sha": "1a58c25b0c5e"
+   "sha": "56eb8570f853"
   }
  ]
 }

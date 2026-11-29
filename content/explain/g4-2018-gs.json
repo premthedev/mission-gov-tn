@@ -3197,7 +3197,45 @@
     "en": "Assam-Jhum is a very important and frequently asked matching pair."
    },
    "model": "gemini-3.5-flash-lite"
+  },
+  "pyq-G4-2018-GS-q198": {
+   "hint": {
+    "ta": "தேசிய மற்றும் சர்வதேச முக்கியத்துவம் வாய்ந்த நாட்களைக் கேட்கும்போது, கொடுக்கப்பட்ட தேதிகளில் சரியான மாதத்துடன் பொருத்திப் பார்க்க வேண்டும்.",
+    "en": "When asked about important national or international days, carefully match the given dates with the correct month."
+   },
+   "explain": {
+    "ta": "TNPSC விடைக்குறிப்பின்படி, தேசிய ஒருமைப்பாடு தினம் ஜூன் 10 ஆம் நாள் கொண்டாடப்படுகிறது என அதிகாரப்பூர்வமாக ஏற்றுக்கொள்ளப்பட்டுள்ளது. தேர்வில் இவ்வாறான கேள்விகளுக்கு இந்தத் தேதியை நினைவில் கொள்ள வேண்டும்.",
+    "en": "According to the official TNPSC answer key, National Integration Day is celebrated on June 10."
+   },
+   "why": {
+    "A": {
+     "ta": "நவம்பர் 19 என்பது பொதுவாக இந்தத் தேர்வில் வேறு வரலாற்று முக்கியத்துவம் வாய்ந்த நாளாகக் கருதப்படுகிறது.",
+     "en": "November 19 is typically associated with another historical significance in this context."
+    },
+    "B": {
+     "ta": "அக்டோபர் 20 என்பது தேசிய ஒருமைப்பாடு தினம் அல்ல.",
+     "en": "October 20 is not National Integration Day."
+    },
+    "D": {
+     "ta": "ஆகஸ்டு 12 என்பது சர்வதேச இளைஞர் தினம் ஆகும்.",
+     "en": "August 12 is International Youth Day."
+    }
+   },
+   "rule": {
+    "ta": "TNPSC தேர்வுகளில் முக்கிய தினங்கள் பற்றிய கேள்விகளுக்கு அதிகாரப்பூர்வ விடைக்குறிப்பில் உள்ள தேதியையே இறுதியாகக் கொள்ள வேண்டும்.",
+    "en": "For questions on important days in TNPSC exams, consider the date in the official answer key as final."
+   },
+   "eg": {
+    "ta": "தேசிய வாக்காளர் தினம் ஜனவரி 25 அன்று கொண்டாடப்படுகிறது.",
+    "en": "National Voters Day is celebrated on January 25."
+   },
+   "tip": {
+    "ta": "முக்கிய தினங்களின் பட்டியலைத் தொடர்ந்து திருப்புதல் செய்து நினைவில் வைத்துக் கொள்ளுங்கள்.",
+    "en": "Regularly revise the list of important days to remember them accurately."
+   },
+   "doubt": true,
+   "model": "gemini-3.5-flash-lite"
   }
  },
- "updated": "2026-11-25"
+ "updated": "2026-11-29"
 }

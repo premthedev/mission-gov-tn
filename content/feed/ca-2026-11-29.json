@@ -1,0 +1,312 @@
+{
+ "date": "2026-11-29",
+ "model": "gemini-3.5-flash-lite",
+ "questions": [
+  {
+   "id": "2026-11-29-1",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "தமிழ்நாட்டில் திருமணமான அரசு ஊழியர்களுக்கு எத்தனை நாட்கள் தந்தைமை விடுப்பு (Paternity Leave) வழங்கப்பட்டுள்ளது?",
+    "en": "How many days of paternity leave have been granted to married government employees in Tamil Nadu?"
+   },
+   "options": [
+    {
+     "ta": "10 நாட்கள்",
+     "en": "10 days"
+    },
+    {
+     "ta": "15 நாட்கள்",
+     "en": "15 days"
+    },
+    {
+     "ta": "20 நாட்கள்",
+     "en": "20 days"
+    },
+    {
+     "ta": "30 நாட்கள்",
+     "en": "30 days"
+    }
+   ],
+   "answer": "B",
+   "explain": {
+    "ta": "தமிழ்நாட்டில் திருமணமான அரசு ஊழியர்களுக்கு 15 நாட்கள் தந்தைமை விடுப்பு அறிமுகப்படுத்தப்பட்டுள்ளது.",
+    "en": "Tamil Nadu has introduced 15 days of paternity leave for married government employees."
+   },
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTUg5MzR2RXNnUHBLMDRxYW9tRjlTdmxVNWNGRU5pTmk3amQ3eFQ2SXVXakpZSXRycG5lNjJzdXhXNlRBTFQ3ajk0TzlySEVzV05iTTZfTXVyaEd6U0tyQ19mT2FwbHNrVlo5eWpEZUlleFhhLWVhRmRCSFIzWWdJZU1fOE9lMGpCLXIxalgyNUxqak9UN1hlTDlsSll5dG43OWVFY24teF91RXZ0bmJzd2tR?oc=5",
+   "headline": "Tamil Nadu Introduces 15 Days of Paternity Leave for Married Government Employees - LawStreet Journal"
+  },
+  {
+   "id": "2026-11-29-2",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "தமிழ்நாட்டில் பள்ளிக்கல்வித்துறை எந்தத் திட்டத்தின் கீழ் அரசுப் பள்ளிகளில் 'பளு-இல்லா நாட்கள்' (No-Bag Days) அறிவித்துள்ளது?",
+    "en": "Under which scheme has the School Education Department announced 'No-Bag Days' in government schools in Tamil Nadu?"
+   },
+   "options": [
+    {
+     "ta": "மகிழ்ச்சியுடன் முன்னேறுதல் திட்டம் (Progressing With Joy Scheme)",
+     "en": "Progressing With Joy Scheme"
+    },
+    {
+     "ta": "நம்ம ஸ்கூல் திட்டம்",
+     "en": "Namma School Scheme"
+    },
+    {
+     "ta": "புன்னகை திட்டம்",
+     "en": "Punnagai Scheme"
+    },
+    {
+     "ta": "இல்லம் தேடி கல்வி திட்டம்",
+     "en": "Illam Thedi Kalvi Scheme"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "அரசுப் பள்ளிகளில் 'மகிழ்ச்சியுடன் முன்னேறுதல் திட்டம்' (Progressing With Joy Scheme) மூலம் பளு-இல்லா நாட்கள் அறிவிக்கப்பட்டுள்ளன.",
+    "en": "'Progressing With Joy Scheme' days have been announced in government schools for no-bag days."
+   },
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNZlNwOXRnVXVFNEgwT0xiYlpqSUNpRVloa3A1a1ByTTAxd0g3LW90Q0EwdXU4RzZmdGtBVGh4UVRtVWhXZ3lpX2ltME0xejNWSy0yQUVkVEFxS2haTHlzSWVwUklPcW1IUzc4S2NXck5yMVVmMjFHeXlkSzl4SjVCMTNsVWloWkttTGRZZ2VYanc5VmdiSEZKSUl5OE9UV3BxUTNidW55TWNuWkVKbS1rbk45MThhd21tUnhiSkhtbEV0ekFJajBRUTE5b2RiaTdyaVVXejJmQXhuUzZTUWd6TFc4RHNpcnZkVmd3MXU3ODdnNnZvXzAyN252WWRuVDNnbnZjX9IBiwJBVV95cUxNTEhTS3k4SDFCZFcwQWxTa09RMmlOZmY2RWdUVFhGUVc4TVNYNGNHV0s3OF9GSEhOZUpqR1Y0Z3c3dV9FUHE0V3JIeGZ3ZU5aQ2twRVJONjdtWlpndkxOMzdUZUZxZzRzTWp5ZnVUREx0UlEzQXU1WWU2Q3dpU2NqTDBtVHJFQnhHS2JoeGVqRm5IYWU1ZjhmRVBtMU5fRVlkbG9DV09CeEI1dVItaE5VLWlLT2ZhS1dXM2Y5dXBpUjNCQTUxTzhraW5VWjZ5S0c1VWJncHEwU0QtaDdYRENoY240d1g0bjl0R1p4TEF6VldkNXlHMXdjcUtKVmJ2TTZuR0RPZUFuMTdZUjQ?oc=5",
+   "headline": "'No-Bag' Days In Tamil Nadu: School Education Department Announces 'Progressing With Joy Scheme' Days In 6,279 Govt Schools - The Daily Jagran"
+  },
+  {
+   "id": "2026-11-29-3",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "தமிழ்நாட்டில் எத்தனை மாதிரி சொத்து பதிவு மையங்கள் (Model Property Registration Centres) சென்னை, தாம்பரம் மற்றும் பிற பகுதிகளில் அமைக்கப்படவுள்ளன?",
+    "en": "How many model property registration centres are to be set up in Chennai, Tambaram and other areas in Tamil Nadu?"
+   },
+   "options": [
+    {
+     "ta": "4",
+     "en": "4"
+    },
+    {
+     "ta": "5",
+     "en": "5"
+    },
+    {
+     "ta": "6",
+     "en": "6"
+    },
+    {
+     "ta": "8",
+     "en": "8"
+    }
+   ],
+   "answer": "C",
+   "explain": {
+    "ta": "சென்னை, தாம்பரம் மற்றும் பிற பகுதிகளில் 6 மாதிரி சொத்து பதிவு மையங்கள் அமைக்கப்படவுள்ளன.",
+    "en": "Tamil Nadu is set to set up 6 model property registration centres in Chennai, Tambaram and other areas."
+   },
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB3eHZMUUw1NzBkQkE4dGg0RFg2T21KN2tkLVlNcndJREQxakcwQWJPSVQ3dVg1VmZyX1ZLRDRScHkwbWNnSGt0c2NzNGgtb1drRFZHWlRWRWE3QlpQUW92S1V2aEFrRkVVamtLWHgwT2x3Zw?oc=5",
+   "headline": "Tamil Nadu to Set Up 6 Model Property Registration Centres in Chennai, Tambaram and Other Areas - LiveChennai"
+  },
+  {
+   "id": "2026-11-29-4",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "தமிழ்நாட்டில் எந்த ஆண்டுக்குள் 100% எச்பிவி தடுப்பூசி (HPV Vaccination) இலக்கை அடைய திட்டமிடப்பட்டுள்ளது?",
+    "en": "By which year does Tamil Nadu aim to achieve 100% HPV vaccination coverage?"
+   },
+   "options": [
+    {
+     "ta": "டிசம்பர் 2026",
+     "en": "December 2026"
+    },
+    {
+     "ta": "டிசம்பர் 2027",
+     "en": "December 2027"
+    },
+    {
+     "ta": "மார்ச் 2026",
+     "en": "March 2026"
+    },
+    {
+     "ta": "மார்ச் 2028",
+     "en": "March 2028"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "தமிழ்நாடு டிசம்பர் 2026 குள் 100% எச்பிவி தடுப்பூசி கவரேஜை அடைய இலக்கு நிர்ணயித்துள்ளது.",
+    "en": "Tamil Nadu aims to achieve 100% HPV vaccination coverage by December 2026."
+   },
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1lTEt0a2E0YXh6VjBScW44RHFLZjFiVmhaSUJBRzlGODhGYzlkLVkwYWduWUFDbkdzYmxwVVROLUNGeThIU2hjbVhseGZ0dFc2RlcxZV9hampnZXNOeHh0aFJKcjluY2otVG9KX3lGdWFHdw?oc=5",
+   "headline": "Tamil Nadu Aims to Achieve 100% HPV Vaccination Coverage by December 2026 - LiveChennai"
+  },
+  {
+   "id": "2026-11-29-5",
+   "unit": "B3",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "57வது சர்வதேச திரைப்பட விழாவில் (IFFI) சிறந்த திரைப்படத்திற்கான 'கோல்டன் பீகாக்' (Golden Peacock) விருதை வென்ற 'அக்கி' (Aki) எந்த நாட்டைச் சேர்ந்த திரைப்படம்?",
+    "en": "At the 57th IFFI, the film 'Aki', which won the prestigious Golden Peacock award for Best Film, belongs to which country?"
+   },
+   "options": [
+    {
+     "ta": "இந்தியா",
+     "en": "India"
+    },
+    {
+     "ta": "போர்த்துகல்",
+     "en": "Portugal"
+    },
+    {
+     "ta": "அர்ஜென்டினா",
+     "en": "Argentina"
+    },
+    {
+     "ta": "பிரான்ஸ்",
+     "en": "France"
+    }
+   ],
+   "answer": "B",
+   "explain": {
+    "ta": "தியாगो குएडेஸ் இயக்கிய 'அக்கி' திரைப்படம் 57வது இफ्फी இல் சிறந்த திரைப்படத்திற்கான விருதை வென்றது.",
+    "en": "Tiago Guedes's film 'Aki' won the Best Film Golden Peacock award at the 57th IFFI."
+   },
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343273",
+   "headline": "57वें इफ्फी में तियागो गुएडेस की फिल्म ‘अकी’ को सर्वश्रेष्ठ फिल्म का प्रतिष्ठित गोल्डन पीकॉक पुरस्कार"
+  },
+  {
+   "id": "2026-11-29-6",
+   "unit": "B3",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "57வது இஃப்ஃபி (IFFI) விழாவில் 'कांतारा: अ लीजेंड - चैप्टर 1' படத்திற்காக சிறந்த நடிகருக்கான 'சில்வர் பீகாக்' விருது வென்றவர் யார்?",
+    "en": "Who won the 'Silver Peacock' award for Best Actor (Male) for 'Kantara: A Legend - Chapter 1' at the 57th IFFI?"
+   },
+   "options": [
+    {
+     "ta": "ரிஷப் ஷெட்டி",
+     "en": "Rishab Shetty"
+    },
+    {
+     "ta": "ஆதித்யா சுहास ஜंभाले",
+     "en": "Aditya Suhas Jambhale"
+    },
+    {
+     "ta": "வோல்கர் ஷ்லோண்டோர்ஃப்",
+     "en": "Volker Schlöndorff"
+    },
+    {
+     "ta": "பெரஞ்சே துவான்",
+     "en": "Berange Thouin"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "'कांतारा: अ लीजेंड - चैप्टर 1' படத்திற்காக ரிஷப் ஷெட்டி சிறந்த நடிகர் விருதை வென்றார்.",
+    "en": "Rishab Shetty won the best actor Silver Peacock award for 'Kantara: A Legend - Chapter 1'."
+   },
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343252",
+   "headline": "57वें इफ्फी में 'कांतारा: अ लीजेंड - चैप्टर 1' के लिए ऋषभ शेट्टी ने सर्वश्रेष्ठ अभिनेता (पुरुष) का 'सिल्वर पीकॉक' पुरस्कार जीता"
+  },
+  {
+   "id": "2026-11-29-7",
+   "unit": "B1",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "எந்த மருத்துவ நிறுவனம் பார்க்கின்சன் நோய்க்கான (Parkinson's disease) இந்தியாவின் முதல் ரோபோடிக்-வழிகாட்டப்பட்ட ஆழமான மூளை தூண்டுதல் சிகிச்சையை (deep brain stimulation) வெற்றிகரமாக நிகழ்த்தியது?",
+    "en": "Which medical institute performed India's first robotic-guided deep brain stimulation for Parkinson's disease?"
+   },
+   "options": [
+    {
+     "ta": "AIIMS",
+     "en": "AIIMS"
+    },
+    {
+     "ta": "CMC Vellore",
+     "en": "CMC Vellore"
+    },
+    {
+     "ta": "Apollo Hospitals",
+     "en": "Apollo Hospitals"
+    },
+    {
+     "ta": "JIPMER",
+     "en": "JIPMER"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "AIIMS நிறுவனம் பார்க்கின்சன் நோய்க்கான இந்தியாவின் முதல் ரோபோடிக்-வழிகாட்டப்பட்ட ஆழமான மூளை தூண்டுதலைச் செய்தது.",
+    "en": "AIIMS performed India's first robotic-guided deep brain stimulation for Parkinson's disease."
+   },
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNUGx4cUFtektzbVlsTnlkLXh0dEYtRkxrMkNoV3ZOdm15VmxMUS1ya3ZoYm9sUFpscko1NnNXUWhUVHlkdDF3Y2RsdmtmMTV5SGhmd25HUFBQdmc1WnNlVWp3LXJ1SDliVUg4WXhsYU5GaVFVVzNOcGUzY2xURnczQXYzQlBHN21sNzQ0OXNGQnktRkZiYS1WTENqNUlIbXo1SVBKX1VCVEJrVTM1NHFZQkkzX3JiQXQ0eVQ4TUxsSnhwRnJRVW9MdWYwNHZfMkIyQlQ5NmdmNHgtTnU4WGFybEZXem5YREZ6NGxNd9IB8gFBVV95cUxObEpMUU92d2tQbEZlUUNweW1wRzRRQmdWMWc1UUtyWlRTNDBqR1RZSEdUT2tHTDl2bHhNVFFzaDB5VEoxeEQzNjU3aHV3YXhzQzM0cG8yWmRmWjd5NzBFTGxweERBSVhqZ19yd3ZONTZiUmI3TXUzNkJfb3laejhSczJlOUh1dElvdzVPZ1FUNmU3ZXpBckVGQ05Pa2h5VFZMWDZiWXc0aDF3cUUwV2lpRm1tSWJKMngwN2lHUjJNcnlWU1AwT0xwbS1waFVkQjhfQ2tNVDNKYWZ6VlVpZ3dTcjhXVE5ndWFOSkE4NXE2Qzh2dw?oc=5",
+   "headline": "AIIMS performs India’s first robotic-guided deep brain stimulation for Parkinson’s disease - The Times of India"
+  },
+  {
+   "id": "2026-11-29-8",
+   "unit": "B3",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "57வது இஃப்ஃபி (IFFI) விழாவில் சிறந்த வலைத்தொடர் (Best Web Series - OTT) விருதை வென்ற படைப்பு எது?",
+    "en": "Which creation won the Best Web Series (OTT) Award 2026 at the 57th IFFI?"
+   },
+   "options": [
+    {
+     "ta": "Made in India: A Titan Story",
+     "en": "Made in India: A Titan Story"
+    },
+    {
+     "ta": "The Melt-down",
+     "en": "The Melt-down"
+    },
+    {
+     "ta": "The Golden Age",
+     "en": "The Golden Age"
+    },
+    {
+     "ta": "The River Train",
+     "en": "The River Train"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "'Made in India: A Titan Story' சிறந்த வலைத்தொடர் விருதை வென்றது.",
+    "en": "'Made in India: A Titan Story' won the Best Web Series (OTT) Award 2026 at the 57th IFFI."
+   },
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1fbU5hMnFtc1VHTXFxaUxLcGRMUWRxVXJpRDVWSXc4eWdDYU5ER3JrRUZ2d0N4V2ZTbS0yNHVSUlR4WmZYQjNMZy1BOWtVNFFqekJ2ZjRDYVZEZ1V6TlAyWFJ5UzU0cFpiWl9uWXN0cElocHduYlQ5MVRn?oc=5",
+   "headline": "‘Made in India: A Titan Story’ Wins Best Web Series (OTT) Award 2026 at 57th IFFI - www.pib.gov.in"
+  },
+  {
+   "id": "2026-11-29-9",
+   "unit": "B3",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "57வது இஃப்ஃபி விழாவில் 'விजिटेशन' (Visitation) படத்திற்காக சிறந்த இயக்குநருக்கான 'சில்வர் பீகாக்' விருது பெற்றவர் யார்?",
+    "en": "Who won the Silver Peacock award for Best Director for 'Visitation' at the 57th IFFI?"
+   },
+   "options": [
+    {
+     "ta": "வோல்கர் ஷ்லோண்டோர்ஃப்",
+     "en": "Volker Schlöndorff"
+    },
+    {
+     "ta": "தியாगो குएडेस",
+     "en": "Tiago Guedes"
+    },
+    {
+     "ta": "ரிஷப் ஷெட்டி",
+     "en": "Rishab Shetty"
+    },
+    {
+     "ta": "ஆதித்யா சுहास ஜंभाले",
+     "en": "Aditya Suhas Jambhale"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "வோல்கர் ஷ்லோண்டோர்ஃப் 'விजिटेशन' படத்திற்காக சிறந்த இயக்குநருக்கான விருதைப் பெற்றார்.",
+    "en": "Volker Schlöndorff won the best director Silver Peacock award for 'Visitation'."
+   },
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343286",
+   "headline": "हर दृश्य में सटीकता: इफ्फी 2026 में ‘विजिटेशन’ के लिए वोल्कर श्लॉन्डॉर्फ को सर्वश्रेष्ठ निर्देशक का सिल्वर पीकॉक पुरस्कार"
+  }
+ ]
+}
