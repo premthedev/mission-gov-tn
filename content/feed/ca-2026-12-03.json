@@ -1,0 +1,312 @@
+{
+ "date": "2026-12-03",
+ "model": "gemini-3.5-flash-lite",
+ "questions": [
+  {
+   "id": "2026-12-03-1",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "தமிழ்நாட்டில் வெற்றி பெண்கள் சுயஉதவிக் குழு விருதுக்காக தமிழ்நாடு அரசு எவ்வளவு தொகை ஒதுக்கியுள்ளது?",
+    "en": "How much amount has been sanctioned by the Tamil Nadu government for the Vetri Pengal Self-Help Group Award?"
+   },
+   "options": [
+    {
+     "ta": "₹21 கோடி",
+     "en": "₹21 crore"
+    },
+    {
+     "ta": "₹51 கோடி",
+     "en": "₹51 crore"
+    },
+    {
+     "ta": "₹75 கோடி",
+     "en": "₹75 crore"
+    },
+    {
+     "ta": "₹100 கோடி",
+     "en": "₹100 crore"
+    }
+   ],
+   "answer": "B",
+   "explain": {
+    "ta": "தமிழ்நாடு அரசு வெற்றி பெண்கள் சுயஉதவிக் குழு விருதுக்காக ₹51 கோடி அனுமதித்துள்ளது.",
+    "en": "The Tamil Nadu government sanctioned ₹51 crore for the Vetri Pengal Self-Help Group Award."
+   },
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-govt-sanctions-51-crore-for-vetri-pengal-self-help-group-awards/article71768756.ece",
+   "headline": "Tamil Nadu govt. sanctions ₹51 crore for Vetri Pengal Self-Help Group Award"
+  },
+  {
+   "id": "2026-12-03-2",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "தமிழ்நாட்டில் திருநங்கை மாணவர்களுக்காக அரசு அறிவித்துள்ள கல்வி உதவித்தொகை (scholarship) தொகை எவ்வளவு?",
+    "en": "What is the scholarship amount announced by Tamil Nadu for transgender students?"
+   },
+   "options": [
+    {
+     "ta": "₹50 லட்சம்",
+     "en": "₹50 lakh"
+    },
+    {
+     "ta": "₹1 கோடி",
+     "en": "₹1 crore"
+    },
+    {
+     "ta": "₹2 கோடி",
+     "en": "₹2 crore"
+    },
+    {
+     "ta": "₹5 கோடி",
+     "en": "₹5 crore"
+    }
+   ],
+   "answer": "B",
+   "explain": {
+    "ta": "தமிழ்நாடு திருநங்கை மாணவர்களுக்காக ₹1 கோடி கல்வி உதவித்தொகையை அறிவித்துள்ளது.",
+    "en": "Tamil Nadu announced INR 1 crore scholarship for transgender students."
+   },
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPOHJTUC1fVVh2Nnh5RXh3NmFxdXJfUmU0OWk3T2M2YmxnTWlJaF9aZ001LXJxYTdDNWhrX2hxVHZuMGk2UzZTczhvTERoNWRwUWR4MzhtenA5NWFFVUl4SEFmMHB3SF8wa1NOMTU0a2Q2UEtZT1VfZE9vN25yWTUtM3dxVjNYd1pDeDBydnNpYV9HZ1FBZ3FweWpvZDk2TUVMZ1NlU1RKRlFKWnhYUW10RHdsLVRiOGQ3LTg3SXMtSDZfR3duRXVoRF9rRnZaU2dyRzZjVm9PbFd4Ny1DUFNMczVEMl9xZ9IB6wFBVV95cUxOMEhfVjRJVWFZcDhmQ0xWdGVnZ2tFamhsN0VUa2VWVktRZndMSk1GXy12UU9JOUFDZ2NZRF9mT24yaklYamlHb1ktYnMtVzNTOXYtRklvb1Z0NkY3Y29zVTNRY0gwRzJoOVVPTmljTmF5UmpHSWxEV1huYVg1cG5sN3NaY25NWUFyRzNMMnR0ek8zZUNNSWFSMlJ3NlpySDBzQlJ4SUg0cGRfMmptelpJMWJJbW9XZ3hiSkJRMWphVm9hdThUV29YQnZteV9CQ0NxamdiTWpRMlljZGtCa1doVTlSU2tETUNXZWFj?oc=5",
+   "headline": "Tamil Nadu announced INR 1 crore scholarship for transgender students - ET Education"
+  },
+  {
+   "id": "2026-12-03-3",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "மூத்த குடிமக்களுக்கான புதிய சுகாதார காப்பீட்டுத் திட்டத்தின் மூலம் தமிழகத்தில் எத்தனை மக்கள் பயன்பெறுவார்கள் என எதிர்பார்க்கப்படுகிறது?",
+    "en": "How many people are expected to benefit from the health insurance scheme for senior citizens in Tamil Nadu?"
+   },
+   "options": [
+    {
+     "ta": "1.8 மில்லியன்",
+     "en": "1.8 million"
+    },
+    {
+     "ta": "2.5 மில்லியன்",
+     "en": "2.5 million"
+    },
+    {
+     "ta": "3.8 மில்லியன்",
+     "en": "3.8 million"
+    },
+    {
+     "ta": "5.0 மில்லியன்",
+     "en": "5.0 million"
+    }
+   ],
+   "answer": "C",
+   "explain": {
+    "ta": "மூத்த குடிமக்களுக்கான காப்பீட்டுத் திட்டத்தின் மூலம் 3.8 மில்லியன் மக்கள் பயன்பெறுவர்.",
+    "en": "The health insurance scheme for senior citizens in Tamil Nadu will benefit 3.8 million people."
+   },
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVUdid0ZBcGF4U3M0N1VCWFAtdUtVTDB1T2JUMVlEYkFZNDdldjhFN25qUHR2Y1NHVVJpOHk0dXBwZmdnR0dBRjE0Yl8xNnNCSTlLZzFvekpyUU1VdzhzeVZvQUtxQ0RjakFMSWN2RFlWR0I2ZkoycGZ2X3FtX2NhQVdFcjYweENkZVdVVmcyRWNKVWl4SkFZNnZBZWhYb010dGJsWDJJVG1jeWVjbEIwM0wtaWZpYzJGR1pBcnlyVlpLZ1Z2ZWfSAdMBQVVfeXFMUDdVYWpiRDNCZU1MNXhOcUIyTHNuZGdTVEhraElRNFN6ZnNEUXlYSVdFZnJfenRLM2FsUmNTTWVNalNqc3B6b1lmR3cyOGpYYjV0YU9hMjhDN2t4cnNDWWFzeFZfaUo0WWhRN3pxeXJFcHpPMUU3azd3dDkwbGthckFBSk8tQUdNYkNucy1SZTZQYlJ2VENWcFR4SlA1UDNmbzRsQXZRYXJaNEtySVdBZFZrSEtvN3d5blpaWTdPeDNBYmxEOWdGV3ozVTk4YUZuVE5vMA?oc=5",
+   "headline": "Tamil Nadu Govt To Launch Health Insurance Scheme For Senior Citizens, 3.8 Mln To Benefit - Outlook Money"
+  },
+  {
+   "id": "2026-12-03-4",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "தமிழக அரசு எந்தத் திட்டத்திற்காக ₹2,000 கோடியில் டெண்டர்களை வெளியிட்டுள்ளது?",
+    "en": "For which scheme has the TN government issued tenders worth ₹2,000 cr?"
+   },
+   "options": [
+    {
+     "ta": "வெற்றி லேப்டாப் திட்டம்",
+     "en": "Vetri Laptop Scheme"
+    },
+    {
+     "ta": "வேளாண் உபகரணங்கள் திட்டம்",
+     "en": "Agricultural Equipment Scheme"
+    },
+    {
+     "ta": "ஸ்மார்ட் வகுப்பறை திட்டம்",
+     "en": "Smart Classroom Scheme"
+    },
+    {
+     "ta": "புதுமை பெண் திட்டம்",
+     "en": "Puthumai Penn Scheme"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "தமிழக அரசு ₹2,000 கோடியில் 'வெற்றி லேப்டாப் திட்டம்' தொடர்பான டெண்டர்களை வெளியிட்டுள்ளது.",
+    "en": "TN Govt issued tenders for ₹2,000 cr ‘Vetri Laptop Scheme’."
+   },
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYkxrUTAzelphczdCS1FHTGQ2d2YzcDJUWUNkb1FCWDRtQ0VndnIyQk1NX2xSX2FYVXFnRktKN24xdmo1RDR4dDRkRTRmYUYxblNaZEc4WXJ5RGF6WTFWTTdkRk54WEh1MjR5NFM3dHk5RThIakZEeTNRbEZ3ejljOGVMMjFwSC1EZFpYTmp1ZUMxNGE0eUdwb0gwSjV5RGlKWmhSdnloM1d2UjNrTzNITUlWN0ZtOF9xeTdMUG5kX3hjeFdjeEJWbl9n0gHKAUFVX3lxTE9iTGtRMDN6WmFzN0JLUUdMZDZ3ZjNwMlRZQ2RvUUJYNG1DRWd2cjJCTU1fbFJfYVhVcWdGS0o3bjF2ajVENHh0NGRFNGZhRjFuU1pkRzhZcnlEYXpZMVZNN2RGTnhYSHUyNHk0Uzd0eTlFOEhqRkR5M1FsRnd6OWM4ZUwyMXBILURkWlhOanVlQzE0YTR5R3BvSDBKNXlEaUpaaFJ2eWgzV3ZSM2tPM0hNSVY3Rm04X3F5N0xQbmRfeGN4V2N4QlZuX2c?oc=5",
+   "headline": "TN Govt issues tenders for ₹2,000 cr ‘Vetri Laptop Scheme’ - BusinessLine"
+  },
+  {
+   "id": "2026-12-03-5",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "திருச்சி அரசு மருத்துவமனையில் எத்தனை படுக்கைகள் கொண்ட புதிய விரிவாக்கக் கட்டடத்தை முதல்வர் விஜய் inaugurate செய்ய உள்ளார்?",
+    "en": "How many beds does the new expansion building at the Tiruchy govt hospital to be inaugurated by CM Vijay have?"
+   },
+   "options": [
+    {
+     "ta": "200 படுக்கைகள்",
+     "en": "200 beds"
+    },
+    {
+     "ta": "400 படுக்கைகள்",
+     "en": "400 beds"
+    },
+    {
+     "ta": "600 படுக்கைகள்",
+     "en": "600 beds"
+    },
+    {
+     "ta": "1000 படுக்கைகள்",
+     "en": "1000 beds"
+    }
+   ],
+   "answer": "C",
+   "explain": {
+    "ta": "திருச்சி அரசு மருத்துவமனையில் 600 படுக்கைகள் கொண்ட விரிவாக்கக் கட்டடம் திறக்கப்படவுள்ளது.",
+    "en": "CM Vijay to inaugurate a six-storey, 600-bed expansion building at Tiruchy govt hospital."
+   },
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNMUlNUHBTZjdXTFdvLWYxNFozYURRUG1wVEVRZEVoUk9YUnoxSWVQeGVzYVNaY3BDajVVZURuWDFUODJjQ3V0NjBEb2JVZlpmV0VfYnFfOWFJdjF3YmJ6Z1Y4TG1sdnppMEp5enpMc2FRa3hmSUEtRTJ6R3E3ZmtNNWJZekZONllYREZUTWRkRG0xZVduNDZ4bGNuSHpDMFljVnNoN2w2Z1BINHZ4Nl81RU5nX3BoakFZSTJhSzhNX0VZWVlKTXNBMldQX2NEMkp3VlhpZVYzTUNkMWl0ZVBBZ0lSXy1LV1FnenVhZjR4YjM0QQ?oc=5",
+   "headline": "Tamil Nadu CM Vijay to inaugurate six-storey, 600-bed expansion building at Tiruchy govt hospital - ANI News"
+  },
+  {
+   "id": "2026-12-03-6",
+   "unit": "B4",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "DRDO-வின் தலைவராக பொறுப்பேற்றுள்ளவர் யார்?",
+    "en": "Who has taken over as the Chairman of DRDO?"
+   },
+   "options": [
+    {
+     "ta": "டாக்டர் ஜகந்நாத் நாயக்",
+     "en": "Dr Jagannath Nayak"
+    },
+    {
+     "ta": "டாக்டர் கிருஷ்ணசுவாமி விஜயராகவன்",
+     "en": "Professor Krishnaswamy Vijayraghavan"
+    },
+    {
+     "ta": "ரஞ்சனா சோப்ரா",
+     "en": "Ranjana Chopra"
+    },
+    {
+     "ta": "சி. ஜோசப் விஜய்",
+     "en": "C. Joseph Vijay"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "டாக்டர் ஜகந்நாத் நாயக் DRDO-வின் தலைவராக பொறுப்பேற்றுள்ளார்.",
+    "en": "Dr Jagannath Nayak takes over as Chairman, DRDO."
+   },
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIbllzTnF6eGMzMmQza1dwZTlJTEpRRURmc0RpaVoyd2w4NmZvdEI5eDNaVzNtV0dDYTJkbGczbmtmclU0OHVxaDRtSlVTMU1BamdzUWJKWWx4bHBKRkVYc2gzQTE4ZHRZ?oc=5",
+   "headline": "Dr Jagannath Nayak takes over as Chairman, DRDO - www.pib.gov.in"
+  },
+  {
+   "id": "2026-12-03-7",
+   "unit": "B1",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "ஹோண்டா நிறுவனம் இந்தியாவில் தயாரித்துள்ள தனது முதல் எலக்ட்ரிக் SUV-யின் பெயர் என்ன?",
+    "en": "What is the name of Honda's first India-built electric SUV?"
+   },
+   "options": [
+    {
+     "ta": "ஹோண்டா பீட்டா",
+     "en": "Honda Beta"
+    },
+    {
+     "ta": "ஹோண்டா ஆல்பா",
+     "en": "Honda Alpha"
+    },
+    {
+     "ta": "ஹோண்டா டெல்டா",
+     "en": "Honda Delta"
+    },
+    {
+     "ta": "ஹோண்டா காமா",
+     "en": "Honda Gamma"
+    }
+   ],
+   "answer": "B",
+   "explain": {
+    "ta": "ஹோண்டா தனது முதல் இந்தியாவில் தயாரிக்கப்பட்ட எலக்ட்ரிக் SUV வாகனத்தை 'ஆல்பா' பெயரில் அறிமுகப்படுத்தியுள்ளது.",
+    "en": "Honda launches ALPHA, its first India-built electric SUV."
+   },
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxObm5DNHNmR2ZZZlZnck02TzZCYlpuWGJwRDlsWXlYclpsWV9OZlJUS2phOTJEMjFHUmNGTFExRTlabzBCVHNFOEdEQzZGTE9yTVNDaWI0UEZQY1dDT3B6ME1KRFNhWEVPY29wbWwtaE9tWXJWa2lzeHpBckhWZkMzUUhGeHdTNllxZUYzUnN3U1ZodVRUaHRWME0zcDJSSVF1NG5wM2tNTDI1TGRmQS14eFVEaEh2a0FYYzRMSDRCZzQtM0t2V3RWdGRpTnpXcjJDWEN3eVZsdnBwd2pwOW5uYjhFZGZuYXAxN3c?oc=5",
+   "headline": "Honda launches ALPHA, its first India-built electric SUV, with 51.3kWh LFP battery and 502km range - Electric & Hybrid Vehicle Technology International"
+  },
+  {
+   "id": "2026-12-03-8",
+   "unit": "B4",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "இங்கிலாந்தின் ராயல் சொசைட்டியின் வெளிநாட்டுச் செயலாளராக (Foreign Secretary) நியமிக்கப்பட்ட முதல் இந்தியர் யார்?",
+    "en": "Who became the first Indian appointed Foreign Secretary of UK’s Royal Society?"
+   },
+   "options": [
+    {
+     "ta": "டாக்டர் ஜகந்நாத் நாயக்",
+     "en": "Dr Jagannath Nayak"
+    },
+    {
+     "ta": "பேராசிரியர் கிருஷ்ணசுவாமி விஜயராகவன்",
+     "en": "Professor Krishnaswamy Vijayraghavan"
+    },
+    {
+     "ta": "ரஞ்சனா சோப்ரா",
+     "en": "Ranjana Chopra"
+    },
+    {
+     "ta": "எஸ்.என். ஸ்ரீகாந்த்",
+     "en": "S.N. Srikanth"
+    }
+   ],
+   "answer": "B",
+   "explain": {
+    "ta": "பேராசிரியர் கிருஷ்ணசுவாமி விஜயராகவன் இங்கிலாந்தின் ராயல் சொசைட்டியின் முதல் இந்திய வெளிநாட்டுச் செயலாளராக நியமிக்கப்பட்டுள்ளார்.",
+    "en": "Professor Krishnaswamy Vijayraghavan becomes first Indian appointed Foreign Secretary of UK’s Royal Society."
+   },
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPelkzN3FXdjJYTjhnVUpjQkJUeGxlcHVWRmFlMWo3bC1Uenl0QVlqcThKVGU5R0ZIdjJYanF5U2RzQkR0MmFKQUpIWUpNRWxTUXNTQ2poYU12SS1Xa1R6NXZqZmFhYWZIM0k4a0NsaW84LVhxM3ZHZVhkWGtmVnM4ZktsT1RTSHVIWnd0LWswb3Q0eGVBbUd2ZE1nVV9yRVFXU0I5aVVSZDliNUNIWHdFN2ttLVRpSFZMZFNyTHlGc2Z6YUJERS1YdkgwaFY?oc=5",
+   "headline": "Professor Krishnaswamy Vijayraghavan becomes first Indian appointed Foreign Secretary of UK’s Royal Society - News On AIR"
+  },
+  {
+   "id": "2026-12-03-9",
+   "unit": "B1",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "இந்தியாவின் முதல் TEA/TEB ராக்கெட் எஞ்சின் பற்றவைப்பு அமைப்பை (rocket engine ignition system) வெற்றிகரமாக நிரூபித்துக் காட்டிய அமைப்பு எது?",
+    "en": "Which entity demonstrated India’s first TEA/TEB rocket engine ignition system?"
+   },
+   "options": [
+    {
+     "ta": "ISRO",
+     "en": "ISRO"
+    },
+    {
+     "ta": "DRDO",
+     "en": "DRDO"
+    },
+    {
+     "ta": "The Guild",
+     "en": "The Guild"
+    },
+    {
+     "ta": "HAL",
+     "en": "HAL"
+    }
+   ],
+   "answer": "C",
+   "explain": {
+    "ta": "தி கில்ட் (The Guild) அமைப்பு இந்தியாவின் முதல் TEA/TEB ராக்கெட் எஞ்சின் பற்றவைப்பு அமைப்பை demonstrative செய்து காட்டியது.",
+    "en": "The Guild demonstrates India’s first TEA/TEB rocket engine ignition system."
+   },
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWkJqcXZDel9ReXlkbzFoZ0pNNXdHa1pUMC1oTExmbGphanZEV3puSURLb1lWZllKVmU5WEpKbXoyYlVGYjliYWVuLU9hLTUtaWt3ZUd6UTBJTEE5V2VaSWN1NDNGYVNPWms2REl1dHptWk0wNngteXYzSlA0X2VkUkhCYl9fR2I3MWgxWnRPV1lNUVZsTHJsZ0ZZdFhPWm1SNEtCTmZvblFjUDg0Z2Z3X1NieFVIUkZ6ajhHcTJXb1g4ZVhHVEVxQ3o1RjFYeXZWam5pNi01LXR6UdIB4AFBVV95cUxPLXZMMUF6WGlNWTRfblRnSGMxWG9NNENCaWhlQnpia0lxVHBIRFVteTNmTVNDb3NwcTk0SHcyQ25WbVdTS1pMRWRCRWdld016OXlmeXZJQ04wM1R4XzJ5amxjYUdEWkV1MXpna1pvQWhtRkR0QmtIXzF4aGhsSjZXV2g3aUN4ajZuajZ6NS14V0RraUZHTEdaSm4wQ056UHVvckVFZG5rbTlYaDJBdEhxNVNZUlRYaWU0ZTBjeWstYk90UUpkRFhfRTkwRUN1XzY4NWNMQ2lhMjZPM004UC1MRA?oc=5",
+   "headline": "The Guild demonstrates India’s first TEA/TEB rocket engine ignition system - BusinessLine"
+  }
+ ]
+}
