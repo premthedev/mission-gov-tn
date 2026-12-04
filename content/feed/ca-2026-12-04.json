@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-04",
+ "model": "gemini-3.5-flash-lite",
+ "questions": [
+  {
+   "id": "2026-12-04-1",
+   "unit": "B2",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "நன்பது மாத மறுவாழ்வுக்குப் பிறகு கடலில் விடப்பட்ட ஆலிவ் ரிட்லி கடல் ஆமை எந்த வகையைச் சேர்ந்தது?",
+    "en": "What kind of animal is the Juvenile Olive Ridley that was released into the sea after nine months of rehabilitation?"
+   },
+   "options": [
+    {
+     "ta": "குட்டி ஆமை",
+     "en": "Turtle"
+    },
+    {
+     "ta": "திமிங்கலம்",
+     "en": "Whale"
+    },
+    {
+     "ta": "சுறா",
+     "en": "Shark"
+    },
+    {
+     "ta": "டால்பின்",
+     "en": "Dolphin"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "ஒன்பது மாத மறுவாழ்வுக்குப் பிறகு இளம் ஆலிவ் ரிட்லி கடல் ஆமை கடலில் விடப்பட்டது.",
+    "en": "A juvenile Olive Ridley turtle was released into the sea after nine months of rehabilitation."
+   },
+   "url": "https://www.thehindu.com/news/cities/chennai/juvenile-olive-ridley-turtle-released-into-sea-after-eight-months-of-rehabilitation/article71773204.ece",
+   "headline": "Juvenile Olive Ridley turtle released into sea after nine months of rehabilitation"
+  }
+ ]
+}
