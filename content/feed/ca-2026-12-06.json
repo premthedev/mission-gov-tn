@@ -1,0 +1,244 @@
+{
+ "date": "2026-12-06",
+ "model": "gemini-3.5-flash-lite",
+ "questions": [
+  {
+   "id": "2026-12-06-1",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "தமிழ்நாட்டில் எத்தனை நியாயவிலைக் கடைகள் பல்பொருள் சில்லறை விற்பனை நிலையங்களாக (multi-purpose retail outlets) மாற்றப்பட உள்ளன?",
+    "en": "How many fair price shops in Tamil Nadu are to be converted into multi-purpose retail outlets?"
+   },
+   "options": [
+    {
+     "ta": "50",
+     "en": "50"
+    },
+    {
+     "ta": "100",
+     "en": "100"
+    },
+    {
+     "ta": "150",
+     "en": "150"
+    },
+    {
+     "ta": "200",
+     "en": "200"
+    }
+   ],
+   "answer": "B",
+   "explain": {
+    "ta": "தமிழ்நாட்டில் 100 நியாயவிலைக் கடைகள் பல்பொருள் சில்லறை விற்பனை நிலையங்களாக மாற்றப்பட உள்ளன.",
+    "en": "100 fair price shops in Tamil Nadu are to be converted into multi-purpose retail outlets."
+   },
+   "url": "https://www.thehindu.com/news/cities/chennai/100-fair-price-shops-to-be-converted-as-multi-purpose-retail-outlets/article71781787.ece",
+   "headline": "100 fair price shops to be converted as multi-purpose retail outlets"
+  },
+  {
+   "id": "2026-12-06-2",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "மின்சார ஆட்டோக்கள் வாங்குவதற்கு தமிழ்நாடு அரசு எவ்வளவு மானியம் அறிவித்துள்ளது?",
+    "en": "How much subsidy has the Tamil Nadu government announced for purchasing electric autos?"
+   },
+   "options": [
+    {
+     "ta": "ரூ. 50,000",
+     "en": "Rs. 50,000"
+    },
+    {
+     "ta": "ரூ. 75,000",
+     "en": "Rs. 75,000"
+    },
+    {
+     "ta": "ரூ. 1,00,000",
+     "en": "Rs. 1,00,000"
+    },
+    {
+     "ta": "ரூ. 25,000",
+     "en": "Rs. 25,000"
+    }
+   ],
+   "answer": "B",
+   "explain": {
+    "ta": "தமிழ்நாடு அரசு மின்சார ஆட்டோக்கள் வாங்குவதற்கு ரூ. 75,000 மானியம் அறிவித்துள்ளது.",
+    "en": "Tamil Nadu announced Rs 75,000 subsidy for electric auto purchases."
+   },
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONWZVZUhsc2JDVE1EcFRVcE1kTExMb0dFU1o4TldkNnlHV2V5QTlCQThrZzNFbHZkaG5FTE9oRjlDV0drNFoxSXIxWWVqUWctNkpXNm56NVVKc09GX1VUbFE3NVhtYnhMa3NsVE9kWTZYSjVoNmVMRExPdS12a29USHN2ZjJqOG5qWms5dl9UT1VMaWtOenR6UVBPYm1XQWQ5SjJXOdIBsgFBVV95cUxNU25VWUt4V3hzLWdETEx5WjZZUVRTYXlHanhfYVotZ1ZCdjltR1pPMnpTT3l1Z09PQVl4NkgtR3lWSi03YjhTT3dlLVl6ZnFuVHhUcVVQaHhlWHhoR3hWRFBLOV8yTGJGR1EycUk0THJCeWJBV1BDQW5KQ0lwZmZKOXF0Qm1vWFFHVmhoYUJ4dzAyZzh3RDlfaVAxNWMtMTJvbHBQU1VfRnNCWFpza1h0eTF3?oc=5",
+   "headline": "Tamil Nadu announces Rs 75,000 subsidy for electric auto purchases - DT Next"
+  },
+  {
+   "id": "2026-12-06-3",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "அரசுப் பள்ளி மாணவர்களுக்கான சிறப்பு நுழைவுத் தேர்வு பயிற்சித் திட்டமான 'வெற்றிப் பாதை' திட்டத்தின் கீழ் எத்தனை மாணவர்கள் பயனடைவர்?",
+    "en": "How many government school students will benefit under the 'Vetri Paathai' scheme, which provides special entrance exam coaching?"
+   },
+   "options": [
+    {
+     "ta": "14,000",
+     "en": "14,000"
+    },
+    {
+     "ta": "24,000",
+     "en": "24,000"
+    },
+    {
+     "ta": "34,000",
+     "en": "34,000"
+    },
+    {
+     "ta": "44,000",
+     "en": "44,000"
+    }
+   ],
+   "answer": "C",
+   "explain": {
+    "ta": "தமிழ்நாடு அரசு 34,000 அரசுப் பள்ளி மாணவர்களுக்காக 'வெற்றிப் பாதை' திட்டத்தைத் தொடங்கியுள்ளது.",
+    "en": "Tamil Nadu launched Vetri Paathai Scheme for special entrance exam coaching for 34,000 government school students."
+   },
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1oaE5FbkNmaVVPX19GcVpaSXJ6Vkd2NGdfd2xDVzE3TXZKTWdodEdxTUNaVDhhYUpBOWVoc2xQdGlJeTJYZ1dGREllbEtvZ0JrRTA4Z1FaVXowcEllWElGWmlDUEc3ckpDYkctNG9SNGFVQQ?oc=5",
+   "headline": "Tamil Nadu Launches Vetri Paathai Scheme: Special Entrance Exam Coaching for 34,000 Government School Students - LiveChennai"
+  },
+  {
+   "id": "2026-12-06-4",
+   "unit": "B1",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "மும்பையில் அறிமுகப்படுத்தப்பட்ட இந்தியாவின் முதல் முழுமையான மின்சார ஹைட்டோஃபாயில் பயணிகள் நீர்த் டாக்சியின் பெயர் என்ன?",
+    "en": "What is the name of India's first fully electric hydrofoil passenger water taxi launched in Mumbai?"
+   },
+   "options": [
+    {
+     "ta": "திவ்யான் (Devyaan)",
+     "en": "Devyaan"
+    },
+    {
+     "ta": "வருண் (Varun)",
+     "en": "Varun"
+    },
+    {
+     "ta": "சாகர் (Sagar)",
+     "en": "Sagar"
+    },
+    {
+     "ta": "ஜல்தூத் (Jaldoot)",
+     "en": "Jaldoot"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "மும்பையில் இந்தியாவின் முதல் முழுமையான மின்சார ஹைட்டோஃபாயில் பயணிகள் நீர்த் டாக்சி 'திவ்யான்' அறிமுகப்படுத்தப்பட்டது.",
+    "en": "Mumbai gets India's first fully electric hydrofoil passenger water taxi, Devyaan."
+   },
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSkZsdTJTWkl5S0VXd3FTTGl1NHhiSHJaeC1mQ05XRFhQOVBJTmkxWFplbGhGblZzUklRRFNjR1NBbF9XU2otSll2T0RwMExZa0NybG1iMDc1T09nMmRjR2g5S0UtTUx4dDVTbmN5QkNWVWNwbFllZUlXc0dOM2wxN3FUWm9ZTkVrNTBWVnZNMExWMkxiTW0wT0YzVXhlU3FVUVRJdkdvWTZCZS1SNTFiSHNwUmNIQdIBuwFBVV95cUxQZUFJb1oxejRoYnRqX3dyNmlZbkVmMUUxY29jdG1raDlQd1NEN2p4c3FjNGJWcjRVRDFRSnNzUG1vZ1NFVmk0QTA2Y2dLMTVISExfcFZBbm9xRHJzRlVvRVVGYzhTTmxkOVJ3dG00UG8yU3lmNUhRZk03N3ZlVlpTS3M2aEt1Q1djQk5VdTVldTRGQVQwSVE3YTJsVm1DaFpUekhGSlBaTGR1azgxYjh1RU9fa25OcjlCSTI4?oc=5",
+   "headline": "Mumbai Gets India’s First Fully Electric Hydrofoil Passenger Water Taxi, Devyaan - Curly Tales"
+  },
+  {
+   "id": "2026-12-06-5",
+   "unit": "B3",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "TOISA 2026 விருதுகளில் வாழ்நாள் சாதனையாளர் (Lifetime Achievement) விருதை வென்ற இந்திய கிரிக்கெட் வீரர் யார்?",
+    "en": "Which Indian cricket legend won the Lifetime Achievement award at TOISA 2026?"
+   },
+   "options": [
+    {
+     "ta": "சச்சின் டெண்டுல்கர்",
+     "en": "Sachin Tendulkar"
+    },
+    {
+     "ta": "ராகுல் திராவிட்",
+     "en": "Rahul Dravid"
+    },
+    {
+     "ta": "விரேந்தர் சேவாக்",
+     "en": "Virender Sehwag"
+    },
+    {
+     "ta": "எம். எஸ். தோனி",
+     "en": "M. S. Dhoni"
+    }
+   ],
+   "answer": "C",
+   "explain": {
+    "ta": "இந்திய கிரிக்கெட் வீரர் விரேந்தர் சேவாக் TOISA 2026 இல் வாழ்நாள் சாதனையாளர் விருதை வென்றார்.",
+    "en": "India great Virender Sehwag wins Lifetime Achievement award at TOISA 2026."
+   },
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQS1VKMncxOG9YczkzOURSVlNBTHAwVk9TNjVqQ3J0TVN6eXlYVk5QLVdMWklWUVdzdVJXSFR1akpmb01KRVN2RlhHUjBWSzBtWUJ4SjNCNjFoRDF5eUZMcmI5dVlEMHJwYnU5b01DOUM5THZJdHRYRnZSeUlwNHByWDNVV3R6RlJacl9FVVRobW9mWEdXa2hyYW9Odl85QTdLMldtVnRwRHo4YUtWSFlXc3IxMmVUWUM1dzRZY1NwdzViMDZMNW5OSmRwOVR5bXFmWlhGeW9aUDVCa0I3UlRkemJkeXQxMG1YX0FzZTZoNkFvcThIa3RFamlZNkN1ZFVKMmtyb9IBigJBVV95cUxONVhuWGpyR0VqS0RHNm9iQ0xEMHJnMDNHOE1WQXVST2gxX0tKSjMxQzVERHVjVVltcXVEakN2RlFlUXZwVE5kRld2TV9hcFdiNVYxbDh6U29hSlQwQ3RTNDcwbjY5WWMzTG5yNUpucVVpdlVxSjhqQjdpMGRaSFJVWFVncE1kRFF2YlpKTURGNjlncTl6bXlySW9ycTRwY1p1U25tVlFIMDdmOGI0d2p2M0s3cTY5aGFsbVZMQ3FLYnZKTlJDeW1oaDVlZUlJRmtrT2pBd2dwYV8tVWdhN0o2NXU4VTJNX0VQTmQwV2lXZlZYOXV5YWdqcENOYkpuU3RyZURJRG9oNnZodw?oc=5",
+   "headline": "Virender Sehwag's fearless legacy honoured: India great wins Lifetime Achievement award at TOISA 2026 - The Times of India"
+  },
+  {
+   "id": "2026-12-06-6",
+   "unit": "B2",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "ஹிமாங்க் திட்டம் (Project Himank) லே நகரில் தனது எத்தனையாவது நிறுவன தினத்தை (स्थापना दिवस) கொண்டாடியது?",
+    "en": "Project Himank celebrated its __ establishment day in Leh?"
+   },
+   "options": [
+    {
+     "ta": "32வது",
+     "en": "32nd"
+    },
+    {
+     "ta": "42வது",
+     "en": "42nd"
+    },
+    {
+     "ta": "52வது",
+     "en": "52nd"
+    },
+    {
+     "ta": "62வது",
+     "en": "62nd"
+    }
+   ],
+   "answer": "B",
+   "explain": {
+    "ta": "ஹிமாங்க் திட்டம் லே நகரில் தனது 42வது நிறுவன தினத்தைொண்டாடியது.",
+    "en": "Project Himank celebrated its 42nd establishment day in Leh."
+   },
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346055",
+   "headline": "हिमांक परियोजना ने लेह में अपना 42वां स्थापना दिवस मनाया"
+  },
+  {
+   "id": "2026-12-06-7",
+   "unit": "B1",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "மத்திய அமைச்சர் ஜிதேந்திர சிங் இந்தியா முழுவதும் உள்ள நிறுவனங்களில் புதிதாக எத்தனை இளங்கலை 'குவாண்டம்' கற்பித்தல் ஆய்வகங்களைத் தொடங்கி வைத்தார்?",
+    "en": "Dr. Jitendra Singh launched how many additional undergraduate 'Quantum' teaching laboratories across institutions in India?"
+   },
+   "options": [
+    {
+     "ta": "13",
+     "en": "13"
+    },
+    {
+     "ta": "23",
+     "en": "23"
+    },
+    {
+     "ta": "33",
+     "en": "33"
+    },
+    {
+     "ta": "43",
+     "en": "43"
+    }
+   ],
+   "answer": "B",
+   "explain": {
+    "ta": "டாக்டர் ஜிதேந்திர சிங் ஏற்கனவே உள்ள 23 ஆய்வகங்களுடன் மேலும் 23 குவாண்டம் கற்பித்தல் ஆய்வகங்களைத் தொடங்கினார்.",
+    "en": "Dr. Jitendra Singh launched 23 additional undergraduate 'Quantum' teaching laboratories across India."
+   },
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346038",
+   "headline": "डॉ. जितेंद्र सिंह ने भारत भर के संस्थानों में पहले से स्थापित 23 स्नातक 'क्वांटम' शिक्षण प्रयोगशालाओं के अतिरिक्त 23 और प्रयोगशालाओं का शुभारंभ किया"
+  }
+ ]
+}
