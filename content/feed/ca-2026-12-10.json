@@ -1,0 +1,244 @@
+{
+ "date": "2026-12-10",
+ "model": "gemini-3.5-flash-lite",
+ "questions": [
+  {
+   "id": "2026-12-10-1",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "சிங்காபெங்கள் தொழில்முனைவோர் கடன் திட்டத்தின் கீழ் எத்தனை சுயஉதவிக் குழுக்களுக்கு ரூ.3,833 கோடி வழங்கப்பட்டுள்ளது?",
+    "en": "How many SHGs have been disbursed ₹3,833 crore under the Singapengal Entrepreneurship Credit scheme?"
+   },
+   "options": [
+    {
+     "ta": "25,400",
+     "en": "25,400"
+    },
+    {
+     "ta": "39,510",
+     "en": "39,510"
+    },
+    {
+     "ta": "45,200",
+     "en": "45,200"
+    },
+    {
+     "ta": "50,100",
+     "en": "50,100"
+    }
+   ],
+   "answer": "B",
+   "explain": {
+    "ta": "சிங்காபெங்கள் திட்டத்தின் கீழ் 39,510 சுயஉதவிக் குழுக்களுக்கு ₹3,833 கோடி வழங்கப்பட்டுள்ளது.",
+    "en": "₹3,833 crore has been disbursed to 39,510 SHGs under the Singapengal scheme."
+   },
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/3833-crore-disbursed-to-39510-shgs-under-singapengal-entrepreneurship-credit-scheme/article71799393.ece",
+   "headline": "₹3,833 crore disbursed to 39,510 SHGs under Singapengal Entrepreneurship Credit scheme"
+  },
+  {
+   "id": "2026-12-10-2",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "கல்லூரி மாணவர்களுக்கு எத்தனை இலவச மடிக்கணினிகளை வழங்க தமிழக அரசு திட்டமிட்டுள்ளது?",
+    "en": "How many free laptops are planned to be distributed to college students by the Tamil Nadu government?"
+   },
+   "options": [
+    {
+     "ta": "3.5 லட்சம்",
+     "en": "3.5 lakh"
+    },
+    {
+     "ta": "5.0 லட்சம்",
+     "en": "5.0 lakh"
+    },
+    {
+     "ta": "6.5 லட்சம்",
+     "en": "6.5 lakh"
+    },
+    {
+     "ta": "8.0 லட்சம்",
+     "en": "8.0 lakh"
+    }
+   ],
+   "answer": "C",
+   "explain": {
+    "ta": "தமிழக அரசு கல்லூரி மாணவர்களுக்கு 6.5 லட்சம் இலவச மடிக்கணினிகளை வழங்கவுள்ளது.",
+    "en": "The Tamil Nadu government is to distribute 6.5 lakh free laptops to college students."
+   },
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVDUtWWlXektJYnA0RnFiNm91NDR6UTd0Yk1BcWFfY3FoN0NJV3NEanBZUTVpZlpWSk8tY2xoNUMtSVJ1U0sycWduSVAwX3NZanY4MnZ1M1BaWFI3LUxnUnJCcnk4TC1HQ2ZlZ21QbmVzdDdUMkhDLWFLT1htQ1luRHQ2YThjdkt6U25GTmw4TlhvWkdnTEpMYTU0d2lteFFoUjkzLW8ybUNIU1dwU3ZDeVkzUnVXbXFMZUVTcnBqOTExQkFWNlVBNmp5UVQtLU9mVDA2WVRuQkY3SWk3Nk55V3BR?oc=5",
+   "headline": "Tamil Nadu to distribute 6.5 lakh free laptops to college students - ET Education"
+  },
+  {
+   "id": "2026-12-10-3",
+   "unit": "B4",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "போதைப்பொருள் தடுப்புப் பிரிவின் கீழ் தமிழக அரசு எத்தனை புதிய அலகுகளைத் தொடங்கியுள்ளது?",
+    "en": "How many anti-drug task force units has the Tamil Nadu government launched?"
+   },
+   "options": [
+    {
+     "ta": "45",
+     "en": "45"
+    },
+    {
+     "ta": "55",
+     "en": "55"
+    },
+    {
+     "ta": "65",
+     "en": "65"
+    },
+    {
+     "ta": "75",
+     "en": "75"
+    }
+   ],
+   "answer": "C",
+   "explain": {
+    "ta": "தமிழக அரசு 65 போதைப்பொருள் தடுப்புப் படை அலகுகளைத் தொடங்கியுள்ளது.",
+    "en": "The TN govt launched 65 units of the anti-drug task force."
+   },
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSVBOMjNqMmRWbFRPa3h6LWQya2pZdjVnUHNJNmQydjRTRHJ0SHRnVGRHWmRKanRPbm1CbF9wc2E1QndYSE1fdjZBUF9INGExUEhMVi1UTnFXWnBaa2l2azR3dUIyTVR1LVZxbVNHdU9sTjM2SGQ0Y3NJNzN1WUhvdUVuWEJyZ1JPaV9HSWJ3eEJLZFBzOVNQM1JNTGpyOVJUZ255ZUtSbG54UWZt0gG6AUFVX3lxTE1mT01XZUN2R0pGVmpRZnYtZjRhQWZ2aFBZLWhJS1dFNnNxdDJpYVV6STR3THJhVXNtZUF5WXBweGRmYXhCT1RSTDI2NE11cDRZZk85a0Y0RTNqdVE0M2dfbmswSjQ4TWFuUzZxWGQ4dEg1YzBhX3BKMDFGU0ZvenlKQTNxaElOSE5zWGlxemV3Wlp0Sm4yYXBvdWZDTTlHMTBPYjVsdVNKQTBBZ0hMSER2c0thQ2hrd25YUQ?oc=5",
+   "headline": "TN govt launches 65 units of anti drug task force; to get 1,625 personnel - DT Next"
+  },
+  {
+   "id": "2026-12-10-4",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "தமிழ்நாட்டில் எத்தனை ஓய்வூதிய பயனாளிகளுக்கு பயோமெட்ரிக் சரிபார்ப்பு கட்டாயமாக்கப்பட்டுள்ளது?",
+    "en": "Biometric verification has been made mandatory for how many pension beneficiaries in Tamil Nadu?"
+   },
+   "options": [
+    {
+     "ta": "10.5 லட்சம்",
+     "en": "10.5 lakh"
+    },
+    {
+     "ta": "15.2 லட்சம்",
+     "en": "15.2 lakh"
+    },
+    {
+     "ta": "19.7 லட்சம்",
+     "en": "19.7 lakh"
+    },
+    {
+     "ta": "25.0 லட்சம்",
+     "en": "25.0 lakh"
+    }
+   ],
+   "answer": "C",
+   "explain": {
+    "ta": "தமிழ்நாட்டில் 19.7 லட்சம் ஓய்வூதிய பயனாளிகளுக்கு பயோமெட்ரிக் சரிபார்ப்பு கட்டாயமாக்கப்பட்டுள்ளது.",
+    "en": "Biometric check is a must for 19.7L pension beneficiaries in Tamil Nadu."
+   },
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZy0zdnhHYU5SZWNGbzdyd2V0QUF0MFA3YXRSV2RyNElFaHhLdkY5QVpya3ZaQ2xEdlJsQVNEeEtWX0V5ZUZpc0JkUTB1eml0RUFxTjVNVU9VX2ZnbTdDY1FBaVNISEpKMnhRakdTR0RDWkJaR3FnYXRBTWxpWnRFRGdxRXlEeDY4dkVhUzZHUWthTHZBV016QXJzNEpDUzdUcHdyOGM2WXY4cXFsY2VUanhZb2cxVXpUdHQwR1JsYTJnYTljeXVv0gHUAUFVX3lxTE9PX2pCTEkyVVpVRjJqZE1aTTV5QWNzLVVvM0NCZWZPZzVuQ1N1RG54Nzg5cmo3dU9jSGZNQU1YY2paci10VTBoMjFoaEVGN1k4c1dBOVZNRVE4Q1NYQkFNVVV0QVAzTFI5OWpLRVZaLWdqQlNwYUUtZnN5YkVSMWxjN3RWQk9GQTlxTHJTOU41ZEJ5b0ZsbVF0MmNHWURSck8wQ2xuTU04T29NYVRIelRVbDZIVHZ3Q0FaRlhXYlZNSk41RkNSRG13Q3IxaW0zU0x3Y1di?oc=5",
+   "headline": "Biometric check must for 19.7L pension beneficiaries in Tamil Nadu - The New Indian Express"
+  },
+  {
+   "id": "2026-12-10-5",
+   "unit": "B1",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "இந்தியாவின் முதல் டெங்கு தடுப்பூசியான கியூடெங்கா (QDENGA) எப்போது சந்தைக்கு வரவுள்ளது?",
+    "en": "When is India's first dengue vaccine, QDENGA, scheduled to be launched?"
+   },
+   "options": [
+    {
+     "ta": "சனவரி 2027",
+     "en": "January 2027"
+    },
+    {
+     "ta": "மார்ச் 2027",
+     "en": "March 2027"
+    },
+    {
+     "ta": "சூன் 2027",
+     "en": "June 2027"
+    },
+    {
+     "ta": "செப்டம்பர் 2027",
+     "en": "September 2027"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "இந்தியாவின் முதல் டெங்கு தடுப்பூசியான கியூடெங்கா ஜனவரி 2027 இல் அறிமுகப்படுத்தப்படவுள்ளது.",
+    "en": "India's first dengue vaccine QDENGA is to be launched in January 2027."
+   },
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOd1YyUHgzR2RrOF90bGRGOXNTbGlvV1dDcFg5MG9wVjdKNXdJRjhQaV8xMElhSUFTU1l0VGRXTmR5WUpycmpPUThDUUZYNm1uWFBscFE1Q3JJNVpzc2NXekpja29qa2Nxb1EyNzdPa3VTRGlQMTUyaFlCalYwa1hIR2hTNGNiX3pkX245anlPTU81Q2luckItTjFNbzVhZkFONGZfcU1NODlBZjRTUngzaVVoa2FvZ3g3bW9aMUtVUGRWY1lrQ3FQUw?oc=5",
+   "headline": "India's First Dengue Vaccine To Be Launched In January 2027: What You Should Know About QDENGA? - NDTV"
+  },
+  {
+   "id": "2026-12-10-6",
+   "unit": "B1",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "ஏர் இந்தியா நிறுவனம் தனது முதல் எந்த ரக விமானத்தை இந்தியாவில் பெற்றுள்ளது?",
+    "en": "Which first aircraft model has Air India received in India?"
+   },
+   "options": [
+    {
+     "ta": "போயிங் 777",
+     "en": "Boeing 777"
+    },
+    {
+     "ta": "ஏர்பஸ் ஏ350-1000",
+     "en": "Airbus A350-1000"
+    },
+    {
+     "ta": "ஏர்பஸ் ஏ320 நியோ",
+     "en": "Airbus A320neo"
+    },
+    {
+     "ta": "போயிங் 737 மேக்ஸ்",
+     "en": "Boeing 737 MAX"
+    }
+   ],
+   "answer": "B",
+   "explain": {
+    "ta": "ஏர் இந்தியா நிறுவனம் தனது முதல் ஏர்பஸ் ஏ350-1000 விமானத்தைப் பெற்றுள்ளது.",
+    "en": "Air India has received its first Airbus A350-1000 in India."
+   },
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNeEpMVVhXNkxHYjFDaE94Zlp2WTRrR2lHSHZGNjl0bDdyVE4xMWRieG95Qm1lUjBXd1FzQVAtWUk5S1UtSG15Y3pxVFdBVWt1eXh4SF94X3pocTZTZWJPV09FazZlbGdiZXJ1U3g1dUNmdmVuTG5XUFYzQ2hTUl9lOUhEdTlHS2pNVGRPTUl2dzNnNHRaQXljNDdEbjc4VGNtejd1SGVZd2hweHVUdWlYeEp0bXFUWGZkR1ljOW4zd3VzOW9TUExWdWx5YjFwSGR0X0tFUHAtRllwUQ?oc=5",
+   "headline": "Air India Receives First Airbus A350-1000 in India - Construction World"
+  },
+  {
+   "id": "2026-12-10-7",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "ரிமோவா (Rimowa) நிறுவனம் தனது முதல் கடையை எந்த நகரத்தில் தொடங்கியுள்ளது?",
+    "en": "In which city has Rimowa launched its first store?"
+   },
+   "options": [
+    {
+     "ta": "சென்னை",
+     "en": "Chennai"
+    },
+    {
+     "ta": "மும்பை",
+     "en": "Mumbai"
+    },
+    {
+     "ta": "பெங்களூரு",
+     "en": "Bengaluru"
+    },
+    {
+     "ta": "புது தில்லி",
+     "en": "New Delhi"
+    }
+   ],
+   "answer": "C",
+   "explain": {
+    "ta": "ரிமோவா நிறுவனம் தனது முதல் கடையை பெங்களூருவில் தொடங்கியுள்ளது.",
+    "en": "Rimowa launched its first store in Bengaluru."
+   },
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZ19ScEJWSWMwZnlMdmktLWhxdUN5MjlyeXlvMlJYV2dKcTlxTmkyek9rLTJpWFY5YXBrSkFhN1NYYUMxeldWZVJmbmlkMEZocE5lYTU5alpXR04wNVVTSnRRU2llWDJFcWxxZVg2a2poemVNTUFRb2RpZ01jRS1NV2hzR3NaaVB1dTI0aXBkOWlyUQ?oc=5",
+   "headline": "Rimowa launches first store in Bengaluru - FashionNetwork India"
+  }
+ ]
+}

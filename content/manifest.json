@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T11:53:40.266Z",
+ "generatedAt": "2026-12-10T15:16:57.991Z",
  "files": [
   {
    "path": "cheats/a1-letters.json",
@@ -162,6 +162,10 @@
    "sha": "6ec82e490254"
   },
   {
+   "path": "feed/ca-2026-12-10.json",
+   "sha": "2ae1c42cd632"
+  },
+  {
    "path": "kural20.json",
    "sha": "d454848487e4"
   },
@@ -243,7 +247,7 @@
   },
   {
    "path": "questions/pyq-vao-2016-gt.json",
-   "sha": "6015f2c2cca6"
+   "sha": "c5b96110d254"
   }
  ]
 }
