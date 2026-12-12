@@ -1,0 +1,278 @@
+{
+ "date": "2026-12-12",
+ "model": "gemini-3.5-flash-lite",
+ "questions": [
+  {
+   "id": "2026-12-12-1",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "சென்னையில் தனது வளாகத்தைத் தொடங்கியுள்ள மேற்கு ஆஸ்திரேலியா பல்கலைக்கழகம் (University of Western Australia) அமைந்துள்ள சாலை எது?",
+    "en": "Which road in Chennai houses the newly opened campus of the University of Western Australia?"
+   },
+   "options": [
+    {
+     "ta": "அண்ணா சாலை",
+     "en": "Anna Salai"
+    },
+    {
+     "ta": "வேளச்சேரி முக்கிய சாலை",
+     "en": "Velachery Main Road"
+    },
+    {
+     "ta": "ஜி.எஸ்டி சாலை",
+     "en": "GST Road"
+    },
+    {
+     "ta": "மவுண்ட் ரோடு",
+     "en": "Mount Road"
+    }
+   ],
+   "answer": "B",
+   "explain": {
+    "ta": "மேற்கு ஆஸ்திரேலியா பல்கலைக்கழகம் சென்னையின் வேளச்சேரி முக்கிய சாலையில் உள்ள ஒன் நேஷனல் பார்க் வளாகத்தில் தனது வளாகத்தைத் திறந்துள்ளது.",
+    "en": "The University of Western Australia opened its Chennai campus on Velachery Main Road."
+   },
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/university-of-western-australia-opens-campus-in-chennai/article71804795.ece",
+   "headline": "University of Western Australia opens campus in Chennai"
+  },
+  {
+   "id": "2026-12-12-2",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "தமிழ்நாடு அரசு கல்லீரல் மாற்று அறுவை சிகிச்சைக்கு அதிகபட்சமாக எவ்வளவு நிதி உதவி வழங்குகிறது?",
+    "en": "What is the maximum amount covered by the Tamil Nadu government for a liver transplant?"
+   },
+   "options": [
+    {
+     "ta": "₹10 லட்சம்",
+     "en": "₹10 lakh"
+    },
+    {
+     "ta": "₹15 லட்சம்",
+     "en": "₹15 lakh"
+    },
+    {
+     "ta": "₹22 லட்சம்",
+     "en": "₹22 lakh"
+    },
+    {
+     "ta": "₹30 லட்சம்",
+     "en": "₹30 lakh"
+    }
+   ],
+   "answer": "C",
+   "explain": {
+    "ta": "தமிழ்நாடு அரசு ஒரு கல்லீரல் மாற்று அறுவை சிகிச்சைக்கு ₹22 லட்சம் வரை செலவுகளை ஏற்கிறது.",
+    "en": "The Tamil Nadu government covers up to ₹22 lakh per liver transplant."
+   },
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOVlVYUHZtT005TXIxTS1SRnUxRm9QZ1VzQ2piZmhXQkNNNi1uRHIzN0M3eXNWeGFRNnV5TGQtTDVWX3gxWUNCdlViT01fWng3RUhCM3NuQjd0SEc1a1FQR1R0UFhLU2JxX2lLVlNHTGpvdFgxN0NzNmZqSUtMTDh2alNLWWxLODU2SDI1V2FaRnFONEhaWFBkS3hucnl1cjVzLTFYZmxjVW40Zmx2SjdKMTdKNzdyd3RnbVp4b2tvSnhaYnZTc0w0Z21MNWVnU0U1WUtlT2lPeEVwSUtjV3fSAeMBQVVfeXFMTUJrRmVzc3FJdjZhaDl3ejZaV0N6eXc1MGJTLXBNMzM1anpGVjZ5NnRSZ3dYbXV4N0w1RzJ2d29NQzdHeExCUi0yeHhJcGtYSzlrM3hwUnY3d0dhYWRJQ1JtNDJ0LUpUN3JOUElvSWp6eWUxNC1tSEpfTXR3c0t5Tlhmd0dfRkt2TWgyOEctcVdPbDB1d196bjh4ckxxTnNob3locDkzX1oyVC0yNk5BY1ZKUjlBUjBjWjBzUkVONWtUb19aNms3T0pkVE5rekh5Vkc4b01iRGtRay11RXJoRF9FVGM?oc=5",
+   "headline": "Tamil Nadu govt covers up to ₹22 lakh per liver transplant, says Arunraj - The Times of India"
+  },
+  {
+   "id": "2026-12-12-3",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "வீடுகளில் மின்சார வாகனங்களை சார்ஜ் செய்ய ஏதுவாக, தமிழ்நாடு குடியிருப்போர் நலச் சங்கங்களுக்கு (RWAs) வழங்கப்படும் அதிகபட்ச மானியம் எவ்வளவு?",
+    "en": "What is the maximum subsidy offered to Tamil Nadu RWAs for installing home EV charging stations?"
+   },
+   "options": [
+    {
+     "ta": "₹25,000",
+     "en": "₹25,000"
+    },
+    {
+     "ta": "₹50,000",
+     "en": "₹50,000"
+    },
+    {
+     "ta": "₹75,000",
+     "en": "₹75,000"
+    },
+    {
+     "ta": "₹1,00,000",
+     "en": "₹1,00,000"
+    }
+   ],
+   "answer": "B",
+   "explain": {
+    "ta": "தமிழ்நாட்டில் குடியிருப்போர் நலச் சங்கங்கள் மின்சார வாகனங்களை சார்ஜ் செய்யப் ₹50,000 வரை மானியம் பெறலாம்.",
+    "en": "Tamil Nadu RWAs can get up to Rs 50,000 subsidy for EV charging stations."
+   },
+   "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxQNF80ODBkeWdpZmVvTXh3X3QwM2tmX0R2a3NrWEZlTTR0UW1YeS0zOU9rd1FSODVGellJQWZDSzdXazltUENWTHpRUDRGNTBINXlvM2NwQWhaNERmSjhRQTI0cXhYTUV0UkpRSUZ1TTNiaG9rUzc1QkJNLUpraDBPbGtzLWxONEhhc2FiT2g1ajIycVNCSkZxTTUzR19DZGFZdEdYVDl4TDNxdjZUUUFseXk5VWUyeG9oa1pDZmNzRFlnZ1ZjZjRvWHlVREZWZnNnMDNjamg4bGpLS2Y0RE56Rk5BNnl6MlB2QjRMdEhETTljaG13cmFHU0VnRUVVeUd0cmdPZ21VRkFUOEpRWmEwYTJQWTJia25CcmstXzE5VzhvUVBHR29FdXplbkt6b0JQU05EN1Q0R2lCMERSaUljTlNxOGtBTTRXUklMX1FwRXYyU0M0RXp6eWxaeGx4NHRQanY3Rk53WjItOS13U3hVdGY5bDNTN0ZiZFHSAf8CQVVfeXFMUHd1SkJYVUZjNkhrQ0kyRG9rRVFHcVpxblpSeUFkSmdUMktPLS1iZzAxVTRBYkFiSS1ubFhYLVdubVFSNEo4TjE1bllLVndQRDNBQlZqcko0UWlWYXhkampaTnpXUWdEdHpSRFgwbUx0UkZKRVZDclQxV2xBWW1TZHUwNVFMYUJUcVlhRVFYMmNjLS12R042QXlyQlh1TThKTGNFSXlOMncxdXVFQTNWUXNGTU1nYUZMMTRDNmZSbGFjRVRJX0w2b29rc194WVhnZ19aTzF4YlZMUk4xV3gtQVAyYjJVZm5xWHFVSWxzZlU4WXZnRFQ0Q0VUTU5uUHNzeUJIRm5MOXpHX2FwM214OXFDcTk4ZVdKcS0za1hnODM0aVlpZmt5eW5icmo5ODg5UlBESDBWcU1jSWVsR0t0V0REOEF5RXQ1bk1zcW9XUFpJS2V1NVJZUVYxYXhIbXQ0aHFzanJDUVBhcmU0RkVFcVNPNlZ2N2d2ZWplTlVOcDQ?oc=5",
+   "headline": "Planning to charge your electric vehicle at home? Tamil Nadu RWAs can get up to Rs 50,000 subsidy to inst - The Times of India"
+  },
+  {
+   "id": "2026-12-12-4",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "குத்தகை விவசாயிகளுக்காகத் தமிழ்நாடு அரசு அறிமுகப்படுத்திய புதிய அடையாள அட்டை முறை எது?",
+    "en": "What is the new ID system introduced by the Tamil Nadu government for tenant farmers?"
+   },
+   "options": [
+    {
+     "ta": "உழவர் அடையாள அட்டை",
+     "en": "Uzhavar ID Card"
+    },
+    {
+     "ta": "பயிர் காப்பீட்டு அட்டை",
+     "en": "Crop Insurance Card"
+    },
+    {
+     "ta": "சாகுபடி விவசாயி அடையாள அட்டை",
+     "en": "Cultivator Farmer ID"
+    },
+    {
+     "ta": "கிராமிய விவசாயி அட்டை",
+     "en": "Rural Farmer ID"
+    }
+   ],
+   "answer": "C",
+   "explain": {
+    "ta": "தமிழ்நாடு அரசு குத்தகை விவசாயிகளுக்காகச் சாகுபடி விவசாயி அடையாள அட்டையை (Cultivator Farmer ID) அறிமுகப்படுத்தியுள்ளது.",
+    "en": "Tamil Nadu introduced the Cultivator Farmer ID for tenant farmers."
+   },
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA0MkRUTUFpRERPeHg3U0xOTFFVLTd0UVRoYm5vNlR3NWV6bzgtcjRZZ1NqQmFrN1IxMldRSUZrelNWU01teElXdjNQTXgteHdlTFoyZXRVdmxMX2ZZd0p3eng3OGRNV0VrbUtTeWYyaw?oc=5",
+   "headline": "Tamil Nadu Introduces Cultivator Farmer ID for Tenant Farmers, Sanctions Rs 2 Crore for Uzhavar AI Scheme - LiveChennai"
+  },
+  {
+   "id": "2026-12-12-5",
+   "unit": "B4",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "சீருடைப் பணியாளர் தேர்வாணையத் தேர்வுகளில் முறைகேடுகளைத் தவிர்க்க எந்த முறையில் பயோமெட்ரிக் அங்கீகாரம் கொண்டுவரப்படும் என அமைச்சர் தெரிவித்தார்?",
+    "en": "Which biometric authentication method was announced by the T.N. Minister to prevent malpractices in uniformed services recruitment exams?"
+   },
+   "options": [
+    {
+     "ta": "கண் கருவிழி அங்கீகாரம்",
+     "en": "Iris authentication"
+    },
+    {
+     "ta": "ஆதார் அடிப்படையிலான பயோமெட்ரிக் அங்கீகாரம்",
+     "en": "Aadhaar-based biometric authentication"
+    },
+    {
+     "ta": "கைரேகை மட்டுமே",
+     "en": "Fingerprint only"
+    },
+    {
+     "ta": "முக அங்கீகாரம்",
+     "en": "Facial recognition"
+    }
+   ],
+   "answer": "B",
+   "explain": {
+    "ta": "சீருடைப் பணியாளர் தேர்வுகளில் സുതാര്യతையை உறுதிப்படுத்த ஆதார் அடிப்படையிலான பயோமெட்ரிக் அங்கீகாரம் செயல்படுத்தப்படும்.",
+    "en": "Aadhaar-based biometric authentication is announced for uniformed services recruitment examinations."
+   },
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/aadhaar-based-biometric-authentication-for-uniformed-services-recruitment-examinations-says-tn-minister/article71805752.ece",
+   "headline": "Aadhaar-based biometric authentication for uniformed services recruitment examinations, says T.N. Minister"
+  },
+  {
+   "id": "2026-12-12-6",
+   "unit": "B1",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "வானிலை முன்னறிவிப்பை வலுப்படுத்த இந்தியாவின் முதல் மேம்பட்ட மைக்ரோவேவ் ரேடியோமீட்டர் எங்கு inaugurate செய்யப்பட்டது?",
+    "en": "Where was India’s first advanced Microwave Radiometer inaugurated to strengthen weather forecasting?"
+   },
+   "options": [
+    {
+     "ta": "ஸ்ரீநகர்",
+     "en": "Srinagar"
+    },
+    {
+     "ta": "ஜம்மு",
+     "en": "Jammu"
+    },
+    {
+     "ta": "சிம்லா",
+     "en": "Shimla"
+    },
+    {
+     "ta": "டேராடூன்",
+     "en": "Dehradun"
+    }
+   ],
+   "answer": "B",
+   "explain": {
+    "ta": "வானிலை முன்னறிவிப்பை வலுப்படுத்த ஜம்முவில் இந்தியாவின் முதல் மேம்பட்ட மைக்ரோவேவ் ரேடியோமீட்டர் inaugurate செய்யப்பட்டது.",
+    "en": "India’s first advanced Microwave Radiometer was inaugurated in Jammu to strengthen weather forecasting."
+   },
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeUcwUDFYN29zZWE5OXNqajY1dkwzYkFvZW5TUHgwTWRiRWlHeWJBQ2hvZ2hPdzA4S3VjdnVyRFU3R3F1TzEzeHZKc1Nhajc0aVdKbmxnSlRBR2tBRkhGMWxtUW9vdGRvckhtbzBqYnJ2aVVpSkV0cmR0RUdHR1FacVhHRUxCdkttTUVpVlJrMFRPOGc1Wmg2VzhxUWxiUHJGdFpYaFJneVpxdzdvMlQ2Nk1WTm96S2hrSGxLZDFuN3I?oc=5",
+   "headline": "India’s first advanced Microwave Radiometer inaugurated in Jammu to strengthen weather forecasting - News On AIR"
+  },
+  {
+   "id": "2026-12-12-7",
+   "unit": "B1",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "முழுமையான உள்நாட்டுத் தயாரிப்பான முதல் AK-203 தாக்குதல் துப்பாக்கிக்கு என்ன பெயரிடப்பட்டுள்ளது?",
+    "en": "What is the name given to India's first fully indigenous AK-203 assault rifle?"
+   },
+   "options": [
+    {
+     "ta": "வஜ்ரா",
+     "en": "Vajra"
+    },
+    {
+     "ta": "ஷெர்",
+     "en": "Sher"
+    },
+    {
+     "ta": "தேஜஸ்",
+     "en": "Tejas"
+    },
+    {
+     "ta": "பிரபல்",
+     "en": "Prabal"
+    }
+   ],
+   "answer": "B",
+   "explain": {
+    "ta": "முழுமையான உள்நாட்டுத் தயாரிப்பான AK-203 தாக்குதல் துப்பாக்கிக்கு 'ஷெர்' (Sher) என்று பெயரிடப்பட்டுள்ளது.",
+    "en": "India's first fully indigenous AK-203 assault rifle has been named 'Sher'."
+   },
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPOUgwMDZUQjBTYzBxYmR3WUtzOGt5VUFlcnlsX0JGNGJ5UnZUVUpTdmN5R1E4d3QySnRZOFB3Y3huWXBORFVoSEpWTkN5Z0gzTFFISUVaM3lXLUlZNW5jRkdkLXRXaDJLVENxR1VrZGUtQ3daU3VTLXRnajE1VHlfWFc0TVo2T2RSZEQwN2lZVkZBT1dOODNpeG8xNHdLU2pObGJxTk9uakl5amN6N0o5dks5RzVVOWRrdjZHU3h6S1hWeDRPMUlXaWxpREJqQUFZWEd5UNIB2gFBVV95cUxNOEV0ZFE0WlN1clZZY2QyZi1nWWZuOGR4cDZTRnlSWTlCOFBleTlqdWJYQ2JrQjRsS1laNmt5dHp0dmdOcWwxSUR5LW90UnFsVWdTYXRoQ3g5UE5iNVhwYmpyU2hWbVlqWk5JLTVueVJ3TDA4eTROY3BfcmhvNlctcXNnM1dab0Z2cDdhSWY1aGJDY0hnYkJYZmE3bk1YdEtCMlpKNVFzdk00RTI1QXNuUFY5LVE2bUd5YXdzaDZRczkzYm1BTE1yUWhLVDJFdUZ4WlBvME1QbThmZw?oc=5",
+   "headline": "India's first fully indigenous AK-203 assault rifle named Sher handed over in Amethi - India Today - India Today"
+  },
+  {
+   "id": "2026-12-12-8",
+   "unit": "B6",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "மீனாட்சி அம்மன் கோயில் பாதுகாப்புப் பணிகளுக்காகத் தமிழ்நாடு அரசு யாருடன் புரிந்துணர்வு ஒப்பந்தம் (MoU) கையெழுத்திட்டுள்ளது?",
+    "en": "With whom has the Tamil Nadu government signed an MoU for conservation works at Meenakshi Amman Temple?"
+   },
+   "options": [
+    {
+     "ta": "ஸ்ரீ லோக் வெங்கடேஸ்வரா அறக்கட்டளை",
+     "en": "Sri Lord Venkateshwara Religious and Charitable Trust"
+    },
+    {
+     "ta": "திருமலை திருப்பதி தேவஸ்தானம்",
+     "en": "Tirumala Tirupati Devasthanams"
+    },
+    {
+     "ta": "இந்தியத் தொல்லியல் துறை",
+     "en": "Archaeological Survey of India"
+    },
+    {
+     "ta": "ஸ்ரீ லோக் வெங்கடேஸ்வரா அறக்கட்டளை (Sri Lord Venkateshwara Religious and Charitable Trust)",
+     "en": "Sri Venkateswara Trust"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "மீனாட்சி அம்மன் கோயில் பாதுகாப்புப் பணிகளுக்காக ஸ்ரீ லோக் வெங்கடேஸ்வரா அறக்கட்டதையுடன் தமிழ்நாடு அரசு MoU கையெழுத்திட்டுள்ளது.",
+    "en": "The T.N. government signed an MoU with Sri Lord Venkateshwara Religious and Charitable Trust for Meenakshi Amman Temple conservation."
+   },
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-government-signs-mou-for-conservation-works-at-meenakshi-amman-temple/article71804929.ece",
+   "headline": "T.N. government signs MoU for conservation works at Meenakshi Amman Temple"
+  }
+ ]
+}
