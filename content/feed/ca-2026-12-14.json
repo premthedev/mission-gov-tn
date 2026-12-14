@@ -1,0 +1,244 @@
+{
+ "date": "2026-12-14",
+ "model": "gemini-3.5-flash-lite",
+ "questions": [
+  {
+   "id": "2026-12-14-1",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "தமிழ்நாடு அரசால் திருநங்கைகளுக்காக அறிவிக்கப்பட்டுள்ள சிறப்பு விளையாட்டுப் போட்டிகளுக்கான நிதி ஒதுக்கீடு எவ்வளவு?",
+    "en": "What is the financial allocation announced by the Tamil Nadu government for special sports competitions for transgender persons?"
+   },
+   "options": [
+    {
+     "ta": "ரூ. 1.50 கோடி",
+     "en": "Rs. 1.50 crore"
+    },
+    {
+     "ta": "ரூ. 2.00 கோடி",
+     "en": "Rs. 2.00 crore"
+    },
+    {
+     "ta": "ரூ. 2.50 கோடி",
+     "en": "Rs. 2.50 crore"
+    },
+    {
+     "ta": "ரூ. 3.00 கோடி",
+     "en": "Rs. 3.00 crore"
+    }
+   ],
+   "answer": "C",
+   "explain": {
+    "ta": "தமிழ்நாடு அரசு திருநங்கைகளுக்காக ரூ. 2.50 கோடியில் விளையாட்டுப் போட்டிகளை அறிவித்துள்ளது.",
+    "en": "Tamil Nadu has announced sports competitions for transgender persons at a cost of Rs 2.50 crore."
+   },
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMk1EdC01bzNVUFRyWG51Wk9EcG5kYk1BQ2FlckRReU1zMHVFWWFBYVRkMkhGX1FXRnFYSnVIMlFoaDYyZkd5Z2dzQTR5a1Zhb1hyT1hDS3NwVk8ybzYzbHNsZVhpTTJZdjZaejFFTjRBQzZLMmpucG1oOVY4SDFGcWxoQUIyc3FLNzYxNjNLT0cySFJuSzZTS0ZkcmtJWjRKSjBUWjB6SmZXa1JuNUdZNUdTclE4ZWvSAbwBQVVfeXFMTm1wVzk4X2RyV0VjQ3dud1dnVFByLW1pU3FZVU1aRE5qeEgwSjV2Zmh2a2pMMmduajF5YThUbHdpSlVFYzk0X08wTVlpOUNaTnVGeGJETWdndTV6VGdkYUQwbnpGSGJyNGtBcTdMU0taMnBUeURERkZob0tvSkVaT0RYQjBVYUFpaWk1Q0hFZmFMV2QtTkZyR1BDbTkxcnl5OVU3RjFQWUtLS2ZDQ19iNGhCUGhkVnZROEFIREQ?oc=5",
+   "headline": "Tamil Nadu announces ₹2.50-crore sports competitions for transgender persons - Mathrubhumi English"
+  },
+  {
+   "id": "2026-12-14-2",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "மூத்த குடிமக்களுக்கான தமிழ்நாடு இலவச ஆன்மீக சுற்றுலாத் திட்டத்திற்கு (Free Spiritual Tour Scheme 2026) எவ்வளவு தொகை ஒதுக்கீடு செய்யப்பட்டுள்ளது?",
+    "en": "How much amount has been allocated for the Tamil Nadu Free Spiritual Tour Scheme 2026 for senior citizens?"
+   },
+   "options": [
+    {
+     "ta": "₹10 கோடி",
+     "en": "₹10 crore"
+    },
+    {
+     "ta": "₹15 கோடி",
+     "en": "₹15 crore"
+    },
+    {
+     "ta": "₹20 கோடி",
+     "en": "₹20 crore"
+    },
+    {
+     "ta": "₹25 கோடி",
+     "en": "₹25 crore"
+    }
+   ],
+   "answer": "C",
+   "explain": {
+    "ta": "மூத்த குடிமக்களுக்கான இலவச ஆன்மீக சுற்றுலாத் திட்டத்திற்கு ₹20 கோடி ஒதுக்கீடு செய்யப்பட்டுள்ளது.",
+    "en": "₹20 crore has been allocated for the Tamil Nadu Free Spiritual Tour Scheme 2026 for senior citizens."
+   },
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5bGUtMm5WNWI3cjc3YmVaMmNWWkZHeVE3bF9rNGVRX0twU1NJSU4wV3BRWFlwQnZXdkh3NjJJRE9VU25sajBPeDNhbGlHVDJOZkxDTlhldktlaUE5WjMzd29tTnJUQ3ZwUVliNTBPcw?oc=5",
+   "headline": "Tamil Nadu Free Spiritual Tour Scheme 2026: ₹20 Crore Allocated for Senior Citizens - LiveChennai"
+  },
+  {
+   "id": "2026-12-14-3",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "தமிழ்நாடு அரசுப் பள்ளிகளில் முன்னாள் மாணவர்களை இணைக்கும் புதிய முயற்சியாக எந்த நாள் 'முன்னாள் மாணவர்கள் நாளாக' (Alumni Day) அறிவிக்கப்பட்டுள்ளது?",
+    "en": "Which date has been declared as 'Alumni Day' in Tamil Nadu Government Schools as a new initiative to connect former students?"
+   },
+   "options": [
+    {
+     "ta": "ஜனவரி 13",
+     "en": "January 13"
+    },
+    {
+     "ta": "ஜனவரி 26",
+     "en": "January 26"
+    },
+    {
+     "ta": "செப்டம்பர் 5",
+     "en": "September 5"
+    },
+    {
+     "ta": "நவம்பர் 1",
+     "en": "November 1"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "தமிழ்நாடு அரசுப் பள்ளிகள் ஜனவரி 13-ஆம் நாளை முன்னாள் மாணவர்கள் நாளாக அறிவித்துள்ளன.",
+    "en": "Tamil Nadu Government Schools declare January 13 as Alumni Day."
+   },
+   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPaVdfUWM2TkV3Y3VoaWtvV1lvOUh3ejY4MjBzdU1kWFRHOXZZazczYkhBaUF5d0lJODZOZ1R4TWtBQU5mY1NKbWI3RWlFX2FpS24yNG8yZC03elJZTGFscHpHOHYwZDJPX1dvaE9oWE84eUtmMzhrbVFzM1FvUXd5UGJ2dF9yb1VpRk1KTE5OOVZBNTFWVDktWEhUeDQ1RTdzc1VpNHMtRW9PQ1ZnemgzTFpUYVFpOGI4X3pRNDJHeGRNbHc3QkF2OHVzRnViMjhtUU5SMjhqQlpNRkc2MU51cVdDWHQxaUtPbndQSVBnMVA5OG1yUjRyR2t1TnpIS19VNU1oUDNnUENkbVZ5b1I2WlVpUXVxQQ?oc=5",
+   "headline": "Tamil Nadu Government Schools declare January 13 as Alumni Day: A new initiative to connect former students with their schools - Education Times"
+  },
+  {
+   "id": "2026-12-14-4",
+   "unit": "B6",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "தேக்கம்பட்டியில் தொடங்கப்படும் கோயில் யானைகள் புத்துணர்வு முகாம் எத்தனை நாட்கள் நடத்தப்படுகிறது?",
+    "en": "For how many days is the temple elephant rejuvenation camp held at Thekkampatti?"
+   },
+   "options": [
+    {
+     "ta": "30 நாட்கள்",
+     "en": "30 days"
+    },
+    {
+     "ta": "40 நாட்கள்",
+     "en": "40 days"
+    },
+    {
+     "ta": "48 நாட்கள்",
+     "en": "48 days"
+    },
+    {
+     "ta": "60 நாட்கள்",
+     "en": "60 days"
+    }
+   ],
+   "answer": "C",
+   "explain": {
+    "ta": "தேக்கம்பட்டியில் 48 நாள் கோயில் யானைகள் புத்துணர்வு முகாம் தொடங்குகிறது.",
+    "en": "A 48-day temple elephant rejuvenation camp is held at Thekkampatti."
+   },
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/48-day-rejuvenation-camp-for-temple-elephants-to-begin-at-thekkampatti-on-december-14-2026/article71811054.ece",
+   "headline": "48-day temple elephant rejuvenation camp to begin at Thekkampatti on December 14"
+  },
+  {
+   "id": "2026-12-14-5",
+   "unit": "B6",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "நாரத கான சபா எந்த பாடகிக்கு 'நாதபிரம்மம்' விருதை வழங்கியது?",
+    "en": "Which vocalist was conferred the ‘Nadhabrahmam’ title by the Narada Gana Sabha?"
+   },
+   "options": [
+    {
+     "ta": "சுதா ரகுநாதன்",
+     "en": "Sudha Ragunathan"
+    },
+    {
+     "ta": "बॉंबे जयश्री",
+     "en": "Bombay Jayashri"
+    },
+    {
+     "ta": "வித்யா சுப்பிரமணியம்",
+     "en": "Vidya Subramanian"
+    },
+    {
+     "ta": "நித்யாஸ்ரீ மகாதேவன்",
+     "en": "Nithyashree Mahadevan"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "நாரத கான சபா பாடகி சுதா ரகுநாதனுக்கு 'நாதபிரம்மம்' பட்டத்தை வழங்கியது.",
+    "en": "Narada Gana Sabha confers ‘Nadhabrahmam’ title on vocalist Sudha Ragunathan."
+   },
+   "url": "https://www.thehindu.com/news/cities/chennai/narada-gana-sabha-confers-nadhabrahmam-title-on-vocalist-sudha-ragunathan/article71811387.ece",
+   "headline": "Narada Gana Sabha confers ‘Nadhabrahmam’ title on vocalist Sudha Ragunathan"
+  },
+  {
+   "id": "2026-12-14-6",
+   "unit": "B1",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "இந்தியாவின் முதல் அரிதாகக் கிடைக்கும் பூமி காந்த ஆலை (rare earth magnet plant) எந்த இடத்தில் அமைக்கப்பட்டுள்ளது?",
+    "en": "Where has India’s first rare earth magnet plant been established?"
+   },
+   "options": [
+    {
+     "ta": "பெங்களூரு",
+     "en": "Bengaluru"
+    },
+    {
+     "ta": "ஐதராபாத் (போலாரம்)",
+     "en": "Hyderabad (Bolarum)"
+    },
+    {
+     "ta": "சென்னை",
+     "en": "Chennai"
+    },
+    {
+     "ta": "செய்ப்பூர்",
+     "en": "Jaipur"
+    }
+   ],
+   "answer": "B",
+   "explain": {
+    "ta": "ஐதராபாத்தில் உள்ள போலாரத்தில் இந்தியாவின் முதல் அரிதாகக் கிடைக்கும் பூமி காந்த ஆலை அமைக்கப்பட்டுள்ளது.",
+    "en": "Hyderabad gets India’s first rare earth magnet plant in Bolarum."
+   },
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNMXhEWVBVdndRckdHdGdlei1OaDJkM2U0V0hmQzJDNUMtUEV2M2ZyUlRiVkx2dTNVMTdiZzd0eG5qa05OME9oTEdzYks4dlhqTFVfT3ktOU1tSjV4b1dSeEpMNEdxWjhYcVJSd1JUYmNmT3l3Ylk3XzNUWFktODFmQzlMNG81bHZPMlRUV1dhbFptelZYeUtsVGdKY2FFWEtLYmlHbkliSTdPaEJSU3h5RmtTTzUtUVgxb1NmSTl4WVpOREtINEJ3MGNoUlR3S1RadVBidWhrbS1GdWFLeUF0TjltV2lxVmFwblFSa0o1RnbSAfcBQVVfeXFMTkJ4TWhvQ1pGWGF6ODVvZV9lZ3Q5cHNlVzBEZmd3YkZiRl9qdmxha3FIdkIzX0x0eDBPNG5PX3BzZjBPSjU1Nm9FOFlxcUx4c3JXUVFQVzNnNUcyY0MtRWItSFFzRUc0LXJCdzBtNGh4eHprS0t4R0dMYjRSamY4MGVXMVdZYzlqUUxWQndBXzVaUnRtUWVGZHctMWN1aE9HT1JScm9PbHZ6VjZUNk9WbTk4bmt5MVBmMzJSZHNDSzllanl0MXFEdEVwS05RNWF6VHZUOHlkZlNnQVd0d3J6dHBodUlTR0VEY0RXSVpTSjVxdTZaUHhnRQ?oc=5",
+   "headline": "Hyderabad gets India’s first rare earth magnet plant in Bolarum: Union Minister Kishan Reddy - The Hindu"
+  },
+  {
+   "id": "2026-12-14-7",
+   "unit": "B1",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "2026 ஆம் ஆண்டு டிசம்பரில் எந்த விண்கல் பொழிவு (meteor shower) இந்தியாவின் இரவு வானில் ஒளிரும் என்று அறிவிக்கப்பட்டது?",
+    "en": "Which meteor shower was announced to light up the night sky in India in December 2026?"
+   },
+   "options": [
+    {
+     "ta": "பெர்சிட்கள் விண்கல் பொழிவு",
+     "en": "Perseids meteor shower"
+    },
+    {
+     "ta": "ஜெமினிட் விண்கல் பொழிவு",
+     "en": "Geminid meteor shower"
+    },
+    {
+     "ta": "லியோனிட்கள் விண்கல் பொழிவு",
+     "en": "Leonids meteor shower"
+    },
+    {
+     "ta": "குவாட்ரன்டிட்கள் விண்கல் பொழிவு",
+     "en": "Quadrantids meteor shower"
+    }
+   ],
+   "answer": "B",
+   "explain": {
+    "ta": "ஜெமினிட் விண்கல் பொழிவு டிசம்பர் 13 மற்றும் 14-ல் இந்திய வானில் ஒளிரும்.",
+    "en": "Geminid meteor shower to light up night sky on December 13, 14 in India."
+   },
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/geminid-meteor-shower-to-light-up-the-night-sky-today-tomorrow/article71808130.ece",
+   "headline": "Geminid meteor shower to light up night sky on December 13, 14 in India"
+  }
+ ]
+}
