@@ -1,0 +1,312 @@
+{
+ "date": "2026-12-16",
+ "model": "gemini-3.5-flash-lite",
+ "questions": [
+  {
+   "id": "2026-12-16-1",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "தமிழ்நாட்டில் எந்த அரசுப் பள்ளிகள் 'வெற்றி பள்ளிகள்' எனப் பெயர் மாற்றம் செய்யப்பட்டுள்ளன?",
+    "en": "Which government schools in Tamil Nadu have been renamed as 'Vettri Schools'?"
+   },
+   "options": [
+    {
+     "ta": "மாதிரிப் பள்ளிகள்",
+     "en": "Model Schools"
+    },
+    {
+     "ta": "பொருளாதாரப் பள்ளிகள்",
+     "en": "Economic Schools"
+    },
+    {
+     "ta": "உயர்கல்விப் பள்ளிகள்",
+     "en": "Higher Education Schools"
+    },
+    {
+     "ta": "தன்னார்வப் பள்ளிகள்",
+     "en": "Volunteer Schools"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "தமிழ்நாடு அரசு மாதிரிப் பள்ளிகளை 'வெற்றி பள்ளிகள்' எனப் பெயர் மாற்றம் செய்து அதிகாரப்பூர்வ உத்தரவு வெளியிட்டுள்ளது.",
+    "en": "The Tamil Nadu Government Model Schools have been officially renamed as Vettri Schools."
+   },
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1sbHpxYmNJWlNHNkV2MzVmMWhxWTN3YU1YZVMwWE82QjlIRDJaLVlEbUVuMkxFTG8zWVpzOTRUY1o0YVFlWnZJNmxmWklvejRWWDVlOHFic3U5NUNHbl9BTnN2cTFHRnhBVUJkaTRGd0JYZw?oc=5",
+   "headline": "Tamil Nadu Government Model Schools Renamed as Vettri Schools: Official Order Issued - LiveChennai"
+  },
+  {
+   "id": "2026-12-16-2",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "றிவுசார் குறைபாடுடைய நபர்களுக்கான 10 புதிய வதிவிடக் காப்பகங்களை தொழிற்பயிற்சியுடன் அமைக்க தமிழ்நாடு அரசு எவ்வளவு தொகை ஒதுக்கியுள்ளது?",
+    "en": "How much amount has the Tamil Nadu government allocated to establish 10 new residential homes with vocational training for persons with intellectual disabilities?"
+   },
+   "options": [
+    {
+     "ta": "ரூ. 1.77 கோடி",
+     "en": "Rs. 1.77 crore"
+    },
+    {
+     "ta": "ரூ. 2.77 கோடி",
+     "en": "Rs. 2.77 crore"
+    },
+    {
+     "ta": "ரூ. 3.77 கோடி",
+     "en": "Rs. 3.77 crore"
+    },
+    {
+     "ta": "ரூ. 4.77 கோடி",
+     "en": "Rs. 4.77 crore"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "றிவுசார் குறைபாடுடைய நபர்களுக்காக 10 புதிய வதிவிடக் காப்பகங்களை அமைக்க தமிழ்நாடு அரசு ரூ. 1.77 கோடி ஒதுக்கீடு செய்துள்ளது.",
+    "en": "The Tamil Nadu government allocated ₹1.77 Crore to establish 10 new residential homes with vocational training for persons with intellectual disabilities."
+   },
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9VcWR6WXhqd0FEU0xTZGVna0hNR3FJX3JMOUdiNWJ2Nzg5dHI5RVNFR0ZDemFqLUFjMDJuYkFxc1VRcTN3cWJLRm4ybHZjTll3MkpMbllhNURMWC11dVN3dTJCckNPNm9LNkJHSmN0ZkV4Zw?oc=5",
+   "headline": "Tamil Nadu Government Allocates ₹1.77 Crore to Establish 10 New Residential Homes with Vocational Training for Persons with Intellectual Disabilities,Tamil Nadu government scheme, ₹1.77 crore allocation, residential homes for persons with intellectual di - LiveChennai"
+  },
+  {
+   "id": "2026-12-16-3",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "தமிழ்நாட்டில் எத்தனை மாவட்டங்களில் உள்ள 125 பேரூராட்சிகளுக்காக ரூ. 200 கோடி சாலை மேம்பாட்டுத் திட்டத்திற்கு ஒப்புதல் அளிக்கப்பட்டுள்ளது?",
+    "en": "A road development scheme worth Rs. 200 crore has been approved for 125 town panchayats across how many districts in Tamil Nadu?"
+   },
+   "options": [
+    {
+     "ta": "18 மாவட்டங்கள்",
+     "en": "18 districts"
+    },
+    {
+     "ta": "28 மாவட்டங்கள்",
+     "en": "28 districts"
+    },
+    {
+     "ta": "38 மாவட்டங்கள்",
+     "en": "38 districts"
+    },
+    {
+     "ta": "8 மாவட்டங்கள்",
+     "en": "8 districts"
+    }
+   ],
+   "answer": "B",
+   "explain": {
+    "ta": "தமிழ்நாடு 28 மாவட்டங்களில் உள்ள 125 பேரூராட்சிகளுக்காக ரூ. 200 கோடி சாலை மேம்பாட்டுத் திட்டத்திற்கு ஒப்புதல் அளித்துள்ளது.",
+    "en": "Tamil Nadu approved Rs 200 Crore road development scheme for 125 town panchayats across 28 districts."
+   },
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4yalJvRG5TOHRkOUhXWTl5bU4yXzFMTUhGd0xiTG5WTkM4RVI2Ukc5RGFBSHlBbEVYeDBBX3cwZjg2S1JaTEtmcXVGaUpNRjcwbmtadjBmLWE0N0t1LXdDdy1HX3V2OUozdDRKaGhsWQ?oc=5",
+   "headline": "Tamil Nadu Approves Rs 200 Crore Road Development Scheme for 125 Town Panchayats Across 28 Districts - LiveChennai"
+  },
+  {
+   "id": "2026-12-16-4",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "2026-27ஆம் ஆண்டிற்கான பெண் விவசாயிகள் மேம்பாட்டுத் திட்டத்திற்கு தமிழ்நாடு அரசு எவ்வளவு நிதி ஒதுக்கீடு செய்துள்ளது?",
+    "en": "How much funds did the Tamil Nadu government sanction for the Women Farmers' Empowerment Scheme in 2026-27?"
+   },
+   "options": [
+    {
+     "ta": "ரூ. 3.66 கோடி",
+     "en": "Rs. 3.66 crore"
+    },
+    {
+     "ta": "ரூ. 6.66 கோடி",
+     "en": "Rs. 6.66 crore"
+    },
+    {
+     "ta": "ரூ. 9.66 கோடி",
+     "en": "Rs. 9.66 crore"
+    },
+    {
+     "ta": "ரூ. 12.66 கோடி",
+     "en": "Rs. 12.66 crore"
+    }
+   ],
+   "answer": "B",
+   "explain": {
+    "ta": "தமிழ்நாடு அரசு 2026-27 ஆம் ஆண்டில் பெண் விவசாயிகள் மேம்பாட்டுத் திட்டத்திற்காக ரூ. 6.66 கோடியை அனுமதித்துள்ளது.",
+    "en": "Tamil Nadu Government sanctions Rs 6.66 Crore for Women Farmers' Empowerment Scheme in 2026-27."
+   },
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE00SUMtOVNCcThOSTVFZjRrY0dDNXRfdjkweTFLX1M3b3M2dEtEWDJSWHpfQnBXUXFzTFRfZDBIcDllYWtGYmNnREZncnJjWFI1cmZZQ3F1WUhWc1dUY0VFOEFsd0YwbkxiR3pBNXlpc1U?oc=5",
+   "headline": "Tamil Nadu Government Sanctions Rs 6.66 Crore for Women Farmers' Empowerment Scheme in 2026-27 - LiveChennai"
+  },
+  {
+   "id": "2026-12-16-5",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "2026-27ஆம் ஆண்டுக்கான முனைவர் பட்ட (PhD) கல்வி உதவித்தொகை திட்டத்தின் கீழ் தகுதியான மாணவர்களுக்கு ஆண்டுதோறும் எவ்வளவு தொகை வழங்கப்படும்?",
+    "en": "Under the PhD scholarship scheme for 2026-27, how much annual financial aid will be provided to eligible students in Tamil Nadu?"
+   },
+   "options": [
+    {
+     "ta": "ரூ. 50,000",
+     "en": "Rs. 50,000"
+    },
+    {
+     "ta": "ரூ. 1 லட்சம்",
+     "en": "Rs. 1 lakh"
+    },
+    {
+     "ta": "ரூ. 1.5 லட்சம்",
+     "en": "Rs. 1.5 lakh"
+    },
+    {
+     "ta": "ரூ. 2 லட்சம்",
+     "en": "Rs. 2 lakh"
+    }
+   ],
+   "answer": "B",
+   "explain": {
+    "ta": "தமிழ்நாட்டில் PhD கல்வி உதவித்தொகை பெறுவதற்கு தகுதியான 2,000 ஆராய்ச்சி மாணவர்களுக்கு ஆண்டுதோறும் ரூ. 1 லட்சம் வழங்கப்படுகிறது.",
+    "en": "Tamil Nadu invites applications for PhD scholarship 2026-27 providing Rs 1 lakh annually to eligible students."
+   },
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNWGlRSzFJWWFMQ2ZOd2RDRTBwSXBJZ1VldWRpWDk5VFpBbTNxc2x5dzljeTF5ZWhFY1lQMVcwTW1UYTBDNUtyUnJpMEhqcTRkZnhOeDQ2SUlyYnUxenJBaVF0Y0U4NFhBUHcyRlhIN05hQ3RYb29tdHF3SGRGLWJOX1VOT1dLakFGNnp1MlIySTFNT1VxeDgyaVhBQnpWVkFZOGszdkExTk9CLTRTU0FvU0pjNnc5MEpvcklfbWw4ZDd1RDVqQ1plb2VzZFV3SGZyaE9EYWhRME52ejFraHptTlYyNG5pT2FjRk1ZOA?oc=5",
+   "headline": "Tamil Nadu invites applications for PhD scholarship 2026-27; eligible students to get Rs 1 lakh annually - India Today"
+  },
+  {
+   "id": "2026-12-16-6",
+   "unit": "B1",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "நான்கு தசாப்தங்களுக்குப் பிறகு இந்தியாவில் அறிமுகப்படுத்தப்பட்ட புதிய வகை நுண்ணுயிர் எதிர்ப்பி (antibiotic class) மருந்து எது?",
+    "en": "What is the name of India's first new antibiotic class launched in 4 decades?"
+   },
+   "options": [
+    {
+     "ta": "Zaynich",
+     "en": "Zaynich"
+    },
+    {
+     "ta": "Wockz",
+     "en": "Wockz"
+    },
+    {
+     "ta": "Amoxy",
+     "en": "Amoxy"
+    },
+    {
+     "ta": "Cefix",
+     "en": "Cefix"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "வோக்கார்ட் நிறுவனம் 'Zaynich' என்ற புதிய வகை நுண்ணுயிர் எதிர்ப்பி மருந்தை இந்தியாவில் அறிமுகப்படுத்தியுள்ளது.",
+    "en": "Wockhardt launches Zaynich, giving India its first new antibiotic class in 4 decades."
+   },
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQV3BuSmVRajBNUFQwaWE4Y2lmX3pIYjA4UkRWWmhzYlZqMzVfZXdmdjBQbFRzeHhRc29qdkJFRjhpd2toLVd1MExEbXNuVVY2S2FwWTk5ai1yN2xrVzNQUVlwX2hfZEo0MnlQdFlOaUdoa2Zicks1Y3BmSUV3eC1lcGZzQ0hNblZ0cGloQVBrejhoc0tLUVNOajBvYUM2R2RpR0Fidzd5YkNhd3F4TFA4V2xpdWptOFHSAbwBQVVfeXFMT25LN1dnYWQxMk1ocmVjd1Q1NGxLODhBSTFSUmZ0WGdxWXI4VDJ5T2hVTW1xUUJndmZKaDVQaGxuWFNZUl94VVVPZ1hnN0gteDB0cnp2OWdTWnhneHE1aVhjeG0tbE5POTZ5ckVBdFBiSkpHNW9jdFEzck96U2YxaUxOMFc4YVVENVRtc0ljekd6Y1FQc044Y01qQi1fdHhTWHpyTU1aTTZOenFWS1Vkblg0TFB5Vm1DM0xNZWI?oc=5",
+   "headline": "India gets first new antibiotic class in 4 decades as Wockhardt launches Zaynich - ThePrint"
+  },
+  {
+   "id": "2026-12-16-7",
+   "unit": "B1",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "2026 ஆம் ஆண்டு ரோபோ ஒலிம்பியாட்டில் வரலாற்றுச் சிறப்புமிக்க முதல் தங்கப் பதக்கத்தை வென்று, 2027 உலக இறுதிப் போட்டியை நடத்தவுள்ள நாடு எது?",
+    "en": "Which country won a historic first gold at the Robot Olympiad 2026 and is set to host the 2027 world finals?"
+   },
+   "options": [
+    {
+     "ta": "இந்தியா",
+     "en": "India"
+    },
+    {
+     "ta": "ஜப்பான்",
+     "en": "Japan"
+    },
+    {
+     "ta": "சீனா",
+     "en": "China"
+    },
+    {
+     "ta": "அமெரிக்கா",
+     "en": "USA"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "ரோபோ ஒலிம்பியாட் 2026 போட்டியில் இந்தியா வரலாற்றுச் சிறப்புமிக்க முதல் தங்கப் பதக்கத்தை வென்றுள்ளதுடன் 2027 உலக இறுதிப் போட்டியையும் நடத்தவுள்ளது.",
+    "en": "Robot Olympiad 2026: India wins historic first gold, to host 2027 world finals."
+   },
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOV1VaOFRjdHVpMldyYTlfdjIzY2hybEhYcExSNjIyVlhUQzd2WjluVmVrTGZQaWl1VXpOUWJjdzUyVjE0NlRHWHd4M0NuX3F6QzhEUTI4TzF1WkhycVdIbms1dGZTQlprOUJjczJ3Z2xZamVmdFk0Wkc3aDFjeUFYM3pwV2dKWWZEQVkxZ2pxUFY4SzdHZ2dZR0FTVFNxMEdiR2tyUGZJanNXLWR3eDhoekw4VW1KMWI5Q2ZLQWFVSGMzWkhs0gHSAUFVX3lxTE95MVo0V29pZXhQS0QzQkthOEc3OHlzZjZxcTg2TU1tYXdhSUNOa1FMZFNNYjhTYXB6cFlqSm1MbXg5amRMbV9FWDZoYmZtSUY2RGppUUxJVEJoRGhvaDllcnh4SlZueFZ0Qmx5aDdvV0R4WEQ1SjFIYW16empYY0ZGWFc0WkhtZmYwVnJGNWwxcjE4bjhzZ2xVa2lLOV84WUUzRUVQVE84eUExWTNkajdFWG13Ti1uaXFJTEx5di1oNFNKZ1RPRXBCVWh6ZXlKVnZHdw?oc=5",
+   "headline": "Robot Olympiad 2026: India wins historic first gold, to host 2027 world finals - IndulgExpress"
+  },
+  {
+   "id": "2026-12-16-8",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "காலநிலை மற்றும் பேரிடர் காப்பீட்டுத் திட்டத்திற்காக 2026 ஆம் ஆண்டின் ஐ.நா. சிறு தீவு வளரும் நாடுகளின் கூட்டாண்மை விருதை (UN SIDS Partnerships Award) வென்ற நாடு எது?",
+    "en": "Which country won the 2026 UN Small Island Developing States Partnerships Award for its climate and disaster insurance project?"
+   },
+   "options": [
+    {
+     "ta": "இந்தியா",
+     "en": "India"
+    },
+    {
+     "ta": "இலங்கை",
+     "en": "Sri Lanka"
+    },
+    {
+     "ta": "மாலத்தீவு",
+     "en": "Maldives"
+    },
+    {
+     "ta": "மொரிஷியஸ்",
+     "en": "Mauritius"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "காலநிலை மற்றும் பேரிடர் காப்பீட்டுத் திட்டத்திற்காக இந்தியா 2026 ஆம் ஆண்டின் ஐ.நா. சிறு தீவு வளரும் நாடுகளின் கூட்டாண்மை விருதை வென்றுள்ளது.",
+    "en": "India wins 2026 UN Small Island Developing States Partnerships Award for climate and disaster insurance project."
+   },
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMm5SVFZxMVZhUy1sajg3OEdtTWNmYmFOVlZlMnpNMXNQWFlJVzk0RWczaW5JY1VmVV9JN2hXWWU0VGJXUHE3WThiU2otY1JVdmRaYzJnXzU3MllTd0FfcFV6WDhKX0FISGQ2SnA4NHpyTlA0T1VxWTZaX2FsM3JHWGIyTElDSGowaHd3aWdfZFJuS3g5YkRhOXlNVTY4Sk5kdEdPMTJyNWpxdGtnVnZ2dmRKWWJWZURQV1NhM0JBUjFWSURkRGx6WnZTWHdfZGpXUzk0?oc=5",
+   "headline": "India wins 2026 UN Small Island Developing States Partnerships Award for climate and disaster insurance project - News On AIR"
+  },
+  {
+   "id": "2026-12-16-9",
+   "unit": "B6",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "மியூசிக் அகாடமியின் 100 வது இசை விழாவைத் தொடங்கி வைத்து, வீணை கலைஞர் ஜெயந்தி குமாரேஷுக்கு 'எம்.எஸ். சுப்புலட்சுமி விருதை' வழங்கியவர் யார்?",
+    "en": "Who inaugurated the 100th music festival of the Music Academy and presented the M.S. Subbulakshmi Award to veena exponent Jayanthi Kumaresh?"
+   },
+   "options": [
+    {
+     "ta": "சி. ஜோசப் விஜய்",
+     "en": "C. Joseph Vijay"
+    },
+    {
+     "ta": "மு. க ஸ்டாலின்",
+     "en": "M.K. Stalin"
+    },
+    {
+     "ta": "எடப்பாடி பழனிசாமி",
+     "en": "Edappadi Palaniswami"
+    },
+    {
+     "ta": "ஈ.வி. வேலு",
+     "en": "E.V. Velu"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "தமிழ்நாடு முதல்வர் சி. ஜோசப் விஜய் மியூசிக் அகாடமியின் 100வது இசை விழாவைத் தொடங்கி வைத்து எம்.எஸ். சுப்புலட்சுமி விருதை வழங்கினார்.",
+    "en": "Tamil Nadu CM Vijay inaugurates 100th music festival of Music Academy and presents M.S. Subbulakshmi Award to veena exponent Jayanthi Kumaresh."
+   },
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-cm-vijay-inaugurates-100th-music-festival-of-music-academy/article71819254.ece",
+   "headline": "Tamil Nadu CM Vijay inaugurates 100th music festival of Music Academy"
+  }
+ ]
+}
