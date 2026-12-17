@@ -1,0 +1,312 @@
+{
+ "date": "2026-12-17",
+ "model": "gemini-3.5-flash-lite",
+ "questions": [
+  {
+   "id": "2026-12-17-1",
+   "unit": "B2",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "திருநெல்வேலியில் கண்டறியப்பட்ட வௌவாலின் புதிய வகை துணை இனம் எது?",
+    "en": "What is the new subspecies of bat spotted in Tirunelveli?"
+   },
+   "options": [
+    {
+     "ta": "நெல்லாய் கோல்டன் லீஃப்-நோஸ்டு பேட்",
+     "en": "Nellai Golden Leaf-nosed Bat"
+    },
+    {
+     "ta": "சென்னாய் கோல்டன் லீஃப்-நோஸ்டு பேட்",
+     "en": "Chennai Golden Leaf-nosed Bat"
+    },
+    {
+     "ta": "மதுரை கோல்டன் லீஃப்-நோஸ்டு பேட்",
+     "en": "Madurai Golden Leaf-nosed Bat"
+    },
+    {
+     "ta": "கோயம்புத்தூர் கோல்டன் லீஃப்-நோஸ்டு பேட்",
+     "en": "Coimbatore Golden Leaf-nosed Bat"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "திருநெல்வேலியில் கண்டறியப்பட்ட புதிய வௌவால் இனம் 'நெல்லாய் கோல்டன் லீஃப்-நோஸ்டு பேட்' என பெயரிடப்பட்டுள்ளது.",
+    "en": "The new subspecies of bat spotted in Tirunelveli was named 'Nellai Golden Leaf-nosed Bat'."
+   },
+   "url": "https://www.thehindu.com/sci-tech/energy-and-environment/new-subspecies-of-bat-spotted-in-tirunelveli-christened-nellai-golden-leaf-nosed-bat/article71822523.ece",
+   "headline": "New subspecies of bat spotted in Tirunelveli; named ‘Nellai Golden Leaf-nosed Bat’"
+  },
+  {
+   "id": "2026-12-17-2",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "தமிழ்நாடு அரசு மாதிரி பள்ளிகள் எவ்வாறு பெயர் மாற்றம் செய்யப்பட்டுள்ளதாக அதிகாரப்பூர்வ ஆணை வெளியிடப்பட்டுள்ளது?",
+    "en": "As per the official order issued, what have the Tamil Nadu Government Model Schools been renamed as?"
+   },
+   "options": [
+    {
+     "ta": "வெற்றி பள்ளிகள்",
+     "en": "Vettri Schools"
+    },
+    {
+     "ta": "பேரறிஞர் பள்ளிகள்",
+     "en": "Perarignar Schools"
+    },
+    {
+     "ta": "திராவிட பள்ளிகள்",
+     "en": "Dravidian Schools"
+    },
+    {
+     "ta": "காமராசர் பள்ளிகள்",
+     "en": "Kamarajar Schools"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "தமிழ்நாடு அரசு மாதிரி பள்ளிகள் 'வெற்றி பள்ளிகள்' என பெயர் மாற்றம் செய்யப்பட்டுள்ளன.",
+    "en": "Tamil Nadu Government Model Schools have been renamed as Vettri Schools."
+   },
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5OYVJQaGU1VXdHYXZza2N1UE5oekxUY1dtQmVrV2IzQmZpNkZ1N1Q2andmWVpta01tblc2Wlp1ZjFyT3B2QXR0Ni14TW5oc2NaSjBqZXYwcGFjbnBiODVheklrbkwzOUt1M3RCeE1uOVRpZW8?oc=5",
+   "headline": "Tamil Nadu Government Model Schools Renamed as Vettri Schools: Official Order Issued - LiveChennai"
+  },
+  {
+   "id": "2026-12-17-3",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "தமிழ்நாடு கோதுமை மாவுத் திட்டத்தின் கீழ் ஒவ்வொரு மாதமும் எத்தனை கிலோ கோதுமை மாவு ரூ.10-க்கு வழங்கப்படுகிறது?",
+    "en": "Under the Tamil Nadu Wheat Flour Scheme, how many kg of wheat flour is provided every month at ₹10 per kg?"
+   },
+   "options": [
+    {
+     "ta": "2 கிலோ",
+     "en": "2 Kg"
+    },
+    {
+     "ta": "3 கிலோ",
+     "en": "3 Kg"
+    },
+    {
+     "ta": "5 கிலோ",
+     "en": "5 Kg"
+    },
+    {
+     "ta": "1 கிலோ",
+     "en": "1 Kg"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "தமிழ்நாடு கோதுமை மாவுத் திட்டத்தின் கீழ் ஒவ்வொரு மாதமும் 2 கிலோ கோதுமை மாவு ரூ.10-க்கு வழங்கப்படுகிறது.",
+    "en": "Under the Tamil Nadu Wheat Flour Scheme, 2 kg of wheat flour is provided every month at ₹10 per kg."
+   },
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5HRTYxeldYMWltNE5kV3lMd1lVc3FpSEp2V0lCWEFINWxXMFJYT0VtdF9NaVdTOE8xSFIwMlpuaVAzalQ0TnRXbnltOXQyWHFMUW95cjZqdVQ2Yk1LTTFtRTRxSE1TakZqSTZlVFJHQVFRQQ?oc=5",
+   "headline": "Tamil Nadu Wheat Flour Scheme: Get 2 Kg Wheat Flour Every Month at â‚¹10 per Kg - LiveChennai"
+  },
+  {
+   "id": "2026-12-17-4",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "2026-27 ஆம் ஆண்டுக்கான பிஎச்டி (PhD) உதவித்தொகை திட்டத்தின் கீழ் தகுதியான மாணவர்களுக்கு ஆண்டுதோறும் எவ்வளவு தொகை வழங்கப்படும் என தமிழ்நாடு அறிவித்துள்ளது?",
+    "en": "Under the PhD scholarship scheme for 2026-27, eligible students in Tamil Nadu will get how much annually?"
+   },
+   "options": [
+    {
+     "ta": "ரூ. 1 லட்சம்",
+     "en": "Rs 1 lakh"
+    },
+    {
+     "ta": "ரூ. 50,000",
+     "en": "Rs 50,000"
+    },
+    {
+     "ta": "ரூ. 2 லட்சம்",
+     "en": "Rs 2 lakh"
+    },
+    {
+     "ta": "ரூ. 75,000",
+     "en": "Rs 75,000"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "தமிழ்நாட்டில் பிஎச்டி உதவித்தொகை பெறும் தகுதியான மாணவர்களுக்கு ஆண்டுதோறும் ரூ. 1 லட்சம் வழங்கப்படும்.",
+    "en": "Eligible students under the Tamil Nadu PhD scholarship will get Rs 1 lakh annually."
+   },
+   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPdjVkWGhxMXQ0SlZQRHYyY1RZbkVDS3J4akZkelNKUnpWLXdHUDIwZ01ZOVp0bWEtWWNDb3ZOTEZjWHBZU1ZjdWlHZGdtMHZRNWZZVDNZMWNGQnNBM2pJZ3RoWkFEOHBwMFpESTV1eERLRk9USEhnQURtM3pjb3QtYUR5bHU3OWNMRV9COWMzUVJ3dE9XN2tzQU5Sd2FiTlQ4MzRCWUZvSno2Q1h0Q2FUN0JsLVBiU0cxRzl5R3dTYmFNMlBhMld5UHJoLTZ5NE5qakxhUmVPLTU3TTVoOUYweGFZZU5mVkRSVlExZjJlbHl3cWRHWkJFM2xrSDExOC1QWGNNa0hvVGoyLU5V0gGSAkFVX3lxTE1HTmxxY2lGQzhuY1dUdXZWWVBJempTQ09vVW9WNzBSWkZTZDR6ZGtvYkE5cmp1RThYOUV5WTA0Rlg0WW81UWt6cHpicDlSZFF6TEticUE4ZXVLUkdUWUIwN2liM3dBdkd3N1R1NG14NzM1RV9vT29DSTFVbTQtbzE5bDhQcHBJUmlwOUxtOWlhMjBEMER5ZUcwRXdSVVNzQTVKMDl1cG1WMjJjLS1lOHBqNUpXSlBrSVUyYVdENVdSRTUwUzN3cjZfeG5aQ3hUZmRTNmE0ZVdONmQ2YmV6S19uekxjdm0tRWp0RXBoOFF0a1BfTGk1eUYwLWdZX2pOVHo4MllIUkxVMUtyRVI0TjFJblE?oc=5",
+   "headline": "Tamil Nadu invites applications for PhD scholarship 2026-27; eligible students to get Rs 1 lakh annually - The Times of India"
+  },
+  {
+   "id": "2026-12-17-5",
+   "unit": "B1",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "FIA ரைசிங் ஸ்டார்ஸ் விருதை வென்ற முதல் ஆசிய வீரர் என்ற வரலாற்றுச் சாதனையை படைத்த இந்தியாவின் 12 வயது கார்ட்டிங் வீராங்கனை யார்?",
+    "en": "Who is India's 12-year-old karting sensation who made history as the first Asian winner of FIA Rising Stars?"
+   },
+   "options": [
+    {
+     "ta": "அதிகா மிர்",
+     "en": "Atiqa Mir"
+    },
+    {
+     "ta": "தியா மிர்",
+     "en": "Diya Mir"
+    },
+    {
+     "ta": "நதியா மிர்",
+     "en": "Nadiya Mir"
+    },
+    {
+     "ta": "ரியா மிர்",
+     "en": "Riya Mir"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "இந்தியாவின் 12 வயது கார்ட்டிங் வீராங்கனை அதிகா மிர் FIA ரைசிங் ஸ்டார்ஸ் விருதை வென்ற முதல் ஆசியர் ஆவார்.",
+    "en": "India’s 12-year-old karting sensation Atiqa Mir made history as the first Asian winner of FIA Rising Stars."
+   },
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQb01yMEVvM2xDYnU3OTdYcWxUeV9UMTlSSXJteHNteVd1bklMQ3VPRU53OGlaSFg1aFJzWmFBNEUzcHNwZkVnTGpuU2VVSjFwdFEzODNqbF9WVEZMTGdSUmd3UC1TeHpPNklfMWFnTkdMTExyUjFtTE1XNHJnT0VzcnduN21zXzFxS3prc2pDQU5ncXh5MktsTG04dG9qaHg0QTJsMDNCNWdRNW4xT0xlWWtJS2JwNGhFb01Fa2VxNnlUcnltRU8xb1FyUmFnYmM?oc=5",
+   "headline": "India’s 12-year-old karting sensation Atiqa Mir makes history as first Asian winner of FIA Rising Stars - Grande Prêmio"
+  },
+  {
+   "id": "2026-12-17-6",
+   "unit": "B1",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "இந்திய ராணுவத்திற்காக ரூ. 50 கோடியில் உருவாக்கப்பட்ட நாட்டின் முதல் இறையாண்மை சார்ந்த ராணுவ செயற்கை நுண்ணறிவு (AI) மாதிரி எது?",
+    "en": "What is India's first sovereign military AI model built from scratch for the Army at Rs 50 crore?"
+   },
+   "options": [
+    {
+     "ta": "இந்திய ராணுவத்தின் முதல் இறையாண்மை AI மாதிரி",
+     "en": "India's first sovereign military AI model"
+    },
+    {
+     "ta": "இந்தியாவின் மெகாவாட் AI",
+     "en": "Megawatt AI of India"
+    },
+    {
+     "ta": "பாரத் பாதுகாப்பு AI",
+     "en": "Bharat Defense AI"
+    },
+    {
+     "ta": "காவல் AI அமைப்பு",
+     "en": "Raksha AI System"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "இந்திய ராணுவத்திற்காக ரூ. 50 கோடியில் நாட்டின் முதல் இறையாண்மை சார்ந்த ராணுவ செயற்கை நுண்ணறிவு மாதிரி உருவாக்கப்பட்டுள்ளது.",
+    "en": "India got its first sovereign military AI model, built from scratch for Army at Rs 50 crore."
+   },
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOeTUxRlA1SVZIbGU1TmVlck9GMHR0eEJfOFBCY2lZSGZvVnk4OEpYS3dzTTFVcEd6SU5IRURLZnJuQmxZbTlzZWN6WkhRX2IzSVdoaDZZb0NEUmNXTi1rVi03YU9WUl9EWkJhUEZvbkFZc3M0S3Z1WHhXbHpiSXZ0Q19OM1pfcmhRT1JCeTNTY3hGNXZIcXlVT3B3eDUyQlE2WjVXVl82V185RzZRd3pSM0xFVVBzelZqdnRsbjhhQV9hS2RvMXhQRjJ0eUtyX1BTWUJTSUd6V0M3VUNjY29lYk5heV8yRHU0SFUxdGF1RS1VU2dlWk5reVpn0gH_AUFVX3lxTFAxcEI3OEszZ25yZ2gzaDRzWG8tZ2lueVprczJ4WmRkeVFQWWNkTHNoTGtaQUk4b2VIWGxKTk5ZWXlUV1hhNnR0RmFUdm1wTTgxYmp6aURmTU1hM3hqdE0yemhEUnIzcmRKMVotWHZzNm9lY0M4RVZMczBwSVhGU2hxVnFXOVRtN2V0c0VtSGRFd0NFMkljMld2TjdsZXZZYllXbUxmcWI2Ykhma3FyVFplZU51bnJwLXhyX21rY1Q1WW5nYkFTVzVMWndENmhvR25kUlVjN0FJaGJZSFVENG10cFpnU2hINDVET01DQ2k0ZldQRjZfMXhqTWl5bVZrNA?oc=5",
+   "headline": "India gets its first sovereign military AI model, built from scratch for Army at Rs 50 crore - The Times of India"
+  },
+  {
+   "id": "2026-12-17-7",
+   "unit": "B1",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "இரும்பு ஆலை கழிவுகளை சாலை பழுதுபார்ப்பு தீர்வாக மாற்றும் 'ஈக்கோபிக்ஸ்' (ECOFIX) பணிக்காக தேசியப் প্রকল্প சிறப்பு விருது 2026 பெற்ற அமைப்பு எது?",
+    "en": "Which organization received the National Project Excellence Award 2026 for 'ECOFIX', an initiative to turn steel industry waste into road repair solutions?"
+   },
+   "options": [
+    {
+     "ta": "CSIR-CRRI",
+     "en": "CSIR-CRRI"
+    },
+    {
+     "ta": "CSIR-NCL",
+     "en": "CSIR-NCL"
+    },
+    {
+     "ta": "IIT Madras",
+     "en": "IIT Madras"
+    },
+    {
+     "ta": "IISc Bangalore",
+     "en": "IISc Bangalore"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "CSIR-CRRI அமைப்புக்கு ஈக்கோபிக்ஸ் திட்டத்திற்காக தேசிய திட்ட சிறப்பு விருது 2026 வழங்கப்பட்டது.",
+    "en": "CSIR-CRRI received the National Project Excellence Award 2026 for ECOFIX initiative."
+   },
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350741",
+   "headline": "सीएसआईआर-सीआरआरआई को ईकोफिक्स (ECOFIX) के लिए राष्ट्रीय परियोजना उत्कृष्टता पुरस्कार 2026 मिला: इस्पात उद्योग के कचरे को देशभर में सड़क मरम्मत के समाधान में बदलने की पहल"
+  },
+  {
+   "id": "2026-12-17-8",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "எம்பஸ்சி ரீட் (Embassy REIT) மற்றும் ஹில்டன் நிறுவனங்கள் இணைந்து இந்தியாவின் முதல் வால்டோர் அஸ்டோரியா (Waldorf Astoria) சொகுசு விடுதியை எங்கு அமைக்கவுள்ளன?",
+    "en": "Embassy REIT and Hilton are bringing India’s first Waldorf Astoria to which city?"
+   },
+   "options": [
+    {
+     "ta": "பெங்களூரு",
+     "en": "Bengaluru"
+    },
+    {
+     "ta": "சென்னை",
+     "en": "Chennai"
+    },
+    {
+     "ta": "மும்பை",
+     "en": "Mumbai"
+    },
+    {
+     "ta": "புது டெல்லி",
+     "en": "New Delhi"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "எம்பஸ்சி ரீட் மற்றும் ஹில்டன் நிறுவனங்கள் இணைந்து இந்தியாவின் முதல் வால்டோர் அஸ்டோரியாவை பெங்களூருவில் அமைக்கின்றன.",
+    "en": "Embassy REIT and Hilton are bringing India’s first Waldorf Astoria to Bengaluru."
+   },
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVnVPc1EtbmZKR0MyVk5RZmpiT2FSVUVETnJ6dmtzdjhIaUZSZWJxZDhSSWZFTUZuM3diU0tPNGhvcHRNWER3Y0h3WU1vb3lrLWc3cnZOOHplY3dBMjc3NGtZeUZZNy1lcTZ3NHBQUVhYcXdHYWM1b1FFMXp0Wi1tSjlaVlFBY0FWZmp3MkEyWEpxOHF1a1N2Q042eVpLX0N3WjdiX0xVZzZ4bUozNV9QRUtXdmVCUWh6OFNPNS1yaHZEQzd0U3c?oc=5",
+   "headline": "Embassy REIT and Hilton to Bring India’s First Waldorf Astoria to Bengaluru - Hospitality Net"
+  },
+  {
+   "id": "2026-12-17-9",
+   "unit": "B1",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "செயற்கை நுண்ணறிவு (AI) திறமையாளர் தொகுப்பிற்காக শীর্ষ 15 நாடுகளுக்குள் இந்தியா பெற்றுள்ள இடம் என்ன?",
+    "en": "What rank does India hold among the top 15 nations for AI talent pool?"
+   },
+   "options": [
+    {
+     "ta": "முதல் இடம்",
+     "en": "First"
+    },
+    {
+     "ta": "இரண்டாம் இடம்",
+     "en": "Second"
+    },
+    {
+     "ta": "மூன்றாம் இடம்",
+     "en": "Third"
+    },
+    {
+     "ta": "நான்காம் இடம்",
+     "en": "Fourth"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "AI திறமையாளர் தொகுப்பில் இந்தியா শীর্ষ 15 நாடுகளில் முதலிடம் பிடித்துள்ளது.",
+    "en": "India ranks first among top 15 nations for AI talent pool."
+   },
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdXdoNDN3RVZta0Z5anJzSDZuaXBVOGVjLS1kYkIzcDVUcG95S29FaHg2XzRCLVNubVZ6bUFXaTBUUDdabjBubmN1bTNqTFJMc09ZX1BKb3ZiVnJqTERRNVhwWlhLUk12WG9jQU5kR0xKUjM0bm1GZGgxUTBmbkV4OWdPaFI1SER0RTRCWXZRZTZFY3FwQ2fSAaMBQVVfeXFMUHVsdFg0WTVZOEJpYzZvanVHdjdlV2U3XzQxSk9OU3JicWFDXy05TUozTmNraW1wY0tmZkZYR3g4enRURzFkUV9RYXVwSmRmRFZRN19HMU9kX2RsX0U5QlBZMUpOZ1lfWDRsdVlTQjhqZ2c3N1l3N2FMbDdkMnNucU1vZDVfal8tRi1fX1hWQ3RHOV9BRTRxX1FaaFQzb1pnOGd1SQ?oc=5",
+   "headline": "India ranks first among top 15 nations for AI talent pool - The Pioneer"
+  }
+ ]
+}
