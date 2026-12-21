@@ -1,0 +1,312 @@
+{
+ "date": "2026-12-21",
+ "model": "gemini-3.5-flash-lite",
+ "questions": [
+  {
+   "id": "2026-12-21-1",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "முதியோர்களுக்காக தமிழ்நாடு அரசு ஒப்புதல் அளித்துள்ள நடமாடும் மருத்துவமனைகளின் (mobile clinics) எண்ணிக்கை எவ்வளவு?",
+    "en": "What is the number of mobile clinics approved by the Tamil Nadu government for the elderly?"
+   },
+   "options": [
+    {
+     "ta": "100",
+     "en": "100"
+    },
+    {
+     "ta": "250",
+     "en": "250"
+    },
+    {
+     "ta": "500",
+     "en": "500"
+    },
+    {
+     "ta": "1000",
+     "en": "1000"
+    }
+   ],
+   "answer": "C",
+   "explain": {
+    "ta": "தமிழ்நாடு அரசு முதியோர்களுக்காக 500 நடமாடும் மருத்துவமனைகளுக்கு ஒப்புதல் அளித்துள்ளது.",
+    "en": "The Tamil Nadu government approved 500 mobile clinics for the elderly."
+   },
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZ0J0eUlOV1c1ODRGWi01TXQweGpiYm9ySm55cHV2aUFKeGJ6TFpmdHBLVXpNWWtER3RPRFhtd2lXNy1GbEsza2lqRWxYMWs4dWhUalNHbUxzVk00YXZHaG5wcjNnNEtvYWhfNUNYNUUwQUxMb3NSYjZYZTFnaVdTbUc3aUhZNk1BaTIzX1FYZTFhQXB6cWR6UHl4Y3RXdzJ1RmgxVVJqTG53eC1lbjl5SnBsaUVEak9kOUM3MFFhMm1wZ9IBxwFBVV95cUxOYUFMUFNTeW5rNm5oUDU1MW5lcWM1aFdpODNZbE4yNE9UQ1lRc0YyaFJJQ2stdzN5WWtCWk84d2JwTDVqRmozNjFBc1hTQV94MDU4bmEybWs1VWhyX1IybTd1aGpKNnAwaEhBRTNZSW1QLWIybTNJdndCcklab0dPYmRhV3Z5ZWs4c2tfVzdsZFk1bnd0dHNxSXFXMld2WEJfU2pGR05lc1lBejlMNVJhVU9xdlRQLTd2SHJ6Q3Nxdm5ZaVlfTk9J?oc=5",
+   "headline": "Tamil Nadu govt approves 500 mobile clinics for elderly, allocates Rs 71 crore - The Hans India"
+  },
+  {
+   "id": "2026-12-21-2",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "அறிவுசார் குறைபாடுடைய நபர்களுக்காக 10 புதிய வதிவிட இல்லங்களை உருவாக்க தமிழ்நாடு அரசு ஒதுக்கிய நிதி எவ்வளவு?",
+    "en": "How much fund was allocated by the Tamil Nadu government to establish 10 new residential homes for persons with intellectual disabilities?"
+   },
+   "options": [
+    {
+     "ta": "ரூ. 1.77 கோடி",
+     "en": "₹1.77 crore"
+    },
+    {
+     "ta": "ரூ. 71 கோடி",
+     "en": "₹71 crore"
+    },
+    {
+     "ta": "ரூ. 200",
+     "en": "₹200"
+    },
+    {
+     "ta": "ரூ. 10",
+     "en": "₹10"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "அறிவுசார் குறைபாடுடைய நபர்களுக்காக 10 புதிய வதிவிட இல்லங்களை அமைக்க தமிழ்நாடு அரசு ரூ. 1.77 கோதியை ஒதுக்கியுள்ளது.",
+    "en": "The Tamil Nadu government allocated ₹1.77 crore to establish 10 new residential homes for persons with intellectual disabilities."
+   },
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBJVHlIWmxaZ1UyRG9DU01fSXZSalNGRUVqbUlJdm5WVUplMTdCbUJhODVLTkpzUmZTR29HREFMUGxZVFV4bHpUemgwak11M2xFX3VjYUF4LUtaNVNINkFUeEhPSURleVpvTWp5bVZxUHk4YXc?oc=5",
+   "headline": "Tamil Nadu Government Allocates â‚¹1.77 Crore to Establish 10 New Residential Homes with Vocational Training for Persons with Intellectual Disabilities,Tamil Nadu government scheme, â‚¹1.77 crore allocation, residential homes for persons with intellectual - LiveChennai"
+  },
+  {
+   "id": "2026-12-21-3",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "தமிழ்நாட்டில் அத்தியாவசியப் பொருட்கள் அடங்கிய மளிகைக் கிட் எவ்வளவு விலையில் வழங்கப்படுகிறது?",
+    "en": "At what price is the grocery kit containing essential items being provided in Tamil Nadu?"
+   },
+   "options": [
+    {
+     "ta": "ரூ. 10",
+     "en": "₹10"
+    },
+    {
+     "ta": "ரூ. 200",
+     "en": "₹200"
+    },
+    {
+     "ta": "ரூ. 100",
+     "en": "₹100"
+    },
+    {
+     "ta": "ரூ. 500",
+     "en": "₹500"
+    }
+   ],
+   "answer": "B",
+   "explain": {
+    "ta": "தமிழ்நாட்டில் 10 அவசியப் பொருட்கள் கொண்ட மளிகைக் கிட் ரூ. 200-க்கு வழங்கப்படுகிறது.",
+    "en": "Tamil Nadu grocery kit containing 10 essential items is available for Rs. 200."
+   },
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ndjVneXVsOEV3SkV2azZSRnlqRnlCczJob3N5anFrZGNsMllvQVd1elJhaEpkWElxT3FpV2c4X0E5em8za3VHX1RpNzhyR05fY0JTWlRpa2ZYQkxTMS1NNXpvUUdmX0NvcjlqUm8wcw?oc=5",
+   "headline": "Tamil Nadu Grocery Kit for Rs.200: 10 Essential Items Available from December 21 - LiveChennai"
+  },
+  {
+   "id": "2026-12-21-4",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "தமிழ்நாடு கோதுமை மாவு திட்டத்தின் கீழ் மாதந்தோறும் எவ்வளவு கோதுமை மாவு ரூ. 10-க்கு வழங்கப்படுகிறது?",
+    "en": "Under the Tamil Nadu Wheat Flour Scheme, how much wheat flour is provided every month at ₹10 per kg?"
+   },
+   "options": [
+    {
+     "ta": "1 கிலோ",
+     "en": "1 kg"
+    },
+    {
+     "ta": "2 கிலோ",
+     "en": "2 kg"
+    },
+    {
+     "ta": "5 கிலோ",
+     "en": "5 kg"
+    },
+    {
+     "ta": "10 கிலோ",
+     "en": "10 kg"
+    }
+   ],
+   "answer": "B",
+   "explain": {
+    "ta": "தமிழ்நாடு கோதுமை மாவு திட்டத்தின் கீழ் மாதந்தோறும் 2 கிலோ கோதுமை மாவு ரூ. 10 வீதம் வழங்கப்படுகிறது.",
+    "en": "Under the Tamil Nadu Wheat Flour Scheme, citizens get 2 kg wheat flour every month at ₹10 per kg."
+   },
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBhNFRudmttTjNFZ2x6MlRLUUFDMDRrTzFiZnFScVZSQWF0Qk1GajFiSUYxMkVEZklNTTR6TFYzeV9UYWhmdzNSZDQ2YWo4ODB2MEFmcUREQnJQQThKb1doeWMxNDZ4X3ZEUHlhUkFqWWRGdw?oc=5",
+   "headline": "Tamil Nadu Wheat Flour Scheme: Get 2 Kg Wheat Flour Every Month at â‚¹10 per Kg - LiveChennai"
+  },
+  {
+   "id": "2026-12-21-5",
+   "unit": "B2",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "கன்னியாகுமரி மாவட்டத்தில் கண்டறியப்பட்டு 'அழிவாயிலுள்ளவை' (Vulnerable) என மதிப்பிடப்பட்ட மீன் இனங்களில் ஒன்று எது?",
+    "en": "Which of the following is one of the fish species endemic to Kanniyakumari district assessed as 'Vulnerable'?"
+   },
+   "options": [
+    {
+     "ta": "ரோகனின் பார்ப் (Rohan's barb)",
+     "en": "Rohan's barb"
+    },
+    {
+     "ta": "கட்லா",
+     "en": "Catla"
+    },
+    {
+     "ta": "ரோகு",
+     "en": "Rohu"
+    },
+    {
+     "ta": "கெண்டை மீன்",
+     "en": "Carp"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "கன்னியாகுமரி மாவட்டத்தைச் சேர்ந்த ரோகனின் பார்ப் மீன் இனம் 'அழிவாயிலுள்ளவை' என மதிப்பிடப்பட்டுள்ளது.",
+    "en": "Rohan's barb is a fish species endemic to Kanniyakumari district that has been assessed 'Vulnerable'."
+   },
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/two-species-of-fish-endemic-to-kanniyakumari-district-have-been-assessed-vulnerable/article71838093.ece",
+   "headline": "Two species of fish endemic to Kanniyakumari district have been assessed ‘Vulnerable’"
+  },
+  {
+   "id": "2026-12-21-6",
+   "unit": "B3",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "10-வது 'सिद्ध दिवस' (சித்த தினம்) எந்தத் கருப்பொருளுடன் (theme) சென்னையில் கொண்டாடப்பட உள்ளது?",
+    "en": "The 10th 'Siddha Day' is to be celebrated in Chennai with which theme?"
+   },
+   "options": [
+    {
+     "ta": "சித்த பார் ஒன் ஹெல்த் (Siddha for One Health)",
+     "en": "Siddha for One Health"
+    },
+    {
+     "ta": "சித்த ஃபார் தமிழ்நாடு",
+     "en": "Siddha for Tamil Nadu"
+    },
+    {
+     "ta": "நேச்சுரல் ஹெல்த் கேர்",
+     "en": "Natural Health Care"
+    },
+    {
+     "ta": "பாரம்பரிய மருத்துவம்",
+     "en": "Traditional Medicine"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "10-வது 'சித்த தினம்' சென்னையில் 'சித்த பார் ஒன் ஹெல்த்' என்ற கருப்பொருளுடன் கொண்டாடப்படும்.",
+    "en": "The 10th 'Siddha Day' will be celebrated in Chennai with the theme 'Siddha for One Health'."
+   },
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352122",
+   "headline": "10वां ‘सिद्ध दिवस’ कल चेन्नई में ‘सिद्ध फॉर वन हेल्थ’ थीम के साथ मनाया जाएगा"
+  },
+  {
+   "id": "2026-12-21-7",
+   "unit": "B1",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "கப்பலில் இருந்து கப்பலுக்கு எல்.என்.ஜி மற்றும் அம்மோனியா சரக்கு பரிமாற்றத்தை (Ship-to-Ship LNG and Ammonia Cargo Transfer) இந்தியாவில் முதன்முதலில் நிகழ்த்திய துறைமுகம் எது?",
+    "en": "Which port executed India’s first Ship-to-Ship LNG and Ammonia Cargo Transfer?"
+   },
+   "options": [
+    {
+     "ta": "தீன்தயாள் துறைமுகம் (Deendayal Port)",
+     "en": "Deendayal Port"
+    },
+    {
+     "ta": "சென்னை துறைமுகம்",
+     "en": "Chennai Port"
+    },
+    {
+     "ta": "தூத்துக்குடி துறைமுகம்",
+     "en": "Tuticorin Port"
+    },
+    {
+     "ta": "கொச்சி துறைமுகம்",
+     "en": "Kochi Port"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "தீன்தயாள் துறைமுகம் இந்தியாவின் முதல் கப்பலில் இருந்து கப்பலுக்கு எல்.என்.ஜி மற்றும் அம்மோனியா சரக்கு பரிமாற்றத்தை செயல்படுத்தியது.",
+    "en": "Deendayal Port executed India’s first Ship-to-Ship LNG and Ammonia Cargo Transfer."
+   },
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQU3YwWWh5ZG1DMHVkVm5GblcwZHRvM18xMnp3d3k1djdaUzg1LTJoSGxkcW51bkQ1MndZUk5VdHZUdkk1U2d1RzQzbFd0MGYwOElqcWwzY01JR1RMb1BYdW9YbFBLUTFRLWxKcENNQ1hrRmJOMjJTWVJaRDk0VnB3bmVWVDRhZmF0NU93Z3lWcnJCZlN0cGFLVHBoNGJrWThZSUp5ZElBOVEyTTB1R1VvWE9OOUdNTFR6WS02ckZaQUw?oc=5",
+   "headline": "Deendayal Port Executes India’s First Ship-to-Ship LNG and Ammonia Cargo Transfer - Ship & Bunker"
+  },
+  {
+   "id": "2026-12-21-8",
+   "unit": "B1",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "இந்தியாவில் தயாரிக்கப்பட்ட முதல் குவாண்டம் சிப் (Made-in-India quantum chip) எந்த மாநிலத்தில் அறிமுகப்படுத்தப்பட்டது?",
+    "en": "In which state was India's first made-in-India quantum chip launched/debuted?"
+   },
+   "options": [
+    {
+     "ta": "ஆந்திரப் பிரதேசம்",
+     "en": "Andhra Pradesh"
+    },
+    {
+     "ta": "தமிழ்நாடு",
+     "en": "Tamil Nadu"
+    },
+    {
+     "ta": "கர்நாடகா",
+     "en": "Karnataka"
+    },
+    {
+     "ta": "கேரளா",
+     "en": "Kerala"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "இந்தியாவில் தயாரிக்கப்பட்ட முதல் குவாண்டம் சிப் ஆந்திரப் பிரதேசத்தில் அறிமுகப்படுத்தப்பட்டது.",
+    "en": "First made-in-India quantum chip debuted in Andhra Pradesh."
+   },
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQVl2Vzc2b0NBc0VvOWg5NVd3bTJ4a0JtenFsSVd3Zmo4WGxvOFlNUkk1LUtrbnZoUW9DVE90eU5ub0FnYWszSlkxbVVXMS1VWGxXVGpwd3loOWw5N2FvMzBMX0pRM3NxM2hjMGZOSG9jU1prNzdXZ0FvUXRpUXFRaU1zc1M3OGt4N3JGa19YOVpJZ1dwNVdEVDZoV1NiVS1pelFoUGdmTmJESkx0QjdPLVRHU29ycElPVnFGNW9YSzFnZmRRT1ZMUEotYW1HZDdUMkHSAdcBQVVfeXFMT283czZPTWN5ZXIzSmJfdzVyN1hhcHA2MGFtOV93b1VWQzlBcmJENXNuRkE5c1FaZkN0UUZUUUYwcGxMc1FaQnIxaE1FeXczOFEtcnliLVh1dHV1WXJhQVFIYkpVQ0tIVUQxRVk3ZlJjVWdwRDhvWGhTbXU2LXRueVpTWGFFSGlpX2xHRUNmVTVqUF80T1RHS1FMYS03b2liLWNKeTE3RlprM0hCVjRSMHN3VzQ4X0Qzd1hSVHZqSnR5VUpMZ254OHIwLXNnenRTRUxjYlkxc0k?oc=5",
+   "headline": "First made-in-India quantum chip debuts in Andhra today: Why it's a big deal - Business Today"
+  },
+  {
+   "id": "2026-12-21-9",
+   "unit": "B4",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "இந்தியா தனது BRICS அமைப்பின் தலைமைப் பொறுப்பை (BRICS chairship) எந்த நாட்டிற்கு வழங்கியது?",
+    "en": "To which country did India hand over its BRICS chairship?"
+   },
+   "options": [
+    {
+     "ta": "சீனா",
+     "en": "China"
+    },
+    {
+     "ta": "பிரேசில்",
+     "en": "Brazil"
+    },
+    {
+     "ta": "ரஷ்யா",
+     "en": "Russia"
+    },
+    {
+     "ta": "தென் ஆப்பிரிக்கா",
+     "en": "South Africa"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "இந்தியா தனது BRICS தலைமைப் பொறுப்பை சீனாவிடம் ஒப்படைத்தது.",
+    "en": "India hands over BRICS chairship to China."
+   },
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSXkzZVFMdlZWQnNpSURrNE0tT2FmeVBvbWNWWEgtLXVnbk9OOVdRS0o3Y3N5SHp3M0Z5d3M1TVhnUWtwandCOW96eDZMc2VfTGVRQnlObm8xTzMyYjFpVFc1bXZFQVpEcGFTX2ZiVmg2cVZyaTVROXZMOVA4d0Nmc1kzcVNvcl8xd2JyRlowdExweUp1OFRrVjZQU2l1YW9hUEZ1U0JYcXJJWTVzQ2N4WA?oc=5",
+   "headline": "India hands over BRICS chairship to China | What is BRICS? | UPSC - Manorama Yearbook"
+  }
+ ]
+}

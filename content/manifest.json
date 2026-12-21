@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T05:28:47.584Z",
+ "generatedAt": "2026-12-21T06:01:20.072Z",
  "files": [
   {
    "path": "cheats/a1-letters.json",
@@ -180,6 +180,10 @@
   {
    "path": "feed/ca-2026-12-17.json",
    "sha": "b8ca52ef7ae2"
+  },
+  {
+   "path": "feed/ca-2026-12-21.json",
+   "sha": "6c8232fbfe5a"
   },
   {
    "path": "kural20.json",
