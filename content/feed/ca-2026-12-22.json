@@ -1,0 +1,278 @@
+{
+ "date": "2026-12-22",
+ "model": "gemini-3.5-flash-lite",
+ "questions": [
+  {
+   "id": "2026-12-22-1",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "தமிழ்நாட்டில் எந்தப் பகுதியில் உள்ள சிறப்பு பொருளாதார மண்டலத்தில் (SEZ) பயன்படுத்தப்படாத 1,534 ஏக்கர் நிலத்தை மீட்க அரசு நடவடிக்கை தொடங்கியுள்ளது?",
+    "en": "In which place in Tamil Nadu has the government started proceedings to reclaim 1,534 acres of unused land at a Special Economic Zone (SEZ)?"
+   },
+   "options": [
+    {
+     "ta": "நங்குநேரி",
+     "en": "Nanguneri"
+    },
+    {
+     "ta": "சிப்காட்",
+     "en": "SIPCOT"
+    },
+    {
+     "ta": "ஓசூர்",
+     "en": "Hosur"
+    },
+    {
+     "ta": "எண்ணூர்",
+     "en": "Ennore"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "தமிழ்நாட்டில் நங்குநேரி சிறப்பு பொருளாதார மண்டலத்தில் பயன்படுத்தப்படாத 1,534 ஏக்கர் நிலத்தை மீட்க அரசு நடவடிக்கை தொடங்கியுள்ளது.",
+    "en": "The government has started proceedings to reclaim 1,534 acres of unused land at the Nanguneri Special Economic Zone in Tamil Nadu."
+   },
+   "url": "https://www.thehindu.com/news/cities/Madurai/tamil-nadu-to-reclaim-1534-acres-of-unused-land-at-nanguneri-special-economic-zone/article71842367.ece",
+   "headline": "Tamil Nadu to reclaim 1,534 acres of unused land at Nanguneri Special Economic Zone"
+  },
+  {
+   "id": "2026-12-22-2",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "முதியோர்களுக்காக தமிழ்நாட்டில் எந்தத் திட்டத்தின் கீழ் 500 நடமாடும் மருத்துவமனைகள் (Mobile Clinics) அங்கீகரிக்கப்பட்டுள்ளன?",
+    "en": "Under which scheme has Tamil Nadu approved 500 mobile clinics for the elderly to avoid hospital trips?"
+   },
+   "options": [
+    {
+     "ta": "வெற்றித் திட்டம்",
+     "en": "Vettri Scheme"
+    },
+    {
+     "ta": "அம்மா திட்டம்",
+     "en": "Amma Scheme"
+    },
+    {
+     "ta": "மக்களைத் தேடி மருத்துவம்",
+     "en": "Makkalai Thedi Maruthuvam"
+    },
+    {
+     "ta": "முதியோர் நலத் திட்டம்",
+     "en": "Muthiyore Nala Thittam"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "தமிழ்நாட்டில் முதியோர்களுக்காக வெற்றித் திட்டத்தின் கீழ் 500 நடமாடும் மருத்துவமனைகள் அங்கீகரிக்கப்பட்டுள்ளன.",
+    "en": "Tamil Nadu has approved 500 mobile clinics under the Vettri Scheme for the elderly."
+   },
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYjZMSUNDem9Rb19vNUpraU1ELWR2anZfZHNsV1RueGlHQnpjeXZvelE1eFc0aGIxWmNrU2hmM3QzTGs0WnpXa2RzTnkwYmFfdU1EeU5aVF9rSWZ2Q1lpQ19zU3pvSktuTi1aakw3SllxRnNubVZxaVd2WWZ5NTVTUEtfNFVSb2hEbnQyRGNkSFN0T1JmdlB3UDRCMk54N2NZTWt0b1J6clB3dUl4VWxXNS15ZGYwb29oSlFnMDEySENTTkhnUDByQVJfRdIB0AFBVV95cUxPNk91bnpDRXJNV2lyMHNlN2JwQkpMZHpDOGoxbUE1c1FVdWlZLS1OYURfa2ZEdnFUdXhLNFVXN19SU2Z1UV8tY2dCZTlzdlZENzF3TnNWb3pCaVRsS1g2MjdRaTBIMVZpNF9UZlFZQk5BNmJ1OGk3V3VnSlVvRzc3cmdBM2luc3RFanNOb2FqYVV0NUtITzRGV25pZFliLWxmZUZLWGRjV0oxRU5Gb2NGUGFPdmlGS1pRWl9JS0NUYlhxckU1czRXV0MtMDk3WUdY?oc=5",
+   "headline": "No More Hospital Trips for Elderly? Tamil Nadu Approves 500 Mobile Clinics Under Vettri Scheme - Dynamite News"
+  },
+  {
+   "id": "2026-12-22-3",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "வீட்டுத் தோட்டங்களை மேம்படுத்தும் நோக்கில் காய்கறி விதை கிட்களுக்கு தமிழ்நாடு அரசு எத்தனை சதவீத மானியம் வழங்குகிறது?",
+    "en": "What percentage of subsidy does the Tamil Nadu government offer on vegetable seed kits to promote home gardening?"
+   },
+   "options": [
+    {
+     "ta": "50 சதவீதம்",
+     "en": "50 percent"
+    },
+    {
+     "ta": "60 சதவீதம்",
+     "en": "60 percent"
+    },
+    {
+     "ta": "75 சதவீதம்",
+     "en": "75 percent"
+    },
+    {
+     "ta": "90 சதவீதம்",
+     "en": "90 percent"
+    }
+   ],
+   "answer": "C",
+   "explain": {
+    "ta": "வீட்டுத் தோட்டங்களை ஊக்குவிக்க தமிழ்நாடு அரசு காய்கறி விதை கிட்களுக்கு 75 சதவீத மானியம் வழங்குகிறது.",
+    "en": "Tamil Nadu government offers a 75 percent subsidy on vegetable seed kits to promote home gardening."
+   },
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRG5LUk05QTBWdGJqaHMyM01Lc0F2dnl6SjlFQ0kwTk02Uzl2TFBMejJadFFXZC1YSFl4OUJ6eFJPV0x2azMtc25USTg1M2diRXRxYXFLcF9JcFZiVTZpNU94N3JYcFlXNDhqUm5IMmZ1Wmw1SkFpOXVmQkdxQ0J3Z0RYQUFjRkl2N1VVSkJJTC01RlF0MTlFUVNNNlhQXzVjNUNnTmw1N0Z0dnZpb2JVdmNFZU9OTGpSb0poUGdPNTJtM0ptSE1HOGk4cEjSAdIBQVVfeXFMT05wcnNmbmdva3hQTkxpNTJIaEdUN29DcW9VRGR2Sk1WSTUxUWM0TWw2aXZBZ1kta3Y1ZTNwMU82cS1PVHY4MElpVDF3SlliMXRZUm1QWXBOU19uZ19DSnNFaXo1UFJTYUNubzQ4M3ZTNDlrSVFpeHk0YllOUmtTa3NEZ2RoNTh1TzIyanpFdFNxUmkyVlZ6MnpscGxRUFVuZjJtOE52ZzlSdGJEb3dtWkdoV3J6QkljZjZuSy1Td3lTNUhHWGlGVzVNTlpzbmN0Vm9B?oc=5",
+   "headline": "Tamil Nadu govt offers 75 pc subsidy on vegetable seed kits to promote home gardening - The Hans India"
+  },
+  {
+   "id": "2026-12-22-4",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "அரசுப் பள்ளி மாணவர்களுக்காக எத்தனி தொகையில் நவீன விலசாவில்லா மிதிவண்டி திட்டம் தொடங்கப்படவுள்ளது?",
+    "en": "Under a scheme worth how much amount is the modern free bicycle scheme for government school students to be launched in Tamil Nadu?"
+   },
+   "options": [
+    {
+     "ta": "ரூ. 290 கோடி",
+     "en": "Rs. 290 crore"
+    },
+    {
+     "ta": "ரூ. 390 கோடி",
+     "en": "Rs. 390 crore"
+    },
+    {
+     "ta": "ரூ. 490 கோடி",
+     "en": "Rs. 490 crore"
+    },
+    {
+     "ta": "ரூ. 590 கோடி",
+     "en": "Rs. 590 crore"
+    }
+   ],
+   "answer": "B",
+   "explain": {
+    "ta": "தமிழ்நாட்டில் அரசுப் பள்ளி மாணவர்களுக்காக ரூ.390 கோடி மதிப்பிலான நவீன விலசாவில்லா மிதிவண்டி திட்டம் அறிவிக்கப்பட்டுள்ளது.",
+    "en": "Tamil Nadu is set to provide free bicycles to government school students under a Rs. 390 crore scheme."
+   },
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5NcURfeDM1cDB2YV84eGZTcjFHNXhadmRQQUNoYjAxMjV1MW5reGd2bGdzQVhTQVlBVFpVcVpKd0VXZ2E5TEpqSmRpd2pkUnM4NjVvbllGZzNjd3JGU1oxRGIzRDlSUVJjdjFIZjYzcU11bWhXTkowVC13?oc=5",
+   "headline": "Tamil Nadu to Provide Free Hero Cycles to Government School Students Under â‚¹390 Crore Scheme - LiveChennai"
+  },
+  {
+   "id": "2026-12-22-5",
+   "unit": "B1",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "உள்நாட்டில் தயாரிக்கப்பட்ட நிலையான விமான எரிபொருளைப் (SAF) பயன்படுத்தி தனது முதல் சர்வதேச வணிக விமான இயக்கத்தை எந்த நாடு தொடங்கியது?",
+    "en": "Which country launched its first international commercial flight powered with indigenous Sustainable Aviation Fuel (SAF)?"
+   },
+   "options": [
+    {
+     "ta": "அமெரிக்கா",
+     "en": "USA"
+    },
+    {
+     "ta": "இந்தியா",
+     "en": "India"
+    },
+    {
+     "ta": "பிரான்ஸ்",
+     "en": "France"
+    },
+    {
+     "ta": "ஜப்பான்",
+     "en": "Japan"
+    }
+   ],
+   "answer": "B",
+   "explain": {
+    "ta": "இந்தியா உள்நாட்டில் தயாரிக்கப்பட்ட நிலையான விமான எரிபொருளைப் பயன்படுத்தி தனது முதல் சர்வதேச வணிக விமான இயக்கத்தைத் தொடங்கியது.",
+    "en": "India launched its first international commercial flight powered with indigenous Sustainable Aviation Fuel."
+   },
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeUJ5SllRRUJ0Z3hneVFFZGNxZ1c1My0tei13TV9oamFCbHJnN1dPN2lDaldCa0RCU3N4S2pNc0hzNFlpcWhtZTJBQmdDMzlPNHUtUWZyVE1JMTVpODdMR29tR3pnQ1JCOW12N1d5M3U3Q1V5eFZDaUVtdTVQZ3NNOWlkd210MTI1VjJHdEhaSjRSYVQ4SzRFV0FrNFR5WnMyemxldDgwdUJfOUFoamxOaVFkRk1ubmk2NXZWTjRZdFM2MFg4aTFJ?oc=5",
+   "headline": "India launches first International Commercial flight powered with indigenous Sustainable Aviation Fuel - News On AIR"
+  },
+  {
+   "id": "2026-12-22-6",
+   "unit": "B1",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "நாட்டில் உள்நாட்டிலேயே வடிவமைக்கப்பட்ட முதல் குவாண்டம் சில்லு (Quantum Chip) எந்த நகரில் வெளியிடப்படவுள்ளது?",
+    "en": "In which city is India to unveil its first domestically designed quantum chip?"
+   },
+   "options": [
+    {
+     "ta": "அமராவதி",
+     "en": "Amaravati"
+    },
+    {
+     "ta": "பெங்களூரு",
+     "en": "Bengaluru"
+    },
+    {
+     "ta": "ஐதராபாத்",
+     "en": "Hyderabad"
+    },
+    {
+     "ta": "புனே",
+     "en": "Pune"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "இந்தியா தனது உள்நாட்டிலேயே வடிவமைக்கப்பட்ட முதல் குவாண்டம் சில்லினை அமராவதியில் வெளியிடவுள்ளது.",
+    "en": "India is to unveil its first domestically designed quantum chip in Amaravati."
+   },
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbzd5OWcwOWtkVTBKYldOcGJRZEJ5OTV5UFBPUGRRMzJsVkhoM1Nqa1hVMFFVVXRNTXJvbDRYTEVfNVNvMDlIT3JnWVRMM0EyYW9CbkM3RmVSUkl2SmZBV2tBY3A0cGI1Q2JaVFYzSjVKTUdwc05TS0pMRk9EVWd1dkRBNTNSOVVyWnlsN2hlTXBCTExrOTA3ZGR4QjdRYkk?oc=5",
+   "headline": "India to Unveil Its First Domestically Designed Quantum Chip in Amaravati - The Quantum Insider"
+  },
+  {
+   "id": "2026-12-22-7",
+   "unit": "B1",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "இந்தியாவின் உள்நாட்டிலேயே தயாரிக்கப்பட்ட முதல் 10-கியூபிட் குவாண்டம் செயலி எந்த மாநிலத்தில் அறிமுகப்படுத்தப்பட்டது?",
+    "en": "In which state was India's first homegrown 10-qubit quantum processor unveiled?"
+   },
+   "options": [
+    {
+     "ta": "தமிழ்நாடு",
+     "en": "Tamil Nadu"
+    },
+    {
+     "ta": "கேரளா",
+     "en": "Kerala"
+    },
+    {
+     "ta": "ஆந்திரப் பிரதேசம்",
+     "en": "Andhra Pradesh"
+    },
+    {
+     "ta": "கர்நாடகா",
+     "en": "Karnataka"
+    }
+   ],
+   "answer": "C",
+   "explain": {
+    "ta": "இந்தியாவின் முதல் உள்நாட்டு 10-கியூபிட் குவாண்டம் செயலி ஆந்திரப் பிரதேசத்தில் அறிமுகப்படுத்தப்பட்டது.",
+    "en": "India's first homegrown 10-qubit quantum processor was unveiled in Andhra Pradesh."
+   },
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUV9Ya2psZklKWElNRFRtdDE1OGthZ19ZRWtwdXhya0RwUkMyQ3N4aE5BVW90RHluMXJsbTNReUNOcDZrbmcybnRMdTQyRnpCZGNQdDZ4aFgxVm5nRW8zVHc4MTRXaEhmdlVHN3NXYUUzd2RRbENSeUVrX1VnaVRGM3RQckdTZk9UelZQQ2V5ei1sMTJMMm1OUDZlNDVzTU9KZUlyZlpDZXg3ZllRdnc0azF5SHB2ME4yWkExMnlVeTI2MWFMV2s1VTE2T003MWtVRTlKcm9zbFJYekXSAesBQVVfeXFMT2dtbVdXLVFRQmQ5b3JaLWstVTQtTmJ0amhjcGlGY25PS2tYbzBRZGFHQ2VnOTdfajNVVzRtZXpkTzI0YjhfMEdvcmtDc25DS0lxS1lfWXgtWGM4Y2dXaEFURHA1akV0T0hjeWNfYjRCajd3cGFVY29Qdi0wd2tkTUZUV1NnNEtyYmFRN1NiUnN2VlJybUNWbXBaMUxnMHNlRmdST0o4ZkRVdnpVemhGMjRJaFdaS3NhOEVyekFoWmdmYlB1dl95eVFLakdvSHk1Q1BBSHFVRlRJWUdBN0VQdlo2VzVjV3I2Vmthdw?oc=5",
+   "headline": "India's First Homegrown 10-Qubit Quantum Processor Unveiled In Andhra Pradesh, Begins Exports To US and Europe - Swarajya"
+  },
+  {
+   "id": "2026-12-22-8",
+   "unit": "B1",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "கப்பலிலிருந்து கப்பலுக்கு (ship-to-ship) எல்என்ஜி மற்றும் அம்மோனியா பரிமாற்றத்தை வெற்றிகரமாக முடித்த முதல் நாடு எது?",
+    "en": "Which country completed its first LNG and ammonia ship-to-ship transfer, according to the shipping minister?"
+   },
+   "options": [
+    {
+     "ta": "சீனா",
+     "en": "China"
+    },
+    {
+     "ta": "இந்தியா",
+     "en": "India"
+    },
+    {
+     "ta": "சிங்கப்பூர்",
+     "en": "Singapore"
+    },
+    {
+     "ta": "ஆஸ்திரேலியா",
+     "en": "Australia"
+    }
+   ],
+   "answer": "B",
+   "explain": {
+    "ta": "கப்பலிலிருந்து கப்பலுக்கு எல்என்ஜி மற்றும் அம்மோனியா பரிமாற்றத்தை இந்தியா வெற்றிகரமாக நிறைவு செய்துள்ளது.",
+    "en": "India completed its first LNG and ammonia ship-to-ship transfer."
+   },
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQX1RDQ2ZycGpiNW8zTGEzcndTbE9zMzkxai0xUXdTMWlGMTRCNkxuZUotWXd0Sk1adjEtaE00ajQ1d1NOTU82WnhURTUycWtNbzhoNEs4UHc3MG1RdVNKV2FSdk1mY3RLYVFpdVpTM2xDdmVYeWxHZ2lNR241X0xjT2V6bVRuTF9YYV9NR3FMRG1lUUdjM1JLZXltbVp1Q1kzcG9kNHRHYnpzdWpEclltYkpVd01LanBDQ1FaRjZZRXowQUR2bHZJYThoZHB6X01iU200SFMtMmNRdHdCSWczZm5TckZORlV6S3pn?oc=5",
+   "headline": "India completes its first LNG, ammonia ship-to-ship transfer: shipping minister - S&P Global"
+  }
+ ]
+}
