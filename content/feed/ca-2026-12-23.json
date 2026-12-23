@@ -1,0 +1,380 @@
+{
+ "date": "2026-12-23",
+ "model": "gemini-3.5-flash-lite",
+ "questions": [
+  {
+   "id": "2026-12-23-1",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "வடகிழக்கு பருவமழை பற்றாக்குறை காரணமாக தமிழ்நாட்டில் எத்தனை மாவட்டங்கள் வறட்சி பாதிக்கப்பட்டவையாக அறிவிக்கப்பட்டுள்ளன?",
+    "en": "Due to Northeast monsoon deficit, how many districts in Tamil Nadu have been declared drought-affected?"
+   },
+   "options": [
+    {
+     "ta": "18 மாவட்டங்கள்",
+     "en": "18 districts"
+    },
+    {
+     "ta": "24 மாவட்டங்கள்",
+     "en": "24 districts"
+    },
+    {
+     "ta": "30 மாவட்டங்கள்",
+     "en": "30 districts"
+    },
+    {
+     "ta": "32 மாவட்டங்கள்",
+     "en": "32 districts"
+    }
+   ],
+   "answer": "B",
+   "explain": {
+    "ta": "வடகிழக்கு பருவமழை பற்றாக்குறை காரணமாக தமிழ்நாட்டில் 24 மாவட்டங்கள் வறட்சி பாதிக்கப்பட்டவையாக அறிவிக்கப்பட்டுள்ளன.",
+    "en": "24 Tamil Nadu districts were declared drought-affected due to Northeast monsoon deficit."
+   },
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/northeast-monsoon-deficit-24-tamil-nadu-districts-declared-drought-affected-cm-vijay-orders-1000-crore-relief-to-farmers/article71847659.ece",
+   "headline": "Northeast monsoon deficit: 24 Tamil Nadu districts declared drought-affected; CM Vijay orders ₹1,000 crore relief to farmers"
+  },
+  {
+   "id": "2026-12-23-2",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "தமிழ்நாட்டில் எத்தனை அரிதான மரபணு நோய்களுக்கான நவசிகிச்சை மற்றும் பச்சிளங்குழந்தை பரிசோதனை திட்டம் அறிமுகப்படுத்தப்பட்டுள்ளது?",
+    "en": "How many rare genetic diseases are covered under the comprehensive newborn screening programme launched in Tamil Nadu?"
+   },
+   "options": [
+    {
+     "ta": "ஐந்து",
+     "en": "Five"
+    },
+    {
+     "ta": "ஏழு",
+     "en": "Seven"
+    },
+    {
+     "ta": "ஒன்பது",
+     "en": "Nine"
+    },
+    {
+     "ta": "பத்து",
+     "en": "Ten"
+    }
+   ],
+   "answer": "B",
+   "explain": {
+    "ta": "தமிழ்நாடு அரசு ஏழு அரிதான மரபணு நோய்களுக்கான விரிவான பச்சிளங்குழந்தை பரிசோதனை திட்டத்தை செயல்படுத்துகிறது.",
+    "en": "Tamil Nadu government implements a comprehensive newborn screening programme for seven rare genetic diseases."
+   },
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-to-implement-comprehensive-newborn-screening-programme-for-seven-rare-genetic-diseases/article71845452.ece",
+   "headline": "T.N. to implement comprehensive newborn screening programme for seven rare genetic diseases"
+  },
+  {
+   "id": "2026-12-23-3",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "ஐநா அமைப்பான UNEA-வின் அமர்வுகள் மற்றும் கூட்டங்களில் பார்வையாளராக மாறியுள்ள அமைப்பு எது?",
+    "en": "Which organization has now become an observer at UNEA and its subsidiary organs?"
+   },
+   "options": [
+    {
+     "ta": "IGEN",
+     "en": "IGEN"
+    },
+    {
+     "ta": "ISRO",
+     "en": "ISRO"
+    },
+    {
+     "ta": "IIT-M",
+     "en": "IIT-M"
+    },
+    {
+     "ta": "CMWSSB",
+     "en": "CMWSSB"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "ஐ.ஜி.இ.என் (IGEN) நிறுவனம் ஐ.நா. அமைப்பான UNEA-வில் பார்வையாளராக மாறியுள்ளது.",
+    "en": "IGEN is now an observer at the UN body UNEA."
+   },
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/igen-now-observer-at-un-body/article71845635.ece",
+   "headline": "IGEN now observer at UN body"
+  },
+  {
+   "id": "2026-12-23-4",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "தமிழ்நாடு கோதுமை மாவு திட்டத்தின் கீழ் மாதம் தோறும் எத்தனை கிலோ கோதுமை மாவு வழங்கப்படும்?",
+    "en": "Under the Tamil Nadu Wheat Flour Scheme, how many kgs of wheat flour will be provided every month?"
+   },
+   "options": [
+    {
+     "ta": "1 கிலோ",
+     "en": "1 kg"
+    },
+    {
+     "ta": "2 கிலோ",
+     "en": "2 kg"
+    },
+    {
+     "ta": "3 கிலோ",
+     "en": "3 kg"
+    },
+    {
+     "ta": "5 கிலோ",
+     "en": "5 kg"
+    }
+   ],
+   "answer": "B",
+   "explain": {
+    "ta": "தமிழ்நாடு கோதுமை மாவு திட்டத்தின் கீழ் மாதம் தோறும் 2 கிலோ கோதுமை மாவு ரூ.10-க்கு வழங்கப்படுகிறது.",
+    "en": "Under the Tamil Nadu Wheat Flour Scheme, 2 kg of wheat flour is provided every month at ₹10 per kg."
+   },
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSR1pxdTFTdzRXN196dGJnaFdLWWhjNGpZekhjaEV6U01aUVI3U3J5VF9EeEotM0wtZy1uYWY4SldHc3hXQ3hvVGpyVmk3QUdmX0piSVcxS0g1VEJ0RmlBNnVVN2VESHYtUk9raTdBOVp6UQ?oc=5",
+   "headline": "Tamil Nadu Wheat Flour Scheme: Get 2 Kg Wheat Flour Every Month at â‚¹10 per Kg - LiveChennai"
+  },
+  {
+   "id": "2026-12-23-5",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "கல்லூரி மாணவர்களுக்காக தமிழ்நாடு வெற்றி லேப்டாப் திட்டம் 2026-க்கு ஒதுக்கப்பட்ட தொகை எவ்வளவு?",
+    "en": "What is the amount allocated for the Tamil Nadu Vetri Laptop Scheme 2026 for college students?"
+   },
+   "options": [
+    {
+     "ta": "₹1,000 கோடி",
+     "en": "₹1,000 crore"
+    },
+    {
+     "ta": "₹1,500 கோடி",
+     "en": "₹1,500 crore"
+    },
+    {
+     "ta": "₹2,000 கோடி",
+     "en": "₹2,000 crore"
+    },
+    {
+     "ta": "₹2,500 கோடி",
+     "en": "₹2,500 crore"
+    }
+   ],
+   "answer": "C",
+   "explain": {
+    "ta": "கல்லூரி மாணவர்களுக்கான வெற்றி லேப்டாப் திட்டம் 2026-க்கு ரூ.2,000 கோடி ஒதுக்கீடு செய்யப்பட்டுள்ளது.",
+    "en": "₹2,000 crore has been allocated for the Tamil Nadu Vetri Laptop Scheme 2026 for college students."
+   },
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9hUDgxMUVudjZwYWt1cXJxTUlwd0s5R1U2SF9PYkVaWFE1Z1hRV1BOVW1IdUMwUERndlVrMFFJTEtjeGlTS2FfQlZPdmFNalNXSkdUWmw2SmtlU2ZfSmd3ZUJmYTFnWjZOY2daY0g1OTZwSDA?oc=5",
+   "headline": "Tamil Nadu Vetri Laptop Scheme 2026: â‚¹2,000 Crore Allocated for College Students - LiveChennai"
+  },
+  {
+   "id": "2026-12-23-6",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "வெற்றி பாதை திட்டத்தின் கீழ் அரசுப் பள்ளி மாணவர்களுக்கு சிறப்பு நுழைவுத் தேர்வு பயிற்சி பெறவுள்ளவர்களின் எண்ணிக்கை எவ்வளவு?",
+    "en": "How many government school students are set to receive special entrance exam coaching under the Vetri Paathai Scheme?"
+   },
+   "options": [
+    {
+     "ta": "24,000 மாணவர்கள்",
+     "en": "24,000 students"
+    },
+    {
+     "ta": "34,000 மாணவர்கள்",
+     "en": "34,000 students"
+    },
+    {
+     "ta": "44,000 மாணவர்கள்",
+     "en": "44,000 students"
+    },
+    {
+     "ta": "54,000 மாணவர்கள்",
+     "en": "54,000 students"
+    }
+   ],
+   "answer": "B",
+   "explain": {
+    "ta": "வெற்றி பாதை திட்டத்தின் மூலம் 34,000 அரசுப் பள்ளி மாணவர்களுக்கு சிறப்பு நுழைவுத் தேர்வு பயிற்சி வழங்கப்படுகிறது.",
+    "en": "Tamil Nadu launches Vetri Paathai Scheme offering special entrance exam coaching for 34,000 government school students."
+   },
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE52TXpINzd6N2d6dmZtRHhaLWx4Ny1sbC11Q2toZnpUZlZzbEVrajdiUFVSMDk5Wk95SWtVUU12ZVYxcWk0aldpOThUV002VzN1aFNhYTdBNFNXbVVqY29JaU5LS0lTZEIzWVY1RHJYc0tmQQ?oc=5",
+   "headline": "Tamil Nadu Launches Vetri Paathai Scheme: Special Entrance Exam Coaching for 34,000 Government School Students - LiveChennai"
+  },
+  {
+   "id": "2026-12-23-7",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "அறிவுசார் குறைபாடுடைய நபர்களுக்காக 10 புதிய வதிவிட காப்பகங்களை அமைக்க தமிழ்நாடு அரசு ஒதுக்கியுள்ள தொகை எவ்வளவு?",
+    "en": "How much amount has been sanctioned by the Tamil Nadu government to establish 10 new residential homes with vocational training for persons with intellectual disabilities?"
+   },
+   "options": [
+    {
+     "ta": "₹1.77 கோடி",
+     "en": "₹1.77 crore"
+    },
+    {
+     "ta": "₹2.33 கோடி",
+     "en": "₹2.33 crore"
+    },
+    {
+     "ta": "₹6.66 கோடி",
+     "en": "₹6.66 crore"
+    },
+    {
+     "ta": "₹10.19 கோடி",
+     "en": "₹10.19 crore"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "அறிவுசார் குறைபாடுடைய நபர்களுக்காக 10 புதிய வதிவிட காப்பகங்களை அமைக்க ரூ.1.77 கோடி ஒதுக்கீடு செய்யப்பட்டுள்ளது.",
+    "en": "Tamil Nadu government allocates ₹1.77 crore to establish 10 new residential homes with vocational training for persons with intellectual disabilities."
+   },
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0weVhJMmtaajd0NDViWFV6Sm5PSTlyd0drc0FOcTRlamVzNjgzQWJHbWQtcTN2eWlidzZBNENsUTZpUVh4LXRwRFhOTF9MWUlDWTFiYXRNVXVmWDRCdS10ZlpUQ3VLSGIwaWFNNEdrOHFUQQ?oc=5",
+   "headline": "Tamil Nadu Government Allocates â‚¹1.77 Crore to Establish 10 New Residential Homes with Vocational Training for Persons with Intellectual Disabilities,Tamil Nadu government scheme, â‚¹1.77 crore allocation, residential homes for persons with intellectual - LiveChennai"
+  },
+  {
+   "id": "2026-12-23-8",
+   "unit": "B4",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "இலங்கைக்கான இந்தியாவின் அடுத்த உயர் ஆணையராக நியமிக்கப்பட்டவர் யார்?",
+    "en": "Who has been appointed as India’s next High Commissioner to Sri Lanka?"
+   },
+   "options": [
+    {
+     "ta": "அரிந்தம் பக்சி",
+     "en": "Arindam Bagchi"
+    },
+    {
+     "ta": "விவேக் அகர்வால்",
+     "en": "Vivek Agarwal"
+    },
+    {
+     "ta": "சிவராஜ் சிங் சௌகான்",
+     "en": "Shivraj Singh Chouhan"
+    },
+    {
+     "ta": "அனுபிரியா படேல்",
+     "en": "Anupriya Patel"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "அரிந்தம் பக்சி இலங்கைக்கான இந்தியாவின் அடுத்த உயர் ஆணையராக நியமிக்கப்பட்டுள்ளார்.",
+    "en": "Arindam Bagchi has been appointed India’s next High Commissioner to Sri Lanka."
+   },
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcWtPQXFtVWdjRVQ3WmpjV3ZDV2UyWVpyMXlQeWNSUEo1cDExNDZZeTJwUFJoUFdYbFpPNFVaTTdUNDBQMGQ4YW00NlVDUmJJeFJmaDcwcVMzaGJidWc0OUZtYzlJNXFaS0NkWURJYUhVelZzNmxZMnVQcUxlaEZNLXdGSFV5RmFpRDdWa0o2NHhzOHA4ZnZQeXkyeGY0Ul9neVgzX1UyUUVoQ040MXI3OTV1a9IBuAFBVV95cUxPU1ZTVm9iZXlQOEFhUnlXTkY0OFpIVmlkcWEteFVIUzVmaXJfR01ZMzFMcHJFUUlVUnd2Zm1GcGp0LUlvUkNSdTJiUm15WVFkR2NJQ2UtenJHV1kxR0RyVWEzMFVadmVSd0lTR056ZlJvRkxpSHBMN0lzMXQ2ODFqZFN5TzdGYjdOaWVTNTBwdnlJWXoza1VDM1dDWFJaMW45UUpDdFQxTUtpMFdTV0wzb0ZONU9GbHNL?oc=5",
+   "headline": "Arindam Bagchi appointed India’s next High Commissioner to Sri Lanka - Firstpost"
+  },
+  {
+   "id": "2026-12-23-9",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "ஜிம்பாப்வே அணிக்கான ஒருநாள் தொடரின் இந்திய அணியின் கேப்டனாக நியமிக்கப்பட்டவர் யார்?",
+    "en": "Who has been appointed as the captain of the Indian squad for the ODI series against Zimbabwe?"
+   },
+   "options": [
+    {
+     "ta": "ஷ்ரேயாஸ் ஐயர்",
+     "en": "Shreyas Iyer"
+    },
+    {
+     "ta": "இஷான் கிஷன்",
+     "en": "Ishan Kishan"
+    },
+    {
+     "ta": "அக்சர் படேல்",
+     "en": "Axar Patel"
+    },
+    {
+     "ta": "ரோகித் சர்மா",
+     "en": "Rohit Sharma"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "ஜிம்பாப்வே அணிக்கான ஒருநாள் தொடரின் இந்திய அணியின் கேப்டனாக ஷ்ரேயாஸ் ஐயர் நியமிக்கப்பட்டுள்ளார்.",
+    "en": "Shreyas Iyer has been appointed captain of the India squad for the IND vs ZIM ODI series."
+   },
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQZTVpam9BVkR1WFFIbFpJNmY3WXhRY01WamwxNnRiRjRVSkE1YTQtSHdvWDZ6X0lkMjVPMnViV3NRZEFOWGFWS2I3WklLRHozUUlUUy1oU0xjRkpUWmxERmJHWExoTEU0VGpGZ0VocGl6RmhkMGoxVWYzTFgwbl9kUzUyY2h6M05QN1F0VUFoVVpBckJpYjZWRGsyM2hEUml2ZmJBbGlfenhQZ2ZCVHVkV0V3UU5qd1Bpa0ZON0VXS3JLWXc0Ym1IR3ljdU80Q2tNb0FjNm5XSmdkSGljODNYTWVUSW9EUHU3cnR3cV85X0zSAfcBQVVfeXFMTVlsSnRrSk9fUG9KNDloU0dqRVh2b0x6SmRCeEV1SlhrVjUwOUxaRllPeGs2VFl4VUh1WklNdjdHQkxjc3hWMlBQVWpLOUE3SHpHOTNfRmlweU13Qmk2ak4tR054OEYxdzFhVDdXbTZIV3hXRVBPQk1GcVRGenhUYk96YklBOVlrakhsVFVycThxNm44S2pYX3ctRVQ3NnVDNXFNR2FBVGg3cHhYeEc2WkRiVEN3a0RzNFViamgwd3hnXzd0dzN5ZFRGanBfbXoxdjRSeGVtNEE5NnBPeTY2XzVZRWh5bzRhc3VtX0VTVkVKSmYwOGNjcw?oc=5",
+   "headline": "India squad for IND vs ZIM ODI series — Shreyas Iyer appointed captain, Kishan named vice-captain - Sportstar"
+  },
+  {
+   "id": "2026-12-23-10",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "கியா இந்தியா நிறுவனம் தனது சந்தை வரலாற்றில் முதன்முறையாக ஆண்டு விற்பனையில் எத்தனை லட்சம் யூனிட்டுகளைக் கடந்துள்ளது?",
+    "en": "Kia India has crossed how many lakh units of annual sales for the first time?"
+   },
+   "options": [
+    {
+     "ta": "1 லட்சம்",
+     "en": "1 lakh"
+    },
+    {
+     "ta": "2 லட்சம்",
+     "en": "2 lakh"
+    },
+    {
+     "ta": "3 லட்சம்",
+     "en": "3 lakh"
+    },
+    {
+     "ta": "4 லட்சம்",
+     "en": "4 lakh"
+    }
+   ],
+   "answer": "C",
+   "explain": {
+    "ta": "கியா இந்தியா நிறுவனம் தனது ஆண்டு விற்பனையில் முதல்முறையாக 3 லட்சம் யூனிட்டுகளைக் கடந்துள்ளது.",
+    "en": "Kia India crosses 3 lakh units annual sales for the first time."
+   },
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTXdGdzhUUS1jZGd3TkZXaFdIWFd4akJCSnMzRms3SktDZUZLYVVHbzlOcVpoY0psOEN1ay1vWEsyN29yNVMyVmIxYXM0TjRvR1NIWkdNRHpiLU5OQUZTRFgzQ0ltMWlUMWFYQ3kxWmJmYTFoSUkwU1ZORFJJbE5TNnExRklvRzdyR3ktUdIBkgFBVV95cUxNa1l5N2hJczlsZHQ1YTh6Q0ZxaUVPQkkwTkNUR2hvWFh1dGFSMXBOMEtqVG5BemZ3V0FYN0FIdGFmenoxT09mNU9XdUQ2eDVLRlA4TWVhdXVhekVVSzJaZ0VjTzJvNU4tMldfN2NWSV9vX2JHaV9RUWpMSF9WTHJHMHRfRXRuLXRhZ2VTeXpMTGN6dw?oc=5",
+   "headline": "Kia India crosses 3 lakh units annual sales for the first time - Team-BHP"
+  },
+  {
+   "id": "2026-12-23-11",
+   "unit": "B2",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "வடகிழக்குப் பகுதியின் முதல் வானியல் சுற்றுலாத் தலமாக (Astro-Tourism Site) அறிவிக்கப்பட்ட ஆய்வகம் எது?",
+    "en": "Which observatory has been named the Northeast's first astro-tourism site?"
+   },
+   "options": [
+    {
+     "ta": "அளினி ஆய்வகம்",
+     "en": "Anini Observatory"
+    },
+    {
+     "ta": "வேலூர் ஆய்வகம்",
+     "en": "Vellore Observatory"
+    },
+    {
+     "ta": "கொடைக்கானல் ஆய்வகம்",
+     "en": "Kodaikanal Observatory"
+    },
+    {
+     "ta": "ஊட்டி ஆய்வகம்",
+     "en": "Ooty Observatory"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "அளினி ஆய்வகம் வடகிழக்கு பகுதியின் முதல் வானியல் சுற்றுலாத் தலமாக அறிவிக்கப்பட்டுள்ளது.",
+    "en": "Anini Observatory is the Northeast's first astro-tourism site."
+   },
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWEpjUGZ6QzJNbzNCN0IwQlRWMXg1NWFkQmVyb1Nsa01GMG43enFiWEM4aXFXeHVEYWIxd1AwUkk3eklZQmxjbGpDTnFHUVltM3FGekRKQm02ZjA2MkMwTDB5WEFRY0JjeWpROHdPdG40anRFdU1BS1QzSEFVdFVpLVg1SVhNMlpxNk5mdlJlVmtueHhKWHFUZ0dKa1RCNC1FR3FIV05zdno0TzIyNGVZa1NZZ9IBuAFBVV95cUxPZm9TWmhIZW5sMnZmT3FGbWc0OVlXeTRrd3RNOWdDZjVqRW4xYWtzZS0wRHlWbVZNX2JxMlhqY1AwbHFMWnVjbE5Fc3p5bnlpaHE0b1lJeHpLYkdCcmRKNWFEaHdMZXpVR2FNLVFaQ1FndlI5dWRYa3cwZzZiTFc2M2hpSWFtUmV3QllTSnBxM21NWnQxSEJ4aU4ySERjSG1RVTdOM0F4dzU2eTdlVXVmREhick1HUTJx?oc=5",
+   "headline": "Anini Observatory: Northeast's First Astro-Tourism Site - The Better India"
+  }
+ ]
+}
