@@ -1,0 +1,176 @@
+{
+ "date": "2026-12-25",
+ "model": "gemini-3.5-flash-lite",
+ "questions": [
+  {
+   "id": "2026-12-25-1",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "புதுச்சேரி காந்தி திடல் உணவுத் தெருவை (food street) நவீனமயமாக்க எவ்வளவு நிதி ஒதுக்கீடு செய்யப்பட்டுள்ளது?",
+    "en": "How much fund has been allocated for modernising the food street at Gandhi Thidal in Puducherry?"
+   },
+   "options": [
+    {
+     "ta": "₹4.17 கோடி",
+     "en": "₹4.17 cr."
+    },
+    {
+     "ta": "₹5.17 கோடி",
+     "en": "₹5.17 cr."
+    },
+    {
+     "ta": "₹6.17 கோடி",
+     "en": "₹6.17 cr."
+    },
+    {
+     "ta": "₹7.17 கோடி",
+     "en": "₹7.17 cr."
+    }
+   ],
+   "answer": "C",
+   "explain": {
+    "ta": "புதுச்சேரி காந்தி திடல் உணவுத் தெரு ₹6.17 கோடியில் நவீனமயமாக்கப்படுகிறது.",
+    "en": "Food street at Puducherry’s Gandhi Thidal is to be modernised at ₹6.17 cr."
+   },
+   "url": "https://www.thehindu.com/news/cities/puducherry/food-street-at-gandhi-thidal-to-get-a-swanky-makeover-at-617-cr/article71851966.ece",
+   "headline": "Food street at Puducherry’s Gandhi Thidal to be modernised at ₹6.17 cr."
+  },
+  {
+   "id": "2026-12-25-2",
+   "unit": "B1",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "தொழில்நுட்ப மேம்பாட்டு வாரியத்தின் (Technology Development Board) ஆர்.டி.ஐ (RDI) நிதி ஆதரவைப் பெற்றுள்ள தமிழ்நாட்டைச் சேர்ந்த டீப் டெக் நிறுவனங்களின் எண்ணிக்கை எத்தனை?",
+    "en": "How many Tamil Nadu-based deep tech firms have secured the Centre’s RDI funding support through the Technology Development Board?"
+   },
+   "options": [
+    {
+     "ta": "இரண்டு",
+     "en": "Two"
+    },
+    {
+     "ta": "மூன்று",
+     "en": "Three"
+    },
+    {
+     "ta": "நான்கு",
+     "en": "Four"
+    },
+    {
+     "ta": "ஐந்து",
+     "en": "Five"
+    }
+   ],
+   "answer": "C",
+   "explain": {
+    "ta": "நான்கு தமிழ்நாட்டைச் சேர்ந்த டீப் டெக் நிறுவனங்கள் மத்திய அரசின் RDI நிதி ஆதரவைப் பெற்றுள்ளன.",
+    "en": "Four Tamil Nadu-based deep tech firms have secured Centre’s RDI funding support."
+   },
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/four-tamil-nadu-based-deep-tech-firms-secure-centres-rdi-funding-support/article71853800.ece",
+   "headline": "Four Tamil Nadu-based deep tech firms secure Centre’s RDI funding support"
+  },
+  {
+   "id": "2026-12-25-3",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "தூத்துக்குடியில் சுங்கத்துறை அதிகாரிகள் மீன்பிடி வலைகளுக்கு அடியில் மறைத்து வைத்து பறிமுதல் செய்த போதைப்பொருள் எது?",
+    "en": "What is the drug seized by Customs officials concealed beneath fishing nets in Thoothukudi?"
+   },
+   "options": [
+    {
+     "ta": "ஹெராயின்",
+     "en": "Heroin"
+    },
+    {
+     "ta": "கொக்கெயின்",
+     "en": "Cocaine"
+    },
+    {
+     "ta": "கஞ்சா",
+     "en": "Ganja"
+    },
+    {
+     "ta": "ஆஃபெட்டமைன்",
+     "en": "Amphetamine"
+    }
+   ],
+   "answer": "B",
+   "explain": {
+    "ta": "தூத்துக்குடியில் மீன்பிடி வலைகளுக்கு அடியில் மறைத்து வைக்கப்பட்டிருந்த 10 கிலோ கொக்கெயின் பறிமுதல் செய்யப்பட்டது.",
+    "en": "Customs officials seized 10 kg of cocaine concealed beneath fishing nets in Thoothukudi."
+   },
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/customs-officials-seize-10-kg-of-cocaine-in-thoothukudi-one-detained/article71851546.ece",
+   "headline": "Customs officials seize 10 kg of cocaine in Thoothukudi; one detained"
+  },
+  {
+   "id": "2026-12-25-4",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "தமிழ்நாட்டில் கல்லூரி மாணவர்களுக்காக அறிவிக்கப்பட்டுள்ள 'வெற்றி லேப்டாப் திட்டம் 2026' (Vetri Laptop Scheme)-க்காக எவ்வளவு தொகை ஒதுக்கீடு செய்யப்பட்டுள்ளது?",
+    "en": "How much amount has been allocated for the 'Vetri Laptop Scheme 2026' for college students in Tamil Nadu?"
+   },
+   "options": [
+    {
+     "ta": "₹1,000 கோடி",
+     "en": "₹1,000 Crore"
+    },
+    {
+     "ta": "₹1,500 கோடி",
+     "en": "₹1,500 Crore"
+    },
+    {
+     "ta": "₹2,000 கோடி",
+     "en": "₹2,000 Crore"
+    },
+    {
+     "ta": "₹3,500 கோடி",
+     "en": "₹3,500 Crore"
+    }
+   ],
+   "answer": "C",
+   "explain": {
+    "ta": "கல்லூரி மாணவர்களுக்கான வெற்றி லேப்டாப் திட்டத்திற்கு ₹2,000 கோடி ஒதுக்கீடு செய்யப்பட்டுள்ளது.",
+    "en": "₹2,000 crore has been allocated for the Vetri Laptop Scheme 2026 for college students."
+   },
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9PLXZ6UTdMNHhDd1g3YVBmajZLanlzQzdTUWhoWXBwVVRtaUpzN1B4cW1JQXExYW1wN3lQU2toQUZXbzk2VTRKS2hYWkVYRlVOakZxam9CRFNOS1J5N3BFRm9lYWVRU083ZmphQlJxSkVuRlhhenFyMnNn?oc=5",
+   "headline": "Tamil Nadu Vetri Laptop Scheme 2026: â‚¹2,000 Crore Allocated for College Students - LiveChennai"
+  },
+  {
+   "id": "2026-12-25-5",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "தமிழ்நாட்டின் 'வெற்றி வீடு திட்டம் 2026' (Vetri Veedu Scheme) மூலம் எத்தனை வீடுகள் கட்ட ஒப்புதல் அளிக்கப்பட்டுள்ளது?",
+    "en": "How many houses have been approved under Tamil Nadu's 'Vetri Veedu Scheme 2026'?"
+   },
+   "options": [
+    {
+     "ta": "50,000 வீடுகள்",
+     "en": "50,000 Houses"
+    },
+    {
+     "ta": "60,000 வீடுகள்",
+     "en": "60,000 Houses"
+    },
+    {
+     "ta": "70,000 வீடுகள்",
+     "en": "70,000 Houses"
+    },
+    {
+     "ta": "80,000 வீடுகள்",
+     "en": "80,000 Houses"
+    }
+   ],
+   "answer": "C",
+   "explain": {
+    "ta": "வெற்றி வீடு திட்டத்தின் கீழ் ₹3,500 கோடி நிதியுததியுடன் 70,000 வீடுகள் கட்ட ஒப்புதல் அளிக்கվելள்ளது.",
+    "en": "Tamil Nadu has approved 70,000 houses with Rs. 3,500 crore funding under the Vetri Veedu Scheme 2026."
+   },
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9naHR0UG9yTEYwSkx3RmEtWC1PMklZX3hibjUzajBYbXlyeG9aTnhzMFV5Mzkxc3pocmU3UG5QcjJSSjhSdDNnUzVWa0VkN24wTWlIRkZEc19Tbzl0RXJZT2ZjT2pnVTFPdlUzbXFadWF1SVJRV1BLdmJB?oc=5",
+   "headline": "Vetri Veedu Scheme 2026: Tamil Nadu Approves 70,000 Houses with Rs. 3,500 Crore Funding - LiveChennai"
+  }
+ ]
+}
