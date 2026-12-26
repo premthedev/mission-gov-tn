@@ -1,0 +1,346 @@
+{
+ "date": "2026-12-26",
+ "model": "gemini-3.5-flash-lite",
+ "questions": [
+  {
+   "id": "2026-12-26-1",
+   "unit": "B6",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "மuraiயில் 2027 ஜனவரி 12 முதல் 14 வரை நடைபெறவுள்ள மூன்று நாள் கலை மற்றும் பண்பாட்டுத் திருவிழாவின் பெயர் என்ன?",
+    "en": "What is the name of the three-day art and cultural festival scheduled to be held in Madurai from January 12 to 14, 2027?"
+   },
+   "options": [
+    {
+     "ta": "வெற்றி தமிழ்நாடு திருவிழா",
+     "en": "Vettri Tamil Nadu Thiruvizha"
+    },
+    {
+     "ta": "தமிழ் கலாச்சார பெருவிழா",
+     "en": "Tamil Cultural Grand Festival"
+    },
+    {
+     "ta": "மதுரை கலைத் திருவிழா",
+     "en": "Madurai Art Festival"
+    },
+    {
+     "ta": "பாரம்பரிய கைவினைத் திருவிழா",
+     "en": "Traditional Crafts Festival"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "மதுரையில் ஜனவரி 12 முதல் 14, 2027 வரை வெற்றி தமிழ்நாடு திருவிழா நடைபெற உள்ளது.",
+    "en": "Vettri Tamil Nadu Thiruvizha is scheduled to be held in Madurai from January 12 to 14, 2027."
+   },
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/vijay-invites-southern-states-chief-ministers-to-vettri-tamil-nadu-thiruvizha-shivakumar-confirms-attendance/article71856613.ece",
+   "headline": "Vijay invites southern States’ Chief Ministers to Vettri Tamil Nadu Thiruvizha; Shivakumar confirms participation"
+  },
+  {
+   "id": "2026-12-26-2",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "அகரம் தென்னைச் சேர்ந்த இருளர் குடும்பங்களுக்கு எந்தத் திட்டத்தின் கீழ் சொந்த வீடுகள் வழங்கப்பட உள்ளன?",
+    "en": "Under which scheme are Irula families in Agaram Then set to get their own homes?"
+   },
+   "options": [
+    {
+     "ta": "வெற்றி வீடு திட்டம்",
+     "en": "Vetri Veedu Scheme"
+    },
+    {
+     "ta": "அண்ணன் சீர் திட்டம்",
+     "en": "Annan Seer Scheme"
+    },
+    {
+     "ta": "வெற்றிப் பாதை திட்டம்",
+     "en": "Vetri Paathai Scheme"
+    },
+    {
+     "ta": "சமத்துவபுரம் திட்டம்",
+     "en": "Samathuvapuram Scheme"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "அகரம் தென்னைச் சேர்ந்த இருளர் குடும்பங்களுக்கு வெற்றி வீடு திட்டம் மூலம் சொந்த வீடுகள் வழங்கப்படுகின்றன.",
+    "en": "Irula families in Agaram Then are to get their own homes under the Vetri Veedu Scheme."
+   },
+   "url": "https://www.thehindu.com/news/cities/chennai/irula-families-in-agaram-then-to-get-own-homes-under-vetri-veedu-scheme/article71854257.ece",
+   "headline": "Irula families in Agaram Then to get own homes under Vetri Veedu Scheme"
+  },
+  {
+   "id": "2026-12-26-3",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "தமிழ்நாட்டின் டிஜிட்டல் பாட்டில் திரும்பப் பெறும் திட்டம் (Digital Bottle Buyback Scheme) எவ்வளவு நிதி வெளிப்படைத்தன்மை மற்றும் வருவாயை உருவாக்கியுள்ளது?",
+    "en": "How much financial transparency and revenue has Tamil Nadu's Digital Bottle Buyback Scheme generated?"
+   },
+   "options": [
+    {
+     "ta": "₹130 கோடி",
+     "en": "₹130 Crore"
+    },
+    {
+     "ta": "₹50 கோடி",
+     "en": "₹50 Crore"
+    },
+    {
+     "ta": "₹250 கோடி",
+     "en": "₹250 Crore"
+    },
+    {
+     "ta": "₹390 கோடி",
+     "en": "₹390 Crore"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "தமிழ்நாட்டின் டிஜிட்டல் பாட்டில் திரும்பப் பெறும் திட்டம் ₹130 கோடியை உருவாக்கியுள்ளது.",
+    "en": "Tamil Nadu's Digital Bottle Buyback Scheme has generated ₹130 Crore."
+   },
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQYTRwZzJCUnJQeDFyMTAwUzM3OEl1WTI0UlZXX2YtMXNBN0d3bXJJRTdhNFZUS2NQdUxiMXB5cy0zd19TcDdCRHYzTjBXS3puQ1F0eFk5eGw0MnJFSjdpak1QUU50ZjY1RHAyZHBlcGNNNjh3dXhtb0FZT0MtVFhGZFh3d3YtaE5ZZ0dXZzZwMGRTUmJtc0wzODNXUUVXYTZlQ29pYkhndEdIOHdvRVJpUjRXb2cwa09fRHB4NXRRb3lVR1pWbGE3cHZhbFN6RkhUM0dzR1NNOU1wc253d1Z2MTdLRjDSAeoBQVVfeXFMT211eTdZWUFKdnBlQ244N19PeldzOHFOQzQ4dHhweFpHX2RqemtZXzVHWF9ERTJfMEZPSGZGR0s3NUowQll2WnhQaXlNUGtmcjh4eUF0N0pyNWdpeGZYUFlnZUh4eVJwOXN0cksxMEpjWkRodHl0RGtETk5scThESlBjTFY1TXRPZEgzUk0tZnJPUjA1cEdleHpmWHpMQmI2QVdxcEpyTE9iNHZDZjBHN2xleEJNRW9QQjljdV9nVlNjbG1qQXBMcHVwSUZXYjViTmVjMVlsbjkwVnY4WlVuX1poWUprTFVMeGlB?oc=5",
+   "headline": "Tamil Nadu’s Digital Bottle Buyback Scheme Strengthens Financial Transparency, Generates ₹130 Crore - Devdiscourse"
+  },
+  {
+   "id": "2026-12-26-4",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "அரசுப் பள்ளி மாணவர்களுக்காக சிறப்பு நுழைவுத் தேர்வு பயிற்சி வழங்கும் 'வெற்றிப் பாதை' திட்டம் எத்தனை மாணவர்களை இலக்காகக் கொண்டுள்ளது?",
+    "en": "How many government school students are targeted under the 'Vetri Paathai Scheme' providing special entrance exam coaching?"
+   },
+   "options": [
+    {
+     "ta": "34,000 மாணவர்கள்",
+     "en": "34,000 students"
+    },
+    {
+     "ta": "23.4 லட்சம் மாணவர்கள்",
+     "en": "23.4 lakh students"
+    },
+    {
+     "ta": "1.39 லட்சம் மாணவர்கள்",
+     "en": "1.39 lakh students"
+    },
+    {
+     "ta": "10,000 மாணவர்கள்",
+     "en": "10,000 students"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "வெற்றிப் பாதை திட்டம் 34,000 அரசுப் பள்ளி மாணவர்களுக்கு சிறப்பு நுழைவுத் தேர்வு பயிற்சி அளிக்கிறது.",
+    "en": "The Vetri Paathai Scheme provides special entrance exam coaching for 34,000 government school students."
+   },
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1aZWdnaUZ1UHo0M1BhZ1VnaXlrNmhtN3RlWGMxS0k0OVpaNkVSUzFZT1I1dmxxbVBESVdQcTczUWwwVzhDQzdCN202U2E2akFNSEJnVkdnck1ocEk2UEQwX1FBVEJzWm5Gak04aVBhRTcyZw?oc=5",
+   "headline": "Tamil Nadu Launches Vetri Paathai Scheme: Special Entrance Exam Coaching for 34,000 Government School Students - LiveChennai"
+  },
+  {
+   "id": "2026-12-26-5",
+   "unit": "B4",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "தமிழ்நாட்டில் ஆண் அரசு ஊழியர்களுக்கு எத்தனை நாட்கள் தந்தைமை விடுப்பு (Paternity Leave) அறிவிக்கப்பட்டுள்ளது?",
+    "en": "How many days of paternity leave has been announced for male government employees in Tamil Nadu?"
+   },
+   "options": [
+    {
+     "ta": "15 நாட்கள்",
+     "en": "15 Days"
+    },
+    {
+     "ta": "30 நாட்கள்",
+     "en": "30 Days"
+    },
+    {
+     "ta": "10 நாட்கள்",
+     "en": "10 Days"
+    },
+    {
+     "ta": "45 நாட்கள்",
+     "en": "45 Days"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "தமிழ்நாட்டில் ஆண் அரசு ஊழியர்களுக்கு 15 நாள் தந்தைமை விடுப்பு அறிவிக்கப்பட்டுள்ளது.",
+    "en": "Tamil Nadu announced 15-day paternity leave for male government employees."
+   },
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBxNWRYZklQR21lS1ZRVFRneFJSMkRDQ1Y0VG9ONE1ZMDdZRXItZHgta3ZlMnRDc3dQbm4tOXFvZVVpcEthS1pyeVdKYU1NLXJxUXhrM2Z1clZvcWFmX0FUUzNJajlrZ0JYNTFLcTI1QjdDZw?oc=5",
+   "headline": "Tamil Nadu Announces 15-Day Paternity Leave for Male Government Employees - LiveChennai"
+  },
+  {
+   "id": "2026-12-26-6",
+   "unit": "B1",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "இந்தியாவின் முதல் உள்நாட்டு ஐந்தாம் தலைமுறை போர் விமானமான ஏஎம்சிஏ (AMCA)-வை உருவாக்க தேர்ந்தெடுக்கப்பட்ட கூட்டமைப்புக்கு எந்த நிறுவனம் தலைமை தாங்குகிறது?",
+    "en": "Which company leads the consortium selected to develop AMCA, India's first indigenous fifth generation fighter aircraft?"
+   },
+   "options": [
+    {
+     "ta": "பாரத் ஃபோர்ஜ்",
+     "en": "Bharat Forge"
+    },
+    {
+     "ta": "டாடா அட்வான்ஸ்டு சிஸ்டம்ஸ்",
+     "en": "Tata Advanced Systems"
+    },
+    {
+     "ta": "எல் அண்ட் டி",
+     "en": "L&T"
+    },
+    {
+     "ta": "ஹெச்ஏஎல்",
+     "en": "HAL"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "பாரத் ஃபோர்ஜ் தலைமையிலான கூட்டமைப்பு AMCA தயாரிப்புக்கு தேர்ந்தெடுக்கப்பட்டுள்ளது.",
+    "en": "A Bharat Forge-led consortium was selected for AMCA, India's first indigenous fifth generation fighter aircraft."
+   },
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE03dHR0bjVzelp0NmJ5Mm1KUElpWmpFcjl0eVY4TzNYZWxwWFFiNldOUk91Wk9fbTNvbVAw?oc=5",
+   "headline": "Bharat Forge-Led Consortium Selected for AMCA, India's First Indigenous Fifth Generation Fighter Aircraft | EquityBulls - Howl.link"
+  },
+  {
+   "id": "2026-12-26-7",
+   "unit": "B1",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "சர்வதேச அளவில் 2,000 போட்டிகளில் விளையாடிய முதல் ஆசிய அணி எது?",
+    "en": "Which became the first Asian team to play 2,000 internationals?"
+   },
+   "options": [
+    {
+     "ta": "இந்தியா",
+     "en": "India"
+    },
+    {
+     "ta": "பாகிஸ்தான்",
+     "en": "Pakistan"
+    },
+    {
+     "ta": "இலங்கை",
+     "en": "Sri Lanka"
+    },
+    {
+     "ta": "வங்காளதேசம்",
+     "en": "Bangladesh"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "இந்தியா 2,000 சர்வதேச போட்டிகளில் விளையாடிய முதல் ஆசிய அணியாக மாறியுள்ளது.",
+    "en": "India becomes the first Asian team to play 2,000 internationals."
+   },
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPV2gxNElBV0dOaWRfNUlhb2wwV0FWazVVMFVhaHQzVG5lVm1KTllZYUtJcG5URlI0SldYZVNiS2taWmIySjZjTVlhR1FCQmttcXpsWXc5Ti1BZHZ1SWJhc3RVeTRKeTZ6VTNuNkI2bzVSajd0bTBaMVFhT1V3NGxNV3U0d0JpRFdWMnpQMmZqTUo5RENF0gGYAUFVX3lxTE5JY2YzbGxxdDMwLUxVMXBrY21FRmVGZml1ZzlZWUVZMVFxNC1fY2RLeU1weG1xekk5WWNtVVUzdWFkd0dVdXYxYzBpNDdKVjFyOEF1TEYtaXVObzFHckg3SU9TS2U0OUpNRGJ6dnlXZ0VQcmVoZ21KUUtCbU9Ic2pYZjludHZUWVNiUThzY2hVV2hUVjg5MHdm?oc=5",
+   "headline": "India becomes first Asian team to play 2,000 internationals - Daily Excelsior"
+  },
+  {
+   "id": "2026-12-26-8",
+   "unit": "B2",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "புதுப்பிக்கத்தக்க எரிசக்தி உற்பத்தியில் இந்தியா உலகளவில் எத்தனையாவது இடத்தைப் பிடித்துள்ளது?",
+    "en": "What is India's global rank as a renewable energy producer?"
+   },
+   "options": [
+    {
+     "ta": "மூன்றாவது இடம்",
+     "en": "Third-largest"
+    },
+    {
+     "ta": "முதல் இடம்",
+     "en": "First-largest"
+    },
+    {
+     "ta": "இரண்டாவது இடம்",
+     "en": "Second-largest"
+    },
+    {
+     "ta": "நான்காவது இடம்",
+     "en": "Fourth-largest"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "இந்தியா உலகின் மூன்றாவது பெரிய புதுப்பிக்கத்தக்க எரிசக்தி உற்பத்தியாளராக மாறியுள்ளது.",
+    "en": "India becomes the world's third-largest renewable energy producer."
+   },
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOQ1Q1ZWx2T1BRM3dQUXdidml4Q2xSbmVLUXQ2MDlCbmNmSlFzSmQ3VndDYmJIYmxZZThDZUEyRnRzX0RmRmN1N08xbEpWdUZnQ1dWS0dfc0NfTGl6NURqZlpwUGNhWW9RQ3pEWXNsbUV3cFJuY3NDZ3p4LU53MkJWX0ktbS1uMHlKOGIyWmQ4dkl0TXhtUElSQVZFMVBVY1E2QTlBU09jYWpPWWtTYkRhUEUyeDN1cVlQZTBCazhvaU4weHdZN1h2S3VLV09ldUFya1BLSEV2eXBFbGdZc2t0aHA5dFlPUlVIdHdEVlA5X0hJRktaU0d5MHp6Y3Z6anQ4M2VB0gGIAkFVX3lxTE00dmc4Wk1SQVFQdzN6S2pKRjlkRU5aLTZ2bGtxQl9nZ2x2QURNZUR5R0thcjdiZWhUYi02eWM5QTJvZWtUdXlQbTNud2gwWlJNS0hCWjZxck02MkExekNLbVRIeHBGWURRcXRIRHJLT0xEeHlxb2s2TTBhb1ltMXlQRzNINHZKT2h2ZHNQd19KOHNoWkhaNWlFaFFzellBZS1BQTBjdE03ZTU4QmNzTDZQdVNzN20xNzJCVTNEOTNmakRTdFlFTlR2OUVWaTZxQ1o3VnJmU0JUVDRYWU9pQkk4QlpWemlIT2J0OG16NnVCblJnY3I1QkhlZGVzbFpXY0FFOFV3MWEzYw?oc=5",
+   "headline": "India becomes world's third-largest renewable energy producer as capacity crosses 309 GW - The Times of India"
+  },
+  {
+   "id": "2026-12-26-9",
+   "unit": "B1",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "யுனைடெட் வேர்ல்டு ரெसलிங்கின் (UWW) வகை I தேர்வில் தேர்ச்சி பெற்ற முதல் இந்தியப் பெண் மல்யுத்த நடுவர் யார்?",
+    "en": "Who is the first Indian woman wrestling referee to clear UWW's category I exam?"
+   },
+   "options": [
+    {
+     "ta": "கೀರ್ತಿಸ್னா",
+     "en": "Kirtisna"
+    },
+    {
+     "ta": "வினேஷ் போகத்",
+     "en": "Vinesh Phogat"
+    },
+    {
+     "ta": "சாக்சி மாலிக்",
+     "en": "Sakshi Malik"
+    },
+    {
+     "ta": "பবಿತா குமாரி",
+     "en": "Babita Kumari"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "மற்போர் நடுவர் கீர்திஸ்னா UWW வகை I தேர்வில் தேர்ச்சி பெற்ற முதல் இந்தியப் பெண் ஆவார்.",
+    "en": "Wrestling referee Kirtisna is the first Indian woman to clear UWW's category I exam."
+   },
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWlVJWk1HaGdjNWRPWEFxcVkwel83Z0tNYzdhc3pEaU9mM0lLZVJGeXlvTDJIaTQ1bWIwcHNIekg3amZZSWppUnc2WHFyalkwN1NvUTJNbnVjcVpSQVNrYjVlSlVQT19qNWtmRnNOYWtFMnV0SnVCckhWaF9KNmhPNVU4aDRiaUNvTk9fbkk5NUVVc2VrSUhKX3NGY29jSW91YWdZTDJrZjgtVmVNREJ4NDJ4eWlVcUV4ZkVGWG9ZX2lTanlSaV9mcGM2X2MxYnB4WHNrM9IB4gFBVV95cUxOMDAybHpYaTREX0xvTnRmME5VR0VNRHBCS3hwcEdlVGlaZUNveUJ1Sk5XR1JKOGJyV0ZsY0dfTzdKcWM3Snp3a25FdkRRVTRTaFJOUDh3Umg1S2ZNYWx2YU01YUo0ZkVUWUhTRHRFLTM4U3J0TXYxaHRnWE1jaFlqTUxEYzQxMjg2ejdjenFqTTloUWRQX1h3cDJVSHBoT09mVEhuQXF2c3lZOXpweE9SQ0JlSmE2VmNfYnQ1WkVrNkc4UEFsbHd6ZURCdGZyVFM3bUczVzA5MmdTSXBXaGItblBB?oc=5",
+   "headline": "Wrestling referee Kirtisna first Indian woman to clear UWW's category I exam - The New Indian Express"
+  },
+  {
+   "id": "2026-12-26-10",
+   "unit": "B1",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "மரபணு பகுப்பாய்வின்படி, நீர் விரும்பும் 'ரொட்டాలా' (Rotala) தாவரம் எத்தனை ஆண்டுகளுக்கு முன்பு இந்தியாவில் தோன்றியது?",
+    "en": "According to genetic analysis, when did the water-loving Rotala plant originate in India?"
+   },
+   "options": [
+    {
+     "ta": "46 மில்லியன் ஆண்டுகளுக்கு முன்பு",
+     "en": "46 million years ago"
+    },
+    {
+     "ta": "10 மில்லியன் ஆண்டுகளுக்கு முன்பு",
+     "en": "10 million years ago"
+    },
+    {
+     "ta": "100 மில்லியன் ஆண்டுகளுக்கு முன்பு",
+     "en": "100 million years ago"
+    },
+    {
+     "ta": "5 மில்லியன் ஆண்டுகளுக்கு முன்பு",
+     "en": "5 million years ago"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "நீர் விரும்பும் ரொட்டాలా தாவரம் 46 மில்லியன் ஆண்டுகளுக்கு முன்பு இந்தியாவில் தோன்றியது.",
+    "en": "The water-loving Rotala plant originated in India 46 million years ago."
+   },
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZUI5dTZLX0c0NXZ4QUh5aXc2VVBmZjl3b1Voa0NOcHRxeTd3dnA2LU5hdWVBU1BsRTljcGdJUlQtVGhrLWpsaFh1Q29GU1BnOER5NHFKWmFGSEdTNWZldEJtaG0zc3BuS1EyOFB3UlhpdTE4UTVVWlg4RlBNaXdlRTA0Q1hoRzF4aHF3anZKdEhEREJjTUt5c2xmSUhCOEc2WlIxM1pNQ0hIRDhVZENLZ1NwR2pPalBqWWlrT2c4NnRZMDkydVRr?oc=5",
+   "headline": "Genetic analysis of water-loving Rotala shows the plant originated in India 46 million years ago - Research Matters"
+  }
+ ]
+}
