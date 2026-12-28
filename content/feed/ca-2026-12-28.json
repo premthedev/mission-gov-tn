@@ -1,0 +1,312 @@
+{
+ "date": "2026-12-28",
+ "model": "gemini-3.5-flash-lite",
+ "questions": [
+  {
+   "id": "2026-12-28-1",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "மத்திய அமைச்சர் கட்காரியின் அறிவிப்பின்படி, சென்னையில் எத்தனை உயர்த்தப்பட்ட நெடுஞ்சாலைகளுக்கான (elevated corridors) விரிவான திட்ட அறிக்கைகள் (DPR) தயாரிக்கப்பட்டு வருகின்றன?",
+    "en": "According to the announcement by Minister Gadkari, DPRs are being prepared for how many elevated corridors in Chennai?"
+   },
+   "options": [
+    {
+     "ta": "இரண்டு",
+     "en": "Two"
+    },
+    {
+     "ta": "மூன்று",
+     "en": "Three"
+    },
+    {
+     "ta": "நான்கு",
+     "en": "Four"
+    },
+    {
+     "ta": "ஐந்து",
+     "en": "Five"
+    }
+   ],
+   "answer": "C",
+   "explain": {
+    "ta": "சென்னையில் நான்கு உயர்த்தப்பட்ட நெடுஞ்சாலைகளுக்கான விரிவான திட்ட அறிக்கைகள் தயாரிக்கப்பட்டு வருகின்றன.",
+    "en": "Detailed Project Reports (DPRs) are being prepared for four elevated corridors in Chennai."
+   },
+   "url": "https://www.thehindu.com/news/cities/chennai/dprs-being-prepared-for-four-elevated-corridors-in-chennai-gadkari/article71862717.ece",
+   "headline": "DPRs being prepared for four elevated corridors in Chennai: Gadkari"
+  },
+  {
+   "id": "2026-12-28-2",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "கரூர் மாவட்டத்திலிருந்து ஆண்டுதோறும் எத்தனை கோடி ரூபாய் மதிப்பிலான வீட்டு ஜவுளிப் பொருட்கள் (home textile products) ஏற்றுமதி செய்யப்படுவதாக அறிக்கை கூறுகிறது?",
+    "en": "According to a report, home textile products worth how many crores of rupees are exported annually from Karur?"
+   },
+   "options": [
+    {
+     "ta": "₹2,000 கோடி",
+     "en": "₹2,000 crore"
+    },
+    {
+     "ta": "₹4,000 கோடி",
+     "en": "₹4,000 crore"
+    },
+    {
+     "ta": "₹6,000 கோடி",
+     "en": "₹6,000 crore"
+    },
+    {
+     "ta": "₹8,000 கோடி",
+     "en": "₹8,000 crore"
+    }
+   ],
+   "answer": "C",
+   "explain": {
+    "ta": "கரூர் மாவட்டத்திலிருந்து ஆண்டுதோறும் ₹6,000 கோடி மதிப்பிலான வீட்டு ஜவுளிப் பொருட்கள் ஏற்றுமதி செய்யப்படுகின்றன.",
+    "en": "Karur exports home textile products worth ₹6,000 crore annually."
+   },
+   "url": "https://www.thehindu.com/news/cities/Coimbatore/karur-exports-6000-crore-worth-home-textile-products-annually-report/article71862750.ece",
+   "headline": "Karur exports ₹6,000 crore worth home textile products annually: report"
+  },
+  {
+   "id": "2026-12-28-3",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "எந்த பல்கலைக்கழகம் 2027 ஜனவரியில் ஐந்து ஆன்லைன் பட்டப்படிப்புகளைத் தொடங்க உள்ளது?",
+    "en": "Which university is set to launch five online degrees in January 2027?"
+   },
+   "options": [
+    {
+     "ta": "சென்னைப் பல்கலைக்கழகம்",
+     "en": "University of Madras"
+    },
+    {
+     "ta": "புதுச்சேரி பல்கலைக்கழகம்",
+     "en": "Pondicherry University"
+    },
+    {
+     "ta": "அண்ணாமலை பல்கலைக்கழகம்",
+     "en": "Annamalai University"
+    },
+    {
+     "ta": "மதுரை காமராஜ் பல்கலைக்கழகம்",
+     "en": "Madurai Kamaraj University"
+    }
+   ],
+   "answer": "B",
+   "explain": {
+    "ta": "புதுச்சேரி பல்கலைக்கழகம் 2027 ஜனவரியில் ஐந்து ஆன்லைன் பட்டப்படிப்புகளைத் தொடங்க உள்ளது.",
+    "en": "Pondicherry University is set to launch five online degrees in January 2027."
+   },
+   "url": "https://www.thehindu.com/education/pondicherry-university-to-launch-five-online-degrees-in-january-2027/article71861315.ece",
+   "headline": "Pondicherry University to launch five online degrees in January 2027"
+  },
+  {
+   "id": "2026-12-28-4",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "தமிழ்நாடு விளையாட்டு ஆணையம் திருநங்கைகளுக்கான விளையாட்டுப் போட்டிக்கான பதிவு செய்யும் காலக்கெடுவை எந்த தேதி வரை நீட்டித்துள்ளது?",
+    "en": "The Sports Authority of Tamil Nadu has extended the registration deadline for the transgender sports meet until which date?"
+   },
+   "options": [
+    {
+     "ta": "ஜனவரி 10",
+     "en": "January 10"
+    },
+    {
+     "ta": "ஜனவரி 15",
+     "en": "January 15"
+    },
+    {
+     "ta": "ஜனவரி 20",
+     "en": "January 20"
+    },
+    {
+     "ta": "ஜனவரி 25",
+     "en": "January 25"
+    }
+   ],
+   "answer": "B",
+   "explain": {
+    "ta": "திருநங்கைகளுக்கான விளையாட்டுப் போட்டிக்குப் பதிவு செய்வதற்கான காலக்கெடுவை ஜனவரி 15 வரை தமிழ்நாடு விளையாட்டு ஆணையம் நீட்டித்துள்ளது.",
+    "en": "The TN Sports Authority extended the registration deadline for the transgender sports meet to January 15."
+   },
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZFFxZkFFa3Jldjh4Nk4yZGl2c2tuNnRkWlN5dnVzUkMwNUQ4N0VIZktvbVktdzIwbTRqbEdMaUFZa1pDcXNZZ3ZvdnEzMVFBdHBzYXAxRXBvbEtYbGxmczFwdTRPaF8yREo3azBMcF9ER1hxYTM0LV9OWXBnQWJwRms5RW5OZ0dOVl9veFcwUVdWdHQ5UjFUNnVqVG1QLVJHRjVmRlQ5TjdkUGJvMzRwQ0ZEcWNKRU9oSHNmZDY5aGJoMm5QeDVPMlg3em9wa2NZRWlvQ2RKa0Z6ZnF5bmtQcWRRb9IB8AFBVV95cUxObGE0WHJyamVGT0Q1OU1DclVabFZpamFlX1VudFNodEVnVy1fX2pQQ0JFUmhGSEpEV1RNREVNd3E0WndnV1ZvMUJRdTdxOFJUdklRcEFFMGNWcVVUR19QcExMakVCWUJqQldJRHFqVDhOVDFOdnMzaEg1bHR6dDVQQ1hPMWJDRnFlTmdad2dvZFU5T3ZTMk15SWFYUUNqbjF4MVNzQWZZbnRYOUM2OENNZzBXZ1N0akdIazZfWXBtdXhVRnZEZk5aaTBMYVVfQ1REcUZ0YXk2NFowR0VuQTItV0sxQ0E4ZnAwODFTSzhuZF8?oc=5",
+   "headline": "TN Sports authority extend registration deadline for transgender sports meet to Jan 15 - The New Indian Express"
+  },
+  {
+   "id": "2026-12-28-5",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "தமிழக அரசின் 'சூப்பர் கேம்பஸ்' திட்டத்தின் முதற்கட்டப் பணிகளால் சென்னை மாநகரில் எத்தனை பள்ளிகள் பயனடைய உள்ளன?",
+    "en": "How many schools in Chennai are set to benefit from the preliminary works of the TN government's super campus scheme?"
+   },
+   "options": [
+    {
+     "ta": "54 பள்ளிகள்",
+     "en": "54 schools"
+    },
+    {
+     "ta": "64 பள்ளிகள்",
+     "en": "64 schools"
+    },
+    {
+     "ta": "74 பள்ளிகள்",
+     "en": "74 schools"
+    },
+    {
+     "ta": "84 பள்ளிகள்",
+     "en": "84 schools"
+    }
+   ],
+   "answer": "D",
+   "explain": {
+    "ta": "சூப்பர் கேம்பஸ் திட்டத்தின் மூலம் சென்னை நகரில் உள்ள 84 பள்ளிகள் பயனடைய உள்ளன.",
+    "en": "84 Chennai schools are set to benefit from the super campus scheme."
+   },
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQmQ1ckVGOU9oMHJVYzNya0xCSUY3Z3VRS0ZXZXhlX3VPVHlNZ2ZScUkxSllBbk5wOEtBWXg5Z2lsWU9JTDFBbEtadWtkSGdVdlRZUFpqcVFaR0h5dlFiXzZxQlpPMFFTa2R1c05aTkpHcU9ESnNGcnNsWV9FZ29RbmJYNlFKdGZtSW1sLXMxMDJJLTdNdW44dTZ5OTZFM2w0UmxLM0w4RHc4VHd5VnpUSlJfZ0pJVkhlN2sxYUFSalFYeGo1d2gwWVU2STE2djl3YjdoTGk1aFMxWFU0MTY2b01VWEdqMS1rOF9oa183R190UHQzUzhkYzFB0gH_AUFVX3lxTE85ODFEeF9RZTFlZVlUdUM2dzhPY2VWd2N5cVQtdXN1ZTltVXpWTXlnc3cxbkdQOXUtVV81ZEtQZ3lZTl9fdTROOElpNlZOTjdqejQ4bklJa3hFX0RHVjJxZHBjZGFXTU5QN1FJcHRvOFJTM1R2TmxhNDNGdUt5cDkwVFpyam1uWHFqTW9RNDFhTXZvaEx6XzVpUXVBU3lnUlJERlZ6SGZhWHhlQTd2RlVZamFXOFNjY0VlZXdfNXRCLWduc3MyWk51QXF3a0VlLVg0a0p1cUMxeXRWaVFYVl9BRm9SNDlWenozRGF2eW03ZUxQSHJqTVZ4YjhVR3REWQ?oc=5",
+   "headline": "TN govt kick-starts preliminary works for super campus scheme; 84 Chennai schools to benefit - The Times of India"
+  },
+  {
+   "id": "2026-12-28-6",
+   "unit": "B1",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "இந்தியாவின் முதல் டெலிகாம் உற்பத்தி மண்டலம் (telecom manufacturing zone) எந்த இடத்தில் தொடங்கப்பட்டுள்ளது?",
+    "en": "India’s first telecom manufacturing zone has been launched in which place?"
+   },
+   "options": [
+    {
+     "ta": "குவாலியர்",
+     "en": "Gwalior"
+    },
+    {
+     "ta": "சூரத்",
+     "en": "Surat"
+    },
+    {
+     "ta": "அகமதாபாத்",
+     "en": "Ahmedabad"
+    },
+    {
+     "ta": "புது தில்லி",
+     "en": "New Delhi"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "இந்தியாவின் முதல் டெலிகாம் உற்பத்தி மண்டலம் குவாலியரில் தொடங்கப்பட்டுள்ளது.",
+    "en": "India’s first telecom manufacturing zone was launched in Gwalior."
+   },
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOY1o3dVlPMDdhMm51Q1MySlJzZDJENk82ZnVtOVFjenI2VXJ1eklqcmVsMWZwSUN2Tmh1UC1leE9EemRmYlAzQy1tRkVIcUFTQ291dGF1ZVVkbURDaHRzc2M0UG1OUnJmdi1WazU3bS1HYUxCdmlOdkwtY2dTaG1Ja3hXTVFyS2FRNVA1SVRBM2pLdkY2cnVVMGtxSERUbTlYYlUwLQ?oc=5",
+   "headline": "India’s first telecom manufacturing zone launched in Gwalior - tele.net"
+  },
+  {
+   "id": "2026-12-28-7",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "'மிஸ் இந்தியா வேர்ல்ட் 2026' போட்டியில் முதல் রানர்-அப் (first runner-up) பட்டத்தை வென்ற முன்னாள் ஐ.ஏ.எஃப் (IAF) அதிகாரி யார்?",
+    "en": "Who is the former IAF officer named first runner-up at Mrs India World 2026?"
+   },
+   "options": [
+    {
+     "ta": "ஆர்சூ கவுதம்",
+     "en": "Arzoo Gautam"
+    },
+    {
+     "ta": "ஸ்மித் மச்சார்",
+     "en": "Smit Machchhar"
+    },
+    {
+     "ta": "சுவாதி",
+     "en": "Swathi"
+    },
+    {
+     "ta": "ஹசீனா",
+     "en": "Hasina"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "முன்னாள் ஐ.ஏ.எஃப் அதிகாரி ஆர்சூ கவுதம் 'மிஸ் இந்தியா வேர்ல்ட் 2026' போட்டியில் முதல் রানர்-அப் ஆனார்.",
+    "en": "Former IAF officer Arzoo Gautam was named first runner-up at Mrs India World 2026."
+   },
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRXNwTGxTbFNvVmp3dmt1LWktSHJidkVqa19kalNvZUtuRDdJdk1LdVNyTWtobVVHNjBtSVFKamJmUzdyOXNJUnJqTERUcDc0TWhTZkhJRU5kU3B6cFZQS0V3MUYyUFhyM2EwZXhITWlzLUpIN1R6cm9jdzJSeGJsbXU4Mlg4QWZDd0paZDJ2Y1QxeWxGaVJRRnIyNGFBOExOQS1ORnpybXJMRXRBWG85TzRONF9wVGM?oc=5",
+   "headline": "Former IAF officer Arzoo Gautam named first runner-up at Mrs India World 2026 - Whispers in the Corridors"
+  },
+  {
+   "id": "2026-12-28-8",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "இந்தியாவில் ஐ.எச்.ஜி (IHG) நிறுவனம் தனது எப்போதுமான முதல் தலைமுறை-5 ஹாலிடே இன் எக்ஸ்பிரஸ் (Generation 5 Holiday Inn Express) ஹோட்டலை எங்கு தொடங்கியுள்ளது?",
+    "en": "IHG has opened India's first Generation 5 Holiday Inn Express hotel in which sector/location?"
+   },
+   "options": [
+    {
+     "ta": "இந்தியா",
+     "en": "India"
+    },
+    {
+     "ta": "சென்னை",
+     "en": "Chennai"
+    },
+    {
+     "ta": "மும்பை",
+     "en": "Mumbai"
+    },
+    {
+     "ta": "பெங்களூரு",
+     "en": "Bengaluru"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "ஐ.எச்.ஜி நிறுவனம் இந்தியாவின் முதல் தலைமுறை-5 ஹாலிடே இன் எக்ஸ்பிரஸ் ஹோட்டலை இந்தியாவில் திறந்துள்ளது.",
+    "en": "IHG opened the first Generation 5 Holiday Inn Express hotel in India."
+   },
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQckZYaFVFeVFETGNwNG9xNG9uOVlsYTBBSWNaS3ZETDdhdUJ6MlZ1LXhxVEtlVzJFT1JMMkliQ1hWcVFBdmY3YW5ZZ3QwMHYtVTFJS2xhT1I2ZHJnR1ZuSkVUcnlSOWxnZm9DbWFnVDk4MHRONVdFUUxkQXN3b1BjZWN4c2ZTWk95NnJVUzlOX25rNnl4aExQLXdIWG1kRUNOcVRJeXZOT2ROS0U?oc=5",
+   "headline": "IHG opens first Generation 5 Holiday Inn Express hotel in India - Hospitality Biz India"
+  },
+  {
+   "id": "2026-12-28-9",
+   "unit": "B1",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "இந்தியாவில் அறிமுகப்படுத்தப்பட்டுள்ள 'நথিং ஃபோன் (4சி)' (Nothing Phone (4c)) ஸ்மார்ட்போனில் எத்தனை mAh பேட்டரி வழங்கப்பட்டுள்ளது?",
+    "en": "The 'Nothing Phone (4c)' launched in India comes with a battery capacity of how many mAh?"
+   },
+   "options": [
+    {
+     "ta": "4200 mAh",
+     "en": "4200 mAh"
+    },
+    {
+     "ta": "4800 mAh",
+     "en": "4800 mAh"
+    },
+    {
+     "ta": "5200 mAh",
+     "en": "5200 mAh"
+    },
+    {
+     "ta": "6000 mAh",
+     "en": "6000 mAh"
+    }
+   ],
+   "answer": "C",
+   "explain": {
+    "ta": "நথিং ஃபோன் (4சி) ஸ்மார்ட்போன் 5200 mAh பேட்டரியுடன் இந்தியாவில் அறிமுகப்படுத்தப்பட்டுள்ளது.",
+    "en": "Nothing Phone (4c) with a 5200mAh battery was launched in India."
+   },
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVm5FRnZ1NWNXNldlUUNPOFRDQzBiYUxicl9XeDlONW9GSlJaN0g4QUhtcmcwT0RaUHpWSF9XZE9sSXo0OHFMS3doUE0tVDl1WlZOUWc4a3Uxa0JwdExWWjNPWHJ4VW1ObUNSTTdXVS1CMzloNWRKTjV2LWZqTmMtaTlOUC1BdEtOdjVUVU5rd9IBlAFBVV95cUxOS09VMERRS09uRXdoRDF2YnJsbWE5ZXdPaGZTbzhiUHZXNVRkaXRJTVg1dVM2Mmk1b3dBSzZvOVkycFpQaXppc1pMczdNaDI4SGcwVkpERDZ3TFFydzItZWdDbDVobC1fSEUtSmVqOTdSUENzWGtIMHc0SXlWRkpoNVY1eUhlSUkxTUtFVmZmZjF0bVBJ?oc=5",
+   "headline": "Nothing Phone (4c) with 6.67″ 120Hz display, 5200mAh battery launched in India - FoneArena.com"
+  }
+ ]
+}
