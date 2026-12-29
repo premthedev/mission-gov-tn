@@ -1,0 +1,380 @@
+{
+ "date": "2026-12-29",
+ "model": "gemini-3.5-flash-lite",
+ "questions": [
+  {
+   "id": "2026-12-29-1",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "தமிழ்நாட்டில் அனைத்து மாவட்டங்களையும் வறட்சி பாதித்ததாக அறிவித்து, நிவாரணத்திற்காக தமிழக முதல்வர் எத்தனை கோடி ரூபாய் ஒதுக்கியுள்ளார்?",
+    "en": "Stating that the entire State of Tamil Nadu has been declared drought-affected, how much relief fund has Chief Minister Vijay allocated?"
+   },
+   "options": [
+    {
+     "ta": "₹1,000 கோடி",
+     "en": "₹1,000 crore"
+    },
+    {
+     "ta": "₹3,000 கோடி",
+     "en": "₹3,000 crore"
+    },
+    {
+     "ta": "₹6,000 கோடி",
+     "en": "₹6,000 crore"
+    },
+    {
+     "ta": "₹10,000 கோடி",
+     "en": "₹10,000 crore"
+    }
+   ],
+   "answer": "B",
+   "explain": {
+    "ta": "தமிழ்நாடு அரசு மாநிலம் முழுவதும் வறட்சி பாதித்ததாக அறிவித்து ₹3,000 கோடி நிவாரணம் ஒதுக்கியுள்ளது.",
+    "en": "The Tamil Nadu government declared the entire State drought-affected and ordered ₹3,000 crore relief."
+   },
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/northeast-monsoon-deficit-tamil-nadu-govt-declares-entire-state-drought-affected/article71867440.ece",
+   "headline": "Tamil Nadu govt. declares entire State drought-affected"
+  },
+  {
+   "id": "2026-12-29-2",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "தமிழ்நாட்டில் எத்தனை அரசு மருத்துவமனைகளில் காசநோய் (TB) வார்டுகள் அமைக்கப்பட உள்ளன?",
+    "en": "In how many government hospitals in Tamil Nadu are new TB wards going to be set up?"
+   },
+   "options": [
+    {
+     "ta": "மூன்று",
+     "en": "Three"
+    },
+    {
+     "ta": "நான்கு",
+     "en": "Four"
+    },
+    {
+     "ta": "ஐந்து",
+     "en": "Five"
+    },
+    {
+     "ta": "ஆறு",
+     "en": "Six"
+    }
+   ],
+   "answer": "C",
+   "explain": {
+    "ta": "தமிழ்நாட்டில் உள்ள ஐந்து அரசு மருத்துவமனை மருத்துவக் கல்லூரி மருத்துவமனைகளில் காசநோய் வார்டுகள் அமைக்கப்பட உள்ளன.",
+    "en": "TB wards are to be set up in five government hospital medical colleges in Tamil Nadu."
+   },
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/tb-wards-to-be-set-up-in-five-government-hospitals-in-tamil-nadu/article71865367.ece",
+   "headline": "TB wards to be set up in five government hospitals in Tamil Nadu"
+  },
+  {
+   "id": "2026-12-29-3",
+   "unit": "B6",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "தேசிய அளவிலான பில்லியர்ட்ஸ் போட்டியில் மூன்றாம் இடம் பிடித்த, கோவளம் அரசு மேல்நிலைப் பள்ளியைச் சேர்ந்த 11ஆம் வகுப்பு மாணவி யார்?",
+    "en": "Who is the Class 11 government school student from Kovalam who secured third place in a national-level billiards competition?"
+   },
+   "options": [
+    {
+     "ta": "எம். ஷாலினி",
+     "en": "M. Shalini"
+    },
+    {
+     "ta": "தாரகை கட்<bos>4",
+     "en": "Tharahai Cuthbert"
+    },
+    {
+     "ta": "பிரியா",
+     "en": "Priya"
+    },
+    {
+     "ta": "திவ்யா",
+     "en": "Divya"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "கோவளம் அரசு மேல்நிலைப் பள்ளி மாணவி எம். ஷாலினி தேசிய அளவிலான பில்லியர்ட்ஸ் போட்டியில் மூன்றாம் இடம் பிடித்தார்.",
+    "en": "Government school student M. Shalini secured third place in a national-level billiards competition."
+   },
+   "url": "https://www.thehindu.com/news/cities/chennai/government-school-student-felicitated-for-securing-third-place-in-national-level-billiards-competition/article71866145.ece",
+   "headline": "Government school student felicitated for securing third place in national-level billiards competition"
+  },
+  {
+   "id": "2026-12-29-4",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "ஐஐடி-சென்னையின் (IIT-Madras) எந்த ஆண்டு முன்னாள் மாணவர் குழு ₹50 கோடி நன்கொடையாக வழங்கியுள்ளது?",
+    "en": "The alumni of which batch have donated ₹50 crore to IIT-Madras?"
+   },
+   "options": [
+    {
+     "ta": "1975 ஆம் ஆண்டு",
+     "en": "1975 batch"
+    },
+    {
+     "ta": "1980 ஆம் ஆண்டு",
+     "en": "1980 batch"
+    },
+    {
+     "ta": "1986 ஆம் ஆண்டு",
+     "en": "1986 batch"
+    },
+    {
+     "ta": "1990 ஆம் ஆண்டு",
+     "en": "1990 batch"
+    }
+   ],
+   "answer": "C",
+   "explain": {
+    "ta": "ஐஐடி-சென்னைக்கு 1986 ஆம் ஆண்டு முன்னாள் மாணவர் குழு ₹50 கோடி நன்கொடையாக வழங்கியுள்ளது.",
+    "en": "IIT-Madras received ₹50 crore as a donation from its 1986 batch alumni."
+   },
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/iit-madras-gets-50-crore-as-donation-from-1986-batch-alumni/article71866103.ece",
+   "headline": "IIT-Madras gets ₹50 crore as donation from 1986 batch alumni"
+  },
+  {
+   "id": "2026-12-29-5",
+   "unit": "B2",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "மத்திய மாசு கட்டுப்பாட்டு வாரியத்தின் (CPCB) தரவுகளின்படி, தமிழ்நாட்டில் எத்தனை polluted river stretches (மாசுபட்ட நதிப் பகுதிகள்) கண்டறியப்பட்டுள்ளன?",
+    "en": "According to CPCB data, how many polluted river stretches have been identified in Tamil Nadu?"
+   },
+   "options": [
+    {
+     "ta": "ஐந்து",
+     "en": "Five"
+    },
+    {
+     "ta": "ஏழு",
+     "en": "Seven"
+    },
+    {
+     "ta": "ஒன்பது",
+     "en": "Nine"
+    },
+    {
+     "ta": "பத்து",
+     "en": "Ten"
+    }
+   ],
+   "answer": "C",
+   "explain": {
+    "ta": "தமிழ்நாட்டில் ஒன்பது மாசுபட்ட நதிப் பகுதிகள் அடையாளம் காணப்பட்டுள்ளன.",
+    "en": "Nine polluted river stretches were identified in Tamil Nadu."
+   },
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/nine-polluted-river-stretches-identified-in-tamil-nadu-adyar-cooum-among-most-polluted/article71864705.ece",
+   "headline": "Nine polluted river stretches identified in Tamil Nadu; Adyar, Cooum among most polluted"
+  },
+  {
+   "id": "2026-12-29-6",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "வெல்ஸ் இன்ஸ்டிடியூட்டின் 17வது பட்டமளிப்பு விழாவில் எத்தனை graduands-களுக்கு ஆளுநர் பட்டங்களை வழங்கினார்?",
+    "en": "How many graduands were awarded degrees by the Governor at the 17th Convocation of Vels Institute?"
+   },
+   "options": [
+    {
+     "ta": "3,500",
+     "en": "3,500"
+    },
+    {
+     "ta": "4,200",
+     "en": "4,200"
+    },
+    {
+     "ta": "5,495",
+     "en": "5,495"
+    },
+    {
+     "ta": "6,100",
+     "en": "6,100"
+    }
+   ],
+   "answer": "C",
+   "explain": {
+    "ta": "வெல்ஸ் இன்ஸ்டிடியூட்டின் 17வது பட்டமளிப்பு விழாவில் 5,495 graduands-களுக்கு ஆளுநர் பட்டங்களை வழங்கினார்.",
+    "en": "The Governor gave away degrees to 5,495 graduands at Vels Institute’s 17th Convocation."
+   },
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/governor-gives-away-degrees-to-5495-graduands-at-vels-institutes-17th-convocation/article71865848.ece",
+   "headline": "Governor gives away degrees to 5,495 graduands at Vels Institute’s 17th Convocation"
+  },
+  {
+   "id": "2026-12-29-7",
+   "unit": "B2",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "நீலகிரி மாவட்டத்தில் எந்த விலங்கினத்தில் 'ஆப்பிரிக்க பன்றிக் காய்ச்சல்' (African swine fever) பரவியுள்ளது உறுதிப்படுத்தப்பட்டுள்ளது?",
+    "en": "An outbreak of African swine fever has been confirmed among which animal population in the Nilgiris?"
+   },
+   "options": [
+    {
+     "ta": "புலிகள்",
+     "en": "Tigers"
+    },
+    {
+     "ta": "காட்டுப் பன்றிகள்",
+     "en": "Wild boars"
+    },
+    {
+     "ta": "யானைகள்",
+     "en": "Elephants"
+    },
+    {
+     "ta": "மான்கள்",
+     "en": "Deers"
+    }
+   ],
+   "answer": "B",
+   "explain": {
+    "ta": "நீலகிரியில் காட்டுப் பன்றி இனத்தில் ஆப்பிரிக்க பன்றிக் காய்ச்சல் outbreak உறுதிப்படுத்தப்பட்டுள்ளது.",
+    "en": "African swine fever outbreak among wild boar population was confirmed in the Nilgiris."
+   },
+   "url": "https://www.thehindu.com/news/cities/Coimbatore/african-swine-fever-outbreak-among-wild-boar-population-confirmed-in-the-nilgiris/article71865253.ece",
+   "headline": "African swine fever outbreak among wild boar population confirmed in the Nilgiris"
+  },
+  {
+   "id": "2026-12-29-8",
+   "unit": "B4",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "இந்திய கடற்படையில் (Indian Navy) யாழ்ப்பாணம் அல்லது கார்ப் சிப்பந்திகளின் கட்டுப்பாட்டாளராக (Controller of Personnel Services)ப் பொறுப்பேற்றவர் யார்?",
+    "en": "Who took over as the Controller of Personnel Services in the Indian Navy?"
+   },
+   "options": [
+    {
+     "ta": "વાઇસ એડમિરલ રાહુલ વિલાસ ગોખલે",
+     "en": "Vice Admiral Rahul Vilas Gokhale"
+    },
+    {
+     "ta": "வைஸ் एडमிரல் ராகுல் விலாஸ் கோகலே",
+     "en": "Vice Admiral R. Hari Kumar"
+    },
+    {
+     "ta": "அட்மிடல் சுனில் லாம்பா",
+     "en": "Vice Admiral Sunil Lanba"
+    },
+    {
+     "ta": "வைஸ் அட்மிரல் கரம்பீர் சிங்",
+     "en": "Vice Admiral Karambir Singh"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "வாஸ் एडमிரல் ராகுல் விலாஸ் கோகலே कार्मिक सेवाओं के नियंत्रक के रूप में कार्यभार ग्रहण किया।",
+    "en": "Vice Admiral Rahul Vilas Gokhale took charge as the Controller of Personnel Services."
+   },
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356192",
+   "headline": "वाइस एडमिरल राहुल विलास गोखले ने कार्मिक सेवाओं के नियंत्रक के रूप में कार्यभार ग्रहण किया"
+  },
+  {
+   "id": "2026-12-29-9",
+   "unit": "B4",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "நஷா முக்த் பாரத் அபியான் (NMBA) மூலம் எத்தனை கோடிக்கும் அதிகமான மக்கள் பயன்பெற்றுள்ளனர்?",
+    "en": "Over how many crores of people have been reached through the Nasha Mukt Bharat Abhiyaan (NMBA) as per data up to December 28, 2026?"
+   },
+   "options": [
+    {
+     "ta": "10.50 கோடி",
+     "en": "10.50 crore"
+    },
+    {
+     "ta": "20.25 கோடி",
+     "en": "20.25 crore"
+    },
+    {
+     "ta": "36.82 கோடி",
+     "en": "36.82 crore"
+    },
+    {
+     "ta": "50.00 கோடி",
+     "en": "50.00 crore"
+    }
+   ],
+   "answer": "C",
+   "explain": {
+    "ta": "नशा मुक्त भारत अभियान 36.82 करोड़ से अधिक लोगों तक पहुँचा।",
+    "en": "Nasha Mukt Bharat Abhiyaan reached more than 36.82 crore people."
+   },
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356209",
+   "headline": "माननीय प्रधानमंत्री श्री नरेन्द्र मोदी के नेतृत्व में, 28 दिसंबर 2026 तक दर्ज आँकड़ों के अनुसार नशा मुक्त भारत अभियान(एनएमबीए) 14.84 करोड़ युवाओं और 11.78 करोड़ महिलाओं सहित 36.82 करोड़ से अधिक लोगों तक पहुँचा"
+  },
+  {
+   "id": "2026-12-29-10",
+   "unit": "B1",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "இந்தியாவின் முதல் பிரத்யேக கைரோபிளேன் தயாரிப்பு மற்றும் MRO வசதியை உருவாக்க திட்டமிட்டுள்ள நிறுவனம் எது?",
+    "en": "Which company plans to establish India's first dedicated gyroplane manufacturing and MRO facility?"
+   },
+   "options": [
+    {
+     "ta": "வோரன் (Voran)",
+     "en": "Voran"
+    },
+    {
+     "ta": "டாடா அட்வான்ஸ்டு",
+     "en": "Tata Advanced"
+    },
+    {
+     "ta": "போயிங் இந்தியா",
+     "en": "Boeing India"
+    },
+    {
+     "ta": "ஹால்கிராப்ட்",
+     "en": "Halcraft"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "Voran நிறுவனம் இந்தியாவின் முதல் பிரத்யேக கைரோபிளேன் தயாரிப்பு மற்றும் MRO வசதியைத் திட்டமிட்டுள்ளது.",
+    "en": "Voran plans India's first dedicated gyroplane manufacturing and MRO facility."
+   },
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUUVaTFV1LTBreHZpQUJhYnRqTm5iUXhoaTBtdWxsYlB3OEQtdTdRVVNEVTdKakRNT2pJMk9wb0FaSWtBS01tNzgyU01xa3pDbFB4Z3NEdWRKRHpFMExUcWdKMXdsenc4NkEwbHM4c3FhT2R4cWpVY2l5MW9rTFlMdzIzck5pR0t0T2RPdGpPNy1NTnZ4R0l6b2ZjTjZRNE44NzJSeGJkZlBTX3dlRDhIcUZzWTdEZw?oc=5",
+   "headline": "Voran Plans India's First Dedicated Gyroplane Manufacturing And MRO Facility - BW Auto World"
+  },
+  {
+   "id": "2026-12-29-11",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "கர்நாடகாவில் 51.3 மெகாவாட் காற்று மின்உற்பத்தி நிலையத்திற்கான முதல் ஆர்டரைப் பெற்றுள்ள நிறுவனம் எது?",
+    "en": "Which company secured the first 51.3 MW wind turbine order from AMPIN in Karnataka?"
+   },
+   "options": [
+    {
+     "ta": "சென்வியன் இந்தியா",
+     "en": "Senvion India"
+    },
+    {
+     "ta": "சுழல் சக்தி",
+     "en": "Suzlon Energy"
+    },
+    {
+     "ta": "அதானி கிரீன்",
+     "en": "Adani Green"
+    },
+    {
+     "ta": "டாடா பவர்",
+     "en": "Tata Power"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "சென்வியன் இந்தியா நிறுவனம் AMPIN நிறுவனத்திடமிருந்து 51.3 மெகாவாட் காற்று மின்உற்பத்தி ஆர்டரைப் பெற்றுள்ளது.",
+    "en": "Senvion India secured the first 51.3 MW wind turbine order from AMPIN in Karnataka."
+   },
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeXE5NWtGTkwwYVQ4dVZ4U3JBQ3JueFVzZUtPOHdpR1psRmF6VENXWVpEZDgyLV9LdzhabVRkdHBHd3gwdnVBMENxMXJpUXBWb1p4eUduajdHMmtrZ1NrVTNxOF9tMl9nUl81MHFyUHpOc2ZOc05VRDlnZElTcV9VYVN4QThEVXJSOGM2N1FtTXBuVm9hQ1BGcFN4VDg2Vm9SQ3ZrZDFoSUpkU3dnNWloMzEyM2E1Mkk?oc=5",
+   "headline": "Senvion India Secures First 51.3 MW Wind Turbine Order from AMPIN in Karnataka - Energetica India Magazine"
+  }
+ ]
+}
