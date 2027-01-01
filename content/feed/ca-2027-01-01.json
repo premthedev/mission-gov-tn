@@ -1,0 +1,380 @@
+{
+ "date": "2027-01-01",
+ "model": "gemini-3.5-flash-lite",
+ "questions": [
+  {
+   "id": "2027-01-01-1",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "தமிழ்நாட்டில் எத்தனை மாவட்டங்களில் மாதிரி பள்ளிகள் பெருந்தலைவர் காமராசர் பள்ளி மேம்பாட்டுத் திட்டத்தின் முதல் கட்டமாக மேம்படுத்தப்பட உள்ளன?",
+    "en": "Model schools in how many districts of Tamil Nadu are to be upgraded in the first phase of the Perunthalaivar Kamarajar School of Excellence scheme?"
+   },
+   "options": [
+    {
+     "ta": "5 மாவட்டங்கள்",
+     "en": "5 districts"
+    },
+    {
+     "ta": "10 மாவட்டங்கள்",
+     "en": "10 districts"
+    },
+    {
+     "ta": "15 மாவட்டங்கள்",
+     "en": "15 districts"
+    },
+    {
+     "ta": "20 மாவட்டங்கள்",
+     "en": "20 districts"
+    }
+   ],
+   "answer": "B",
+   "explain": {
+    "ta": "தமிழ்நாட்டில் 10 மாவட்டங்களில் மாதிரி பள்ளிகள் பெருந்தலைவர் காமராசர் பள்ளி மேம்பாட்டுத் திட்டத்தின் முதல் கட்டமாக மேம்படுத்தப்பட உள்ளன.",
+    "en": "Tamil Nadu govt model schools in 10 districts are to be upgraded as Perunthalaivar Kamarajar School of Excellence in the first phase."
+   },
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-govt-model-schools-in-10-districts-to-be-upgraded-as-perunthalaivar-kamarajar-school-of-excellence/article71879285.ece",
+   "headline": "Tamil Nadu govt. model schools in 10 districts to be upgraded as Perunthalaivar Kamarajar School of Excellence"
+  },
+  {
+   "id": "2027-01-01-2",
+   "unit": "B4",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "தமிழ்நாட்டில் பொதுச் சொத்துகள் மற்றும் நீர்நிலைகளில் உள்ள ஆக்கிரமிப்புகளை அகற்ற எவ்வளவு நாட்களுக்கு முன்பு அறிவிப்பு வழங்குவது கட்டாயமாக்கப்பட்டுள்ளது?",
+    "en": "How many days of notice is mandatory before the removal of immovable encroachments on public properties and waterbodies in Tamil Nadu?"
+   },
+   "options": [
+    {
+     "ta": "7 நாட்கள்",
+     "en": "7 days"
+    },
+    {
+     "ta": "15 நாட்கள்",
+     "en": "15 days"
+    },
+    {
+     "ta": "30 நாட்கள்",
+     "en": "30 days"
+    },
+    {
+     "ta": "45 நாட்கள்",
+     "en": "45 days"
+    }
+   ],
+   "answer": "B",
+   "explain": {
+    "ta": "தமிழ்நாட்டில் ஆக்கிரமிப்புகளை அகற்ற 15 நாள் அறிவிப்பு கட்டாயமாக்கப்பட்டுள்ளது.",
+    "en": "A 15-day notice is mandatory before the removal of immovable encroachments in Tamil Nadu."
+   },
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/15-day-notice-mandatory-before-removal-of-immovable-encroachments-in-tamil-nadu/article71878820.ece",
+   "headline": "15-day notice mandatory before removal of immovable encroachments in Tamil Nadu"
+  },
+  {
+   "id": "2027-01-01-3",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "தமிழ்நாட்டில் ஏற்பட்டுள்ள வறட்சியை எதிர்கொள்ள முதல் கட்டமாக மத்திய அரசிடம் முதல்வர் மு.க. விஜய் எவ்வளவு நிதி உதவி கோரியுள்ளார்?",
+    "en": "How much Central aid in the first phase has Chief Minister M.K. Vijay sought from the Prime Minister to tackle drought in Tamil Nadu?"
+   },
+   "options": [
+    {
+     "ta": "₹3,000 கோடி",
+     "en": "₹3,000 crore"
+    },
+    {
+     "ta": "₹5,000 கோடி",
+     "en": "₹5,000 crore"
+    },
+    {
+     "ta": "₹8,000 கோடி",
+     "en": "₹8,000 crore"
+    },
+    {
+     "ta": "₹10,000 கோடி",
+     "en": "₹10,000 crore"
+    }
+   ],
+   "answer": "C",
+   "explain": {
+    "ta": "தமிழ்நாட்டு வறட்சி நிவாரணத்திற்காக முதல்வர் விஜய் ₹8,000 கோடி மத்திய உதவி கோரியுள்ளார்.",
+    "en": "CM Vijay wrote to PM Modi seeking ₹8,000 crore Central aid in the first phase for Tamil Nadu drought relief."
+   },
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-drought-relief-cm-vijay-writes-to-pm-modi-seeking-8000-crore-central-aid-in-first-phase/article71879048.ece",
+   "headline": "Tamil Nadu drought relief: CM Vijay writes to PM Modi seeking ₹8,000 crore Central aid in first phase"
+  },
+  {
+   "id": "2027-01-01-4",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "2027 ஆம் ஆண்டு பொங்கல் பண்டிகையை முன்னிட்டு அரிசி குடும்ப அட்டைதாரர்களுக்கு தமிழக அரசு எவ்வளவு ரொக்கப் பரிசு அறிவித்துள்ளது?",
+    "en": "How much cash gift has the Tamil Nadu government announced for rice ration cardholders for Pongal 2027?"
+   },
+   "options": [
+    {
+     "ta": "₹500",
+     "en": "₹500"
+    },
+    {
+     "ta": "₹1,000",
+     "en": "₹1,000"
+    },
+    {
+     "ta": "₹2,000",
+     "en": "₹2,000"
+    },
+    {
+     "ta": "₹2,500",
+     "en": "₹2,500"
+    }
+   ],
+   "answer": "B",
+   "explain": {
+    "ta": "பொங்கல் 2027-க்கு அரிசி குடும்ப அட்டைதாரர்களுக்கு ரூ.1,000 ரொக்கம் மற்றும் பரிசுத் தொகுப்பை தமிழக அரசு அறிவித்துள்ளது.",
+    "en": "Tamil Nadu government announced ₹1,000 cash and gift hampers for Pongal 2027 to rice ration card holders."
+   },
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQWUVGdnlTYU5mTkI5UzJoQndmb3lpbGM1YlpUempyMUVwbTFyakpwNDh2S2lvWjNtMWwwWV9BU2dzYWJ6YzdMYUV6SDBfTFV1bFd5RDltekFVTU9LeUxaeVhicUx3QWdZQ0daTFRxOVFXbDI4NTFWLWRiVUxXZE1pVUpGNGZkYndJS0RMVFVCWk82SXdScDNqQlhJaGFJVkN6YU1UR2lYQmp5M2NFTml0S1N1Y2wzY21tVVZNck8zTGhhTmc3U0VqRmU5c0FDWkFoQnRBa0xwRmx3Q20tYjZncVVMcTBnbTRJanZ2Znd3UXVOS2xOdWg5WXBmd0XSAYMCQVVfeXFMUHotcjVjWlhYbmZyeThLcmFUdVN5UmFGcDFKbVRrd0REWlZJeHVaOUpUSmk1QkJhQ3o3RzJMWS1qaFk0NmpwV3VMRnpHbEh1d3doVnVSZmpHR1JuT3JCZUk5cUxPbG0teS1BMDhkVjVsMUpYc3VMdlNIRDZDblY3Ym5aazZZZjNkQWNPMHhCMHhGdDVWRG9PdE9EZzh3dnd1cXhmN1RjdkQ3bWJraXYyTTlJTkNoODVoNDFPNGlwb0pRM0pkMjNWRkUwazVCdkZ1M1lZQ3U4b3lna1NQXzVybzcwMU9pYkVfMEk4b2w5Z3NibXVWbWZDOUhCSGdRSmNaTmNxNA?oc=5",
+   "headline": "Tamil Nadu government announces ₹1,000 cash, gift hampers for Pongal 2027 to rice ration card holders - The Hindu"
+  },
+  {
+   "id": "2027-01-01-5",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "தமிழ்நாட்டில் ஊரக வேலைவாய்ப்புத் திட்டத்திற்காக எவ்வளவு கோடி ரூபாய் ஒதுக்கப்பட்டுள்ளதாக அறிவிக்கப்பட்டுள்ளது?",
+    "en": "How much amount has been allocated for rural employment under the scheme in Tamil Nadu?"
+   },
+   "options": [
+    {
+     "ta": "₹1,000 கோடி",
+     "en": "₹1,000 crore"
+    },
+    {
+     "ta": "₹2,000 கோடி",
+     "en": "₹2,000 crore"
+    },
+    {
+     "ta": "₹3,000 கோடி",
+     "en": "₹3,000 crore"
+    },
+    {
+     "ta": "₹6,000 கோடி",
+     "en": "₹6,000 crore"
+    }
+   ],
+   "answer": "C",
+   "explain": {
+    "ta": "தமிழ்நாட்டில் ஊரக வேலைவாய்ப்புக்காக ரூ.3,000 கோடி ஒதுக்கீடு செய்யப்பட்டுள்ளது.",
+    "en": "Tamil Nadu government allocated ₹3,000 crore for rural employment under the scheme."
+   },
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNa0g0MTlWVk83ZkNoaTVObS1WYTBWbUtXcWJobEZNUU5PMVRMOU42UWRlNEVXLTlUSm9OWjloQTR3cFBtVVlTMFRuc0dDUEk2czBHakZzdi1zaU5ldS1mRkFUQnJYU2NkNTJsejRQVGEtYmhPdTBOUndSUXRpdjBjMGZ0eUowbDFLbHphNTg0cVc2VXlxWjhJWmFRWC1BQXpjWHdhXy1oLXphNUM0emVYRUl2SDFRelpsclFobXltMVFRNkc0OUhYMEc1YTZJWjlRaTVuX29sRkNrT2x5bkxJY09n0gHnAUFVX3lxTE10RDhwd2FQN1NhMklEdHFMNGwwRTk1WU5xaVlpYW5FWEMxby1TbjhzcXpHeTZwNENVOXZoWFRwcHJSZE9wU3VyS0hGVjR4RGVweDN5UzZFMWc3dTU4QnpNMmN4cDlDdDF6NU1UR1BmT3djUWNqY1Y1dXMxVEc0by1FWFVXMjFwRjRIVGR5Y1JESUtSMGluVXhhQXRTSXF2WXEtSS1HS00yXzFscHJGRHhUWXZmWlhQTG9FUEkyRGNwUmQzNDFyOFVhZElQTTVma0JzbGNreG1qRENoYS01dXd0RzdMd2YzOA?oc=5",
+   "headline": "Tamil Nadu: CM Vijay's government allocates ₹3,000 crore for rural employment under VB-G RAM G scheme - Livemint"
+  },
+  {
+   "id": "2027-01-01-6",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "முழு மாநிலமும் வறட்சிப் பகுதியாக அறிவிக்கப்பட்டுள்ளதை அடுத்து, விவசாயிகளுக்கு எத்தனை மாத காலத்திற்கு விவசாய கடன் தற்காலிக நிறுத்திவைப்பு (மொட்டாரோடியம்) அறிவிக்கப்பட்டுள்ளது?",
+    "en": "Following the declaration of the entire state as drought-hit, a moratorium on agricultural loans has been announced for how many months for farmers?"
+   },
+   "options": [
+    {
+     "ta": "6 மாதங்கள்",
+     "en": "6 months"
+    },
+    {
+     "ta": "12 மாதங்கள்",
+     "en": "12 months"
+    },
+    {
+     "ta": "18 மாதங்கள்",
+     "en": "18 months"
+    },
+    {
+     "ta": "24 மாதங்கள்",
+     "en": "24 months"
+    }
+   ],
+   "answer": "B",
+   "explain": {
+    "ta": "தமிழ்நாட்டில் வறட்சி காரணமாக விவசாயிகளுக்கு 12 மாத விவசாய கடன் தற்காலிக நிறுத்திவைப்பு அறிவிக்கப்பட்டுள்ளது.",
+    "en": "Tamil Nadu announced 12-month farm loan moratorium after declaring the entire state drought-hit."
+   },
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSmE5ZmdhRWxuaHFDMU9HSl9EVGpFRzNhcktiajBBQ1JqVXAtWjBsWi1GU3Exa3g0c0tWNVl2cm02aFpQZ2pzZFJyVUw0eWVQTm9tVEF2V19OTHdNNUlXQkg5UkdyQkRIeE81STNWUHEtZnVCUlh6QmdZcV8xOURMeTA4aFhFajRQMHM2WmJkV3NrVHBsdERncDZWRmVEYVhHQ1V1cUl1ZEcwbkhaYXMza1NHeGhsMUx6VlhIM2dZZVlDOTlfU19VTkN0RDl0dGZ2a0VDTFQ2RmYxS282Q3c?oc=5",
+   "headline": "Tamil Nadu announces 12-month farm loan moratorium after declaring entire state drought-hit - Deccan Herald"
+  },
+  {
+   "id": "2027-01-01-7",
+   "unit": "B4",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "நகர்ப்புற உள்ளாட்சி அமைப்புகளின் அனைத்து பணியாளர் நியமனங்களுக்கும் எந்த அமைப்புகளை தமிழக அரசு கட்டாயமாக்கியுள்ளது?",
+    "en": "Which bodies has the Tamil Nadu government mandated for all urban local body recruitment processes?"
+   },
+   "options": [
+    {
+     "ta": "TNPSC மற்றும் MRB",
+     "en": "TNPSC and MRB"
+    },
+    {
+     "ta": "UPSC மற்றும் TNPSC",
+     "en": "UPSC and TNPSC"
+    },
+    {
+     "ta": "TRB மற்றும் RRB",
+     "en": "TRB and RRB"
+    },
+    {
+     "ta": "SSC மற்றும் MRB",
+     "en": "SSC and MRB"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "அனைத்து நகர்ப்புற உள்ளாட்சி அமைப்பு பணி நியமனங்களுக்கும் TNPSC மற்றும் MRB-ஐ தமிழக அரசு கட்டாயமாக்கியுள்ளது.",
+    "en": "Tamil Nadu government mandates TNPSC and MRB for all urban local body recruitment processes."
+   },
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ZTl9KdE1qcW1tTXEzMjl3UFJNM0lhY181REtuNk5JQ3l5U2pkX1Z2TjJFdG1sc1lEaHhZYmM3TEdxeGxxcWQ4bDR6S0NJUlhEcWpR?oc=5",
+   "headline": "Tamil Nadu government mandates TNPSC and MRB for all urban local body recruitment processes - Erithazhal News"
+  },
+  {
+   "id": "2027-01-01-8",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "இந்தியாவில் பயணிகள் வாகன விற்பனை எந்த ஆண்டில் முதல் முறையாக 50 லட்சத்தைத் தாண்டியது?",
+    "en": "In which year did India's passenger vehicle sales cross 50 lakh for the first time?"
+   },
+   "options": [
+    {
+     "ta": "2024",
+     "en": "2024"
+    },
+    {
+     "ta": "2025",
+     "en": "2025"
+    },
+    {
+     "ta": "2026",
+     "en": "2026"
+    },
+    {
+     "ta": "2027",
+     "en": "2027"
+    }
+   ],
+   "answer": "C",
+   "explain": {
+    "ta": "இந்தியாவின் பயணிகள் வாகன விற்பனை 2026 ஆம் ஆண்டில் முதல் முறையாக 50 லட்சத்தைக் கடந்தது.",
+    "en": "India’s passenger vehicle sales crossed 50 lakh for the first time in 2026."
+   },
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUW1CVm5MMU9NVXBFNGZkeFlrTDJNYmxIZl9EQjFfazc1a082YzFNaExlV3ZLSDBiZ1c0VDJHLVZGWWMwaThPMlZzSFAzZUUtWmFOdHREaWZuY0hMYjNBVVRBWjl4VHYyaGtPcWxrTGZkT1hvLTVTMkJ1Y1NTWXczT3hXNEJHVVZlNElkeEt1eWlMczI4d3ZpOUR4aXpMY2w2R2tOaVB3bWsyYUQ0cWIxS1pFYm9JLTh6?oc=5",
+   "headline": "India’s passenger vehicle sales cross 50 lakh for first time in 2026, EV demand jumps 89 pc - Telangana Today"
+  },
+  {
+   "id": "2027-01-01-9",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "ஹூண்டாய் நிறுவனம் எந்த நாட்டில் முதல் முறையாக 8 லட்சம் விற்பனையை எட்டியதன் மூலம் இந்தியா இரண்டாவது பெரிய சந்தையாக மாறியுள்ளது?",
+    "en": "By hitting 8 lakh sales for the first time in India, India has passed Europe and Korea to become which largest market?"
+   },
+   "options": [
+    {
+     "ta": "முதலிடம் (No. 1)",
+     "en": "No. 1 market"
+    },
+    {
+     "ta": "இரண்டாமிடம் (No. 2)",
+     "en": "No. 2 market"
+    },
+    {
+     "ta": "மூன்றாமிடம் (No. 3)",
+     "en": "No. 3 market"
+    },
+    {
+     "ta": "நான்காமிடம் (No. 4)",
+     "en": "No. 4 market"
+    }
+   ],
+   "answer": "B",
+   "explain": {
+    "ta": "ஹூண்டாய் விற்பனை மூலம் இந்தியா ஐரோப்பா மற்றும் கொரியாவை பின்னுக்குத் தள்ளி 2-வது சந்தையாகியுள்ளது.",
+    "en": "Hyundai hits 8 lakh sales for first time; India passes Europe, Korea as No. 2 market."
+   },
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbmRnMzdvbDBlWkhSU3RWQmF5LXE2OF8tMlVJTHhxdnhLdmQ2bWZSRXFzQVZaREtHVkhWN2JDMTZOTmxTZnhVaUkyWkUxbHEzQVBfYmZMakJaNmV1bFFoQTVQUDdaNC1xazJpVDFBSENZQWhFdjRib0JweEFSOFhvSTE3ajBFNDRpWVNRNDViaTVBZmEwZmNJQWpZbEs2OEdMOTJieGNpVmM1dGtnMmo2RFFJUW1pd2I2Mi1ZUko1OHM3QdIBxwFBVV95cUxQOGNQRkp5QktXSWo1Ym5NX2x1LWduZDA4ZmZxTmVleTR4NVNzM3VLY3B3TDJ1RUpMOVdvR3ZJWjgzNHZqV00yNHkzS2JvOElnQXRqcU1vQk11TEVETjR4eVlPNmR0c3EtSjZrUlFWVEhmeHdJdDJpNHNZbEVkeV9yaXo1RlBpRGtXd080R2kwS211UV9BNFNvZkM2WEJrV3RaOGRuWnFFY2ZnQmZPS0Z6dk9jZGx3WWpQYlV0QWxrM0tiNDZPWUpB?oc=5",
+   "headline": "Hyundai hits 8 lakh sales for first time; India passes Europe, Korea as No. 2 market - CNBC TV18"
+  },
+  {
+   "id": "2027-01-01-10",
+   "unit": "B1",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "இந்தியாவின் முதல் மனித விண்வெளிப் பயணம் 'ககன்யான்' எந்த ஆண்டின் இறுதியில் விண்ணில் செலுத்தப்படும் என அறிவிக்கப்பட்டுள்ளது?",
+    "en": "India’s 1st human space mission 'Gaganyaan' is scheduled to take off by the end of which year?"
+   },
+   "options": [
+    {
+     "ta": "2026",
+     "en": "2026"
+    },
+    {
+     "ta": "2027",
+     "en": "2027"
+    },
+    {
+     "ta": "2028",
+     "en": "2028"
+    },
+    {
+     "ta": "2030",
+     "en": "2030"
+    }
+   ],
+   "answer": "C",
+   "explain": {
+    "ta": "இந்தியாவின் முதல் மனித விண்வெளிப் பயணம் ககன்யான் 2028 ஆம் ஆண்டின் இறுதியில் விண்ணில் ஏவப்படும்.",
+    "en": "India’s 1st human space mission Gaganyaan is scheduled to take off in 2028 end."
+   },
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUk1JWGprQlEwbERELVhxVmVQc0hzOS1XSmRfck9iUzdUaEpCTkt2LWlURXh4b1g3TnlqUFNTRVNRcDRjVkZ2NWQ0SFZtQlZTd3BpVmZGYmNKcjZSRUxhdE4xWHZ0a2p5UTJjVGJFbGRRUUdnQ044eEx0ZjVuT3NJMXVRS1B4cHVmUnJ6NGVfWFh5OHJ0b0poM2I1elpKbGpzQ0JCLVROXzR2OXdYVGlZSDJhSVNLX1lzYWdJeVEzMkzSAc4BQVVfeXFMTi1xdFBCbURrWnNTV2NIZTE2QzBHLThGM3UxSkFCZHowOG1XNUg3LUR6VVhyQVhQb3JLdExvU1dhWWd3alJtSC1heF9DRjFnb2IxTm4yNGJHcWNfcUJmRksxa0QyNy1INE1sdVVTUzBPbzc0M1FpUjVHZUtjVTZMQUtQQ2U4Si1sQ2JrSG5ESTd2cXpNeGYyNXhIdWQ2ODZQYkV0OHdVbXJTRkVfbnk2RGpOUWx6MUhmQ1A0NXZCSDhob0xGYmZUR0VzWmktQ0E?oc=5",
+   "headline": "‘India’s 1st human space mission Gaganyaan to take off in 2028 end’ - The New Indian Express"
+  },
+  {
+   "id": "2027-01-01-11",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "ABB இந்தியாவின் நாட்டு மேலாண்மை இயக்குநராக (Country Managing Director) நியமிக்கப்பட்டவர் யார்?",
+    "en": "Who has been appointed as the country managing director of ABB India?"
+   },
+   "options": [
+    {
+     "ta": "TK Sridhar",
+     "en": "TK Sridhar"
+    },
+    {
+     "ta": "Ashwini Vaishnaw",
+     "en": "Ashwini Vaishnaw"
+    },
+    {
+     "ta": "A. Amalraj",
+     "en": "A. Amalraj"
+    },
+    {
+     "ta": "Manickam Tagore",
+     "en": "Manickam Tagore"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "டி.கே. ஸ்ரீதர் ABB இந்தியாவின் நாட்டு மேலாண்மை இயக்குநராக நியமிக்கப்பட்டுள்ளார்.",
+    "en": "TK Sridhar has been appointed as country managing director of ABB India."
+   },
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcjdJTF9UUHcxNER2WklGOXRMckc0VjdiU19lMG02VkRBVlVEam41R3kxeWlwTWRyakp0QUZtLVVJODc4bTZvTUtCQkxMTmJsRnkwY1diREJWR180RkZXMlRnTW80cVRrRUt1TnNhZ25HdzAzOGVKc0tXa01WamFsR0UyRDlqNGRqaG5GMkRhR0tfRHMtTEp3d0lVLUVxclBISnc3aFl3?oc=5",
+   "headline": "TK Sridhar appointed as country managing director of ABB India - TaxGuru"
+  }
+ ]
+}
