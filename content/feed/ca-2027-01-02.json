@@ -1,0 +1,346 @@
+{
+ "date": "2027-01-02",
+ "model": "gemini-3.5-flash-lite",
+ "questions": [
+  {
+   "id": "2027-01-02-1",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "பெரம்பூர் மற்றும் வியாசர்பாடியில் எத்தனை தெருக்கள் 42 கோடி ரூபாய் செலவில் மேம்படுத்தப்படவுள்ளன?",
+    "en": "How many streets in Perambur and Vyasarpadi are set to get a ₹42-cr. makeover?"
+   },
+   "options": [
+    {
+     "ta": "12 தெருக்கள்",
+     "en": "12 streets"
+    },
+    {
+     "ta": "22 தெருக்கள்",
+     "en": "22 streets"
+    },
+    {
+     "ta": "32 தெருக்கள்",
+     "en": "32 streets"
+    },
+    {
+     "ta": "42 தெருக்கள்",
+     "en": "42 streets"
+    }
+   ],
+   "answer": "B",
+   "explain": {
+    "ta": "பெரம்பூர் மற்றும் வியாசர்பாடியில் 22 தெருக்கள் ரூ. 42 கோடியில் மேம்படுத்தப்படவுள்ளன.",
+    "en": "22 streets in Perambur and Vyasarpadi are to get a ₹42-cr. makeover."
+   },
+   "url": "https://www.thehindu.com/news/cities/chennai/22-streets-in-tamil-nadu-cm-joseph-vijays-perambur-constituency-to-get-42-crore-makeover-with-new-footpaths-parking-zones/article71878017.ece",
+   "headline": "22 streets in Perambur, Vyasarpadi to get a ₹42-cr. makeover in six months"
+  },
+  {
+   "id": "2027-01-02-2",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "தமிழ்நாட்டில் மருத்துவக் கல்வி இயக்குநரகத்தின் எத்தனை புதிய பிராந்திய இயக்குநரகங்கள் அமைக்க மாநில அரசு ஒப்புதல் அளித்துள்ளது?",
+    "en": "The State government sanctioned the establishment of how many Regional Directorates of Medical Education across Tamil Nadu?"
+   },
+   "options": [
+    {
+     "ta": "இரண்டு",
+     "en": "Two"
+    },
+    {
+     "ta": "மூன்று",
+     "en": "Three"
+    },
+    {
+     "ta": "நான்கு",
+     "en": "Four"
+    },
+    {
+     "ta": "ஐந்து",
+     "en": "Five"
+    }
+   ],
+   "answer": "C",
+   "explain": {
+    "ta": "தமிழ்நாட்டில் நான்கு பிராந்திய மருத்துவக் கல்வி இயக்குநரகங்களை அமைக்க அரசு ஒப்புதல் அளித்துள்ளது.",
+    "en": "The State government sanctioned the establishment of four Regional Directorates of Medical Education across Tamil Nadu."
+   },
+   "url": "https://www.thehindu.com/news/cities/chennai/state-government-sanctions-establishment-of-four-regional-directorates-of-medical-education-across-tamil-nadu/article71880383.ece",
+   "headline": "State government sanctions establishment of four Regional Directorates of Medical Education across Tamil Nadu"
+  },
+  {
+   "id": "2027-01-02-3",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "TNUHDB குடியிருப்புகளில் லிப்ட் இயக்கிகளாக யார் நியமிக்கப்பட உள்ளனர்?",
+    "en": "Who are to be appointed as lift operators in TNUHDB tenements?"
+   },
+   "options": [
+    {
+     "ta": "முன்னாள் ராணுவ வீரர்கள் மற்றும் ஓய்வுபெற்ற காவல்துறை பணியாளர்கள்",
+     "en": "Ex-servicemen and retired police personnel"
+    },
+    {
+     "ta": "சுயஉதவிக் குழு உறுப்பினர்கள்",
+     "en": "Self-help group members"
+    },
+    {
+     "ta": "படித்த இளைஞர்கள்",
+     "en": "Educated youth"
+    },
+    {
+     "ta": "மாநகராட்சி தூய்மை பணியாளர்கள்",
+     "en": "Corporation sanitary workers"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "TNUHDB குடியிருப்புகளில் முன்னாள் ராணுவ வீரர்களும் ஓய்வுபெற்ற காவல்துறை பணியாளர்களும் லிப்ட் இயக்குநர்களாக நியமிக்கப்படுவர்.",
+    "en": "Ex-servicemen and retired police personnel are to be appointed as lift operators in TNUHDB tenements."
+   },
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/ex-servicemen-retired-police-personnel-to-be-appointed-as-lift-operators-in-tnuhdb-tenements/article71879633.ece",
+   "headline": "Ex-servicemen, retired police personnel to be appointed as lift operators in TNUHDB tenements"
+  },
+  {
+   "id": "2027-01-02-4",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "தமிழ்நாட்டில் உள்ள அரசு மாதிரி பள்ளிகள் எந்தப் பெயரில் தரம் உயர்த்தப்பட உள்ளன?",
+    "en": "Tamil Nadu government model schools are to be upgraded under what name?"
+   },
+   "options": [
+    {
+     "ta": "பேரறிஞர் அண்ணா பள்ளி",
+     "en": "Perarignar Anna School"
+    },
+    {
+     "ta": "பெருந்தலைவர் காமராஜர் பள்ளிகள்",
+     "en": "Perunthalaivar Kamarajar School of Excellence"
+    },
+    {
+     "ta": "பாரதியார் கல்வி நிலையம்",
+     "en": "Bharathiyar Educational Institution"
+    },
+    {
+     "ta": "டாக்டர் பி.ஆர். அம்பேத்கர் பள்ளி",
+     "en": "Dr. B.R. Ambedkar School"
+    }
+   ],
+   "answer": "B",
+   "explain": {
+    "ta": "அரசு மாதிரி பள்ளிகள் 'பெருந்தலைவர் காமராஜர் பள்ளி' என தரம் உயர்த்தப்பட உள்ளன.",
+    "en": "Tamil Nadu govt model schools are to be upgraded as Perunthalaivar Kamarajar School of Excellence."
+   },
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQTHpOVlhUd2dLUng2bFVURlIxaEo3dHRWeEZtLWpIS1A1ZG96TnJzbTBCRnJBLWMyQUxNZXNvNHhjVUtYTDI2VE5HM0lQdnNXV2Y3UnpId1ZzejV6aHZScEpiZGZSdlNwZ1ZldmpFRDhhVFVtVnc2VXZUbEp5WFZUcWhLTGRienlOTWhjdWdPS1B3NndtWVR6dmNDYjhkNU1FV0twa1NvUy1hdXh2RWhtS0tNaUliQWlqQmhvMHdXM01uNnI1N1R3MGV1bHhDMUR5Ni1YdGpjb0txOURqRUpaa2ZTdG5XcEtUZXpVZ2xNSWpYcGI1ejVKeHRNTlkybm9F0gGHAkFVX3lxTE13UkFXZnpKSUNLbW5TZ0IxSklObExJS0pZT2hXZXo3ZGtObzh1NXJMZWNhQ3Bpa3FPamotc2YwUnBDdDJjeEJFc1NlNEVrZGl1MUQzN055SlhZWWR5VkFFLUdrUXdpdFYtc21hVHZaZHNFekRuQzdGZmlsRjF3QzJDTHQxUWVpcWlwejhuU0N1X3htZ2dEenFBaDJoR2lkRTVGTVJJUTBsVU5XejJFM05LWmk4SElKb2JpN0VRcXFZcUtGeGlUZmNzaDlRYUVWX0dJS3lHclV6a1g1UU9ZZTFTenctdDZXUnhUOG5JcFowOG5zSE9MbEtoTmwzaVA2LXdjWFRrX2FV?oc=5",
+   "headline": "Tamil Nadu govt. model schools in 10 districts to be upgraded as Perunthalaivar Kamarajar School of Excellence - The Hindu"
+  },
+  {
+   "id": "2027-01-02-5",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "தமிழ்நாட்டில் பொங்கல் பரிசுத் திட்டத்தின் கீழ் எவ்வளவு ரொக்கத் தொகை வழங்கப்பட உள்ளது?",
+    "en": "How much cash amount is to be given under the Pongal gift scheme in Tamil Nadu?"
+   },
+   "options": [
+    {
+     "ta": "ரூ. 500",
+     "en": "Rs. 500"
+    },
+    {
+     "ta": "ரூ. 1,000",
+     "en": "Rs. 1,000"
+    },
+    {
+     "ta": "ரூ. 2,000",
+     "en": "Rs. 2,000"
+    },
+    {
+     "ta": "ரூ. 2,500",
+     "en": "Rs. 2,500"
+    }
+   ],
+   "answer": "B",
+   "explain": {
+    "ta": "பொங்கல் பரிசுத் திட்டத்துடன் ரூ. 1,000 ரொக்கம் ஜனவரி 9 அன்று வழங்கப்படுகிறது.",
+    "en": "Tamil Nadu Chief Minister to launch Pongal gift scheme with Rs 1,000 cash on January 9."
+   },
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tTkc0YW9TYklMUmJxWnRza0NwdXFKRHRpSS1TTi1qRkRTTFZhclA4QWhneHlKc3M5cW5YUHM4LVJQbjA0cm55QVN0SUJ2ejhqS2lR?oc=5",
+   "headline": "Tamil Nadu Chief Minister to launch Pongal gift scheme with Rs 1,000 cash on January 9 - Erithazhal News"
+  },
+  {
+   "id": "2027-01-02-6",
+   "unit": "B6",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "எத்தனையாவது சென்னை புத்தகக் கண்காட்சி நந்தனத்தில் ஜனவரி 7 அன்று தொடங்குகிறது?",
+    "en": "The 50th edition of the Chennai Book Fair begins on January 7 at which place?"
+   },
+   "options": [
+    {
+     "ta": "நந்தனம்",
+     "en": "Nandanam"
+    },
+    {
+     "ta": "அண்ணாநகர்",
+     "en": "Anna Nagar"
+    },
+    {
+     "ta": "தீவுத்திடல்",
+     "en": "Island Grounds"
+    },
+    {
+     "ta": "சென்னை பல்கலைக்கழகம்",
+     "en": "University of Madras"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "சென்னை புத்தகக் கண்காட்சியின் 50வது பதிப்பு நந்தனத்தில் ஜனவரி 7 அன்று தொடங்குகிறது.",
+    "en": "Chennai Book Fair celebrates Golden Jubilee: 50th edition to begin on January 7 at Nandanam."
+   },
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1JVUthREFzdHdBSklJZVZoYWhSLVlwWm9DeUxYTmFLZlk5d21zLWMyQjhzNVlIc2lqeXFUZmxsWjJSYms0dkNMVlY4VDRGVmQwUmluMVRsbUZCUFM4SE1kWGZsdkZXM25vYV9JU04xSFZ1a3paWDhjcUh3?oc=5",
+   "headline": "Chennai Book Fair Celebrates Golden Jubilee: 50th Edition to Begin on January 7 at Nandanam - LiveChennai"
+  },
+  {
+   "id": "2027-01-02-7",
+   "unit": "B2",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "எந்த தேசிய பூங்காவில் புதியதாக ஐந்து சிறுத்தை குட்டிகள் பிறந்தன?",
+    "en": "Five cheetah cubs were born on the first day of the new year in which national park?"
+   },
+   "options": [
+    {
+     "ta": "ஜிம் கார்பெட் தேசிய பூங்கா",
+     "en": "Jim Corbett National Park"
+    },
+    {
+     "ta": "கிரி தேசிய பூங்கா",
+     "en": "Gir National Park"
+    },
+    {
+     "ta": "குனோ தேசிய பூங்கா",
+     "en": "Kuno National Park"
+    },
+    {
+     "ta": "காசிரங்கா தேசிய பூங்கா",
+     "en": "Kaziranga National Park"
+    }
+   ],
+   "answer": "C",
+   "explain": {
+    "ta": "குனோ தேசிய பூங்காவில் ஐந்து சிறுத்தை குட்டிகள் பிறந்தன.",
+    "en": "Five cheetah cubs born at Kuno National Park."
+   },
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358309",
+   "headline": "कुनो राष्ट्रीय उद्यान में नव वर्ष के पहले दिन पांच चीता शावकों का जन्म; भारत में चीतों की संख्या बढ़कर 68 हुई"
+  },
+  {
+   "id": "2027-01-02-8",
+   "unit": "B4",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "நீதித்துறை ஒத்துழைப்புக்காக இந்தியா எந்த நாட்டுடன் முதல் முறையாக புரிந்துணர்வு ஒப்பந்தத்தில் கையெழுத்திட்டுள்ளது?",
+    "en": "India signed its first of its kind MoU on judicial cooperation with which country?"
+   },
+   "options": [
+    {
+     "ta": "எகிப்து",
+     "en": "Egypt"
+    },
+    {
+     "ta": "பிரான்ஸ்",
+     "en": "France"
+    },
+    {
+     "ta": "மலேசியா",
+     "en": "Malaysia"
+    },
+    {
+     "ta": "மாலத்தீவு",
+     "en": "Maldives"
+    }
+   ],
+   "answer": "A",
+   "explain": {
+    "ta": "இந்தியாவும் எகிப்து நாடும் நீதித்துறை ஒத்துழைப்புக்கான புரிந்துணர்வு ஒப்பந்தத்தில் கையெழுத்திட்டுள்ளன.",
+    "en": "India, Egypt sign first of its kind MoU on judicial cooperation."
+   },
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNU2V0NC11OEZ2Tmc4TlZsekY0Q2pVUzhTNlhKV05hNFVFVjh0NWxOT2RnT3E0ams4SjV6RUlPUF9JcVRUYjB0Y2FEUXhiaXJBT1RmYjg3ZFUtNFJDVEZLQ2R4MXg3QXo1cmpVYUF3NUt1eXhBVHp3NHhEUzN5aXRNOGZuQmExVmoxT3BFZ3FGTGJmQQ?oc=5",
+   "headline": "India, Egypt sign first of its kind MoU on judicial cooperation - News On AIR"
+  },
+  {
+   "id": "2027-01-02-9",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "எந்த நிறுவனம் டிசம்பர் 2026 இல் முதன்முறையாக மாத விற்பனையில் 10,000 வாகனங்களைக் கடந்துள்ளது?",
+    "en": "Which company's monthly sales crossed 10,000 vehicles for the first time in December 2026?"
+   },
+   "options": [
+    {
+     "ta": "டாடா மோட்டார்ஸ் இந்தியா",
+     "en": "Tata Motors India"
+    },
+    {
+     "ta": "ஹூண்டாய் மோட்டார் இந்தியா",
+     "en": "Hyundai Motor India"
+    },
+    {
+     "ta": "JSW MG மோட்டார் இந்தியா",
+     "en": "JSW MG Motor India"
+    },
+    {
+     "ta": "மிகி சுசூகி இந்தியா",
+     "en": "Maruti Suzuki India"
+    }
+   ],
+   "answer": "C",
+   "explain": {
+    "ta": "JSW MG மோட்டார் இந்தியாவின் மாத விற்பனை டிசம்பர் 2026 இல் 10,000 வாகனங்களைக் கடந்தது.",
+    "en": "JSW MG Motor India monthly sales cross 10,000 vehicles for first time in December 2026."
+   },
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMDI2Wkd2M1ZEQVdyS1dKZHFTeGIyRmkyNW55RnI0MWpZOXFxenhOR3doN1FqSnBZVGVJXzFPZXkwdlNoVGdMSFRaQ0FtNG92VHdZd0l5UTRLSlQzWVl2clo3aUJiVVM5WFVrd09DWnE5d1VHVkFaeGFWS240UmlRNDVOSVc3OC1fSFU1QmhPaExKbVF6QnFzaVhRMUZxaWlvblZiVjNMbXhrbDBxaE9Fd3dtQ1BNNEJLcGExek5vWXNBWjTSAcsBQVVfeXFMUE9qUDZQY1N4ZHZsejZaY0VMbzZhcVluMUdhRGRURnJEWDl6cHhZNnd1ODQ1LTlaaEk1RVhHaTZGWlpiZEJQcEhmcUpVNUt2WVJ6RGQ5dEZlaVVTRG1XVUZVdFhMNlNRTVdPcHZ2SGtwZVd0QkpLMTBVOXBFZjU1YVdCNUlfWkFFLVJDaVROQkotZ3hGQmNNcnN0UmlZdXNfWjhXREtfeHBUS1VYbldUZm8xQUR4TDN3RHpfMXp0WllHcEZKeGlfWTF6V1k?oc=5",
+   "headline": "JSW MG Motor India Monthly Sales Cross 10,000 Vehicles For First Time In December 2026 - CarAndBike"
+  },
+  {
+   "id": "2027-01-02-10",
+   "unit": "B5",
+   "topic": "current-affairs",
+   "stem": {
+    "ta": "2026 ஆம் ஆண்டில் இந்தியாவில் கார் விற்பனை முதன்முறையாக எத்தனையைத் தாண்டியது?",
+    "en": "India car sales crossed how many million for the first time in 2026?"
+   },
+   "options": [
+    {
+     "ta": "3 மில்லியன்",
+     "en": "3 Million"
+    },
+    {
+     "ta": "4 மில்லியன்",
+     "en": "4 Million"
+    },
+    {
+     "ta": "5 மில்லியன்",
+     "en": "5 Million"
+    },
+    {
+     "ta": "6 மில்லியன்",
+     "en": "6 Million"
+    }
+   ],
+   "answer": "C",
+   "explain": {
+    "ta": "2026 ஆம் ஆண்டில் இந்தியாவில் கார் விற்பனை முதன்முறையாக 5 மில்லியனைத் தாண்டியது.",
+    "en": "India car sales cross 5 million for the first time in 2026."
+   },
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVDduX2hiZlNnV1hfbVVWUU1PakhRRTh2UDV2cVpOSExqejF1alFWOENjRjJ5QjFVNjk1MDVvYXUtcEQ4UDZhRzNUU1hUUnJaTm1yYlBfTFV6YmdHWm94ZnRVTG9oNVBkNXlKZHhzamJYd3BSM1RUaW5oeDE0VVZUQkxUdGlBMlpHdXh2N3ZLN1FzbERlTkt4WUNxSEJjS2M?oc=5",
+   "headline": "India Car Sales Cross 5 Million for the First Time in 2026 - Industry Odisha"
+  }
+ ]
+}
